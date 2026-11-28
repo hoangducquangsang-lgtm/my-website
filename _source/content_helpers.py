@@ -20,19 +20,22 @@ MOULD_COMMITMENT = ("The two things we commit to on coffee wood are no weevils a
                     "phytosanitary or fumigation certificate does not guarantee mould-free goods.")
 QC_PROTOCOL = "drying and quality protocol with five QC checkpoints"
 MOISTURE = "Coffee wood moisture is checked on every batch: below 14% before packing at the factory, then the pieces are vacuum packed with a desiccant sachet. Batch moisture readings are available on request."
-EXPORT_DOCS = ("Seven documents ship with every order: Commercial Invoice, Packing List, Bill of Lading or Air Waybill, "
-               "Certificate of Origin (EUR.1 for the EU under the EVFTA, Form B as standard, Form VJ for Japan), "
-               "Phytosanitary Certificate, Fumigation Certificate and a Forest-Product Declaration — the last of these "
-               "proves legal acquisition of the material and is a prerequisite for the Certificate of Origin. "
+EXPORT_DOCS = ("Export documents are agreed for each shipment and listed in your quotation. A Commercial Invoice, a Packing "
+               "List and a Bill of Lading or Air Waybill cover the goods and their transport. A Certificate of Origin is "
+               "applied for in the form that fits the destination, for example EUR.1 for the EU under the EVFTA, Form VJ for "
+               "Japan or the non-preferential Form B. Phytosanitary and fumigation certificates are arranged where the "
+               "destination requires them or you request them, so list them at booking. A forest-product declaration or "
+               "other material-origin record is provided where the certificate application or your destination calls for it. "
                "Batch moisture readings are available on request. We do not issue veterinary certificates (this is a wood "
                "article, not an animal by-product) or FSC certification (coffee is an agricultural crop, outside its scope); "
                "laboratory testing is arranged separately on request.")
 # Non-wood pages (coconut fiber, hemp, loofah, cat toys): no wood-only clauses
 # (Forest-Product Declaration, veterinary/FSC wording) — those belong to coffee wood.
-EXPORT_DOCS_FIBER = ("Standard export documents: Commercial Invoice, Packing List, Bill of Lading or Air Waybill and "
-                     "Certificate of Origin (EUR.1 for the EU under the EVFTA, Form B as standard, Form VJ for Japan). "
-                     "Phytosanitary and fumigation certificates are issued per shipment where the destination requires "
-                     "them for plant-fiber goods, so list them at booking. Laboratory testing is arranged separately on request.")
+EXPORT_DOCS_FIBER = ("Export documents are agreed for each shipment. A Commercial Invoice, a Packing List and a Bill of Lading "
+                     "or Air Waybill cover the goods and their transport; a Certificate of Origin is applied for in the form "
+                     "that fits the destination, for example EUR.1 for the EU under the EVFTA, Form VJ for Japan or the "
+                     "non-preferential Form B. Phytosanitary and fumigation certificates are arranged where the destination "
+                     "requires them for plant-fiber goods, so list them at booking. Laboratory testing is arranged separately on request.")
 RANGE_SCOPE = 'VietPaw manufactures and sells pet toys and chews across four material collections: coffee wood, coconut fiber, hemp and loofah.'
 # Generic safe-use line for every page; the Gorilla/dog-chew advice is added only on dog-chew pages.
 SAFETY = "For supervised pet play only, not food. Select a size that cannot be swallowed whole. Remove damaged toys, loose strands or pieces, and replace worn items."
@@ -45,6 +48,18 @@ ECHA = "https://echa.europa.eu/en/regulations/reach/restriction"
 AAHA = "https://www.aaha.org/resources/dont-chew-on-this/"
 AMAZON = "https://sell.amazon.com/pricing"
 IMAGE_DESCRIPTIONS = {
+    "coffee-wood-chew-size-row.jpg": "Six coffee wood chew sticks in increasing sizes on a white background",
+    "coffee-wood-chews-drying-trays.jpg": "Rows of shaped coffee wood chews laid out on drying trays",
+    "container-seal-applied.jpg": "Hands fitting a numbered blue security seal to a shipping container door",
+    "dog-lifestyle-chew-1.jpg": "Small white fluffy dog in a striped shirt chewing a coffee wood stick on a mat",
+    "export-packed-box.jpg": "Hand packing vacuum-bagged coffee wood chews into an export carton",
+    "french-bulldog-chewing-coffee-wood.jpg": "French bulldog chewing a coffee wood stick on a wooden table beside coffee beans",
+    "inspection-documents-at-pallets.jpg": "Staff member in a hi-vis vest checking paperwork beside stacked pallets",
+    "pallet-stack-inspection.jpg": "Worker in a hard hat checking stacked export cartons inside a shipping container",
+    "process-coffeewood-styled.jpg": "Coffee wood chews and a packed pair arranged with coffee leaves and beans on a marble table",
+    "process-laser-engraving.jpg": "Laser engraver marking a coffee wood chew stick",
+    "process-raw-sticks.jpg": "Five coffee wood chew sticks of different thicknesses on a white background",
+    "warehouse-inspection-clipboard.jpg": "Staff member in a hi-vis vest reviewing documents in a warehouse with stacked pallets",
     "hemp-rope-loop-ball-toy.jpg": "Hemp rope toy with a loop handle and a knotted ball end",
     "coconut-fiber-ball-with-rope-toy.jpg": "Coconut fiber ball beside a knotted coir rope toy",
     "hemp-rope-toy-assortment.jpg": "Assortment of hemp rope balls and loop toys",
@@ -196,6 +211,7 @@ WEAR_BEHAVIOUR = ("In normal chewing the surface wears into soft frayed fibres r
 SIZE_ADVICE = ("When a dog sits at the top of a band, or is known to be a determined chewer, go up one size. "
                "The consequence of being one size too large is a chew that lasts longer; the consequence of being "
                "one size too small is the thing everybody is trying to avoid.")
+CARTON_NOTE = "One export master carton size, 51 × 31 × 39 cm as packed (0.062 m³); port of loading Cat Lai, Ho Chi Minh City."
 ORDER_TIERS = ("Trial Box 100 pcs and Starting Box 500 pcs are the usual first steps above the 50 pcs per product "
                "minimum, which sizes can be mixed inside. Where a size is already packed in our warehouse it is picked "
                "from stock; anything else follows the production ladder above rather than a stock promise.")
@@ -267,7 +283,7 @@ GORILLA_SIZES = [
     ("XL","GRLXL","10–12 × 15","550–1,100","On request"),
 ]
 GORILLA = ("For strong chewers we make the <a href=\"/products/gorilla-coffee-wood-dog-chew/\">Gorilla line</a>: thick-cut coffee wood chews in four sizes, from GRLS "
-           "(155–230 g) to GRLXL (550–900 g), with far more wood per piece than a standard stick of similar length.")
+           "(155–230 g) to GRLXL (550–1,100 g), with far more wood per piece than a standard stick of similar length.")
 
 def gorilla_table():
     return spec_table(["Size","Reference SKU","Dimensions (cm)","Weight (g)","Pcs per carton"], GORILLA_SIZES,

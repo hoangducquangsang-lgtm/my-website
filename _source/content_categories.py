@@ -190,7 +190,7 @@ DOG_TOYS_FAQ = [
    "figure in days or weeks, because any number we gave you would be wrong for half your customers."),
   ("Are natural dog toys safe for aggressive chewers?",
    "Yes, with the right product. For strong chewers we make the Gorilla line \u2014 thick-cut coffee wood chews "
-   "from GRLS (155\u2013230 g) to GRLXL (550\u2013900 g). No chew is indestructible, so size it to the dog, supervise "
+   "from GRLS (155\u2013230 g) to GRLXL (550\u20131,100 g). No chew is indestructible, so size it to the dog, supervise "
    "and replace it when it cracks or wears small."),
   ("Can dogs swallow pieces of these toys?",
    "Pieces can break off any chew, and rope frays into strands. None of these materials is digestible. Every pack "

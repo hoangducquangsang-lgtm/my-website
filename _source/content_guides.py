@@ -46,7 +46,7 @@ add("olive-wood-vs-coffee-wood-dog-chews","Natural chew toys",
         ("Supply pattern","Follows the agricultural collection season","Follows pruning cycles"),
         ("Freight to the EU","Sea from Cat Lai, roughly 28\u201345 days port to port","Short intra-EU road or sea leg"),
         ("Freight to the US","Sea, roughly 28\u201345 days port to port","Sea from the Mediterranean"),
-        ("Export documents","Certificate of Origin, phytosanitary, fumigation, issued per shipment","Intra-EU movement needs no import paperwork"),
+        ("Export documents","Certificate of Origin, phytosanitary and fumigation certificates, arranged per shipment as the destination requires","Intra-EU movement needs no import paperwork"),
         ("Minimum order with us","From 50 pcs per product","Supplier-dependent"),
       ], caption="Category comparison for buyers. Olive figures are published timber data; coffee wood has none and we do not estimate one.")),
 
@@ -116,8 +116,8 @@ add("olive-wood-vs-coffee-wood-dog-chews","Natural chew toys",
        "Yes, and some buyers do \u2014 olive wood as a European-origin line and coffee wood as the wider size ladder including a power-chewer "
        "option. Keep the material declaration separate on each pack."),
       ("Do coffee wood chews need different import paperwork?",
-       "For a non-EU origin, yes: a Certificate of Origin, a phytosanitary certificate and a fumigation certificate are issued per shipment and "
-       "cannot be produced afterwards. No veterinary certificate applies \u2014 this is a wood article, not an animal by-product."),
+       "For a non-EU origin, plan for import paperwork: typically a Certificate of Origin and, where the destination requires them, phytosanitary "
+       "and fumigation certificates, issued against the shipment. No veterinary certificate applies \u2014 this is a wood article, not an animal by-product."),
     ])
 
 add("where-does-coffee-wood-come-from","Natural chew toys",
@@ -148,7 +148,7 @@ add("where-does-coffee-wood-come-from","Natural chew toys",
         ("Moisture at packing","Below 14%, measured at the factory, then vacuum packed"),
         ("Factory locations","Our two factories in Dak Lak and Gia Lai"),
         ("HS code commonly used","4421.99 \u2014 confirm classification with your own broker"),
-        ("Plant-health documents","Phytosanitary and fumigation certificates, issued per shipment"),
+        ("Plant-health documents","Phytosanitary and fumigation certificates, arranged per shipment where required"),
       ], caption="Origin and intake data for coffee wood chews. Figures are production records, not laboratory results.")),
 
     ("From plot to sealed carton",
@@ -275,7 +275,7 @@ add("natural-dog-chew-toys-guide","Natural chew toys",
       ("Are natural chew toys edible?",
        "No. A coffee wood stick or a coir ball is a toy, not food. Pieces and loose fibres should not be swallowed."),
       ("Which natural chew is best for a strong chewer?",
-       "A thick-cut coffee wood chew from the Gorilla line, in four sizes from GRLS (155–230 g) to GRLXL (550–900 g)."),
+       "A thick-cut coffee wood chew from the Gorilla line, in four sizes from GRLS (155–230 g) to GRLXL (550–1,100 g)."),
       ("How many products should a first range have?",
        "Usually three to five, each with a distinct job, in two or three sizes each. It is easier to explain and to reorder than a long list."),
       ("How do I choose sizes for the range?",
@@ -365,7 +365,7 @@ add("are-coffee-wood-chews-safe-for-dogs","Natural chew toys",
        "They usually wear into soft frayed fibres rather than sharp splinters, but that is an observation, not a guarantee. A powerful chewer "
        "can break a piece off, and no supplier in this category has test data behind “splinter-free”."),
       ("Are coffee wood chews safe for strong chewers?",
-       "Choose the Gorilla line. It is cut much thicker than a standard stick — four sizes from GRLS (155–230 g) to GRLXL (550–900 g) — "
+       "Choose the Gorilla line. It is cut much thicker than a standard stick — four sizes from GRLS (155–230 g) to GRLXL (550–1,100 g) — "
        "so a strong chewer has far more wood to work through. Supervise and replace it when it cracks or wears small."),
       ("What if my dog swallows a piece?",
        "Contact a vet, especially if the piece was large or the dog shows discomfort, vomiting or changes in appetite. Do not keep using a chew "
@@ -396,7 +396,7 @@ add("coffee-wood-vs-antler-nylon-rawhide","Natural chew toys",
         ("During use","Wears into soft fibres; does not soften, swell or smell","Wears slowly; can chip","Wears into nubs and plastic particles","Softens and becomes pliable"),
         ("Ingredients to declare","One material, untreated","One material","Polymer, flavouring, colour","Hide plus processing agents, flavours"),
         ("End of life","Plant material","Natural material","Does not biodegrade in normal disposal","Organic material"),
-        ("Import paperwork","Phytosanitary and fumigation certificates; no veterinary certificate","Animal by-product rules may apply","Standard consumer-product documents","Animal by-product rules and veterinary certification in many markets"),
+        ("Import paperwork","Phytosanitary and fumigation certificates where the destination requires them; no veterinary certificate","Animal by-product rules may apply","Standard consumer-product documents","Animal by-product rules and veterinary certification in many markets"),
         ("Strong-chewer option","Gorilla thick-cut line","Larger pieces","Heavy-duty grades","Pressed or thick rolls"),
       ], caption="Category comparison for buyers; check requirements for your market with your broker.")),
 
@@ -404,7 +404,7 @@ add("coffee-wood-vs-antler-nylon-rawhide","Natural chew toys",
       steps([
         ("Decide edible or non-edible","A treat and a toy sit in different categories, with different labels and customer expectations.","You know whether rawhide is even in the comparison."),
         ("Decide on the material story","Plant-based, animal-derived or synthetic.","A clear line for your product page and packaging."),
-        ("Check the import route","Animal-derived products often need veterinary documentation; coffee wood ships with plant-health documents.","No surprise at customs."),
+        ("Check the import route","Animal-derived products often need veterinary documentation; coffee wood is usually cleared with plant-health documents.","No surprise at customs."),
         ("Match strong chewers to a thick product","For coffee wood, that is the Gorilla line rather than a longer standard stick.","Fewer returns from dogs that work through a chew quickly."),
         ("Compare quotes at the same point in the supply chain","Same spec, saleable unit, pack, quantity and Incoterm.","Prices you can actually compare."),
       ])),
@@ -416,7 +416,7 @@ add("coffee-wood-vs-antler-nylon-rawhide","Natural chew toys",
         ("Cracks","Any cracked piece is rejected at grading"),
         ("Standard sizes","CC01 XS–XXL, 23–600 g"),
         ("Strong-chewer line","Gorilla GRLS–GRLXL, 155 g to 1.1 kg"),
-        ("Export documents","Seven, including phytosanitary and fumigation certificates"),
+        ("Export documents","Agreed per shipment and destination"),
         ("Minimum order","50 pcs per product"),
       ])),
 
@@ -441,7 +441,7 @@ add("coffee-wood-vs-antler-nylon-rawhide","Natural chew toys",
     image="vietpaw-coffee-wood-sizes.png",
     faqs=[
       ("Is coffee wood better than antler?",
-       "They suit different buyers. Coffee wood is plant-based and ships with plant-health documents; antler is animal-derived and may fall under "
+       "They suit different buyers. Coffee wood is plant-based and is usually cleared with plant-health documents; antler is animal-derived and may fall under "
        "animal by-product rules. Both are non-edible hard chews."),
       ("Is coffee wood a good rawhide alternative?",
        "For buyers who want a non-edible chew that does not soften, swell or develop an odour, yes. It is a toy, not a treat, so it replaces the "
@@ -449,10 +449,10 @@ add("coffee-wood-vs-antler-nylon-rawhide","Natural chew toys",
       ("Is a nylon chew biodegradable?",
        "No. Nylon is a synthetic polymer that does not biodegrade in normal disposal."),
       ("Does coffee wood need a veterinary certificate for export?",
-       "No. It is a wood article, not an animal by-product. It ships with phytosanitary and fumigation certificates among seven export "
-       "documents."),
+       "No. It is a wood article, not an animal by-product. Phytosanitary and fumigation certificates are arranged for the shipment where the "
+       "destination requires them."),
       ("Which option is best for strong chewers?",
-       "For coffee wood, the Gorilla line — thick-cut chews from GRLS (155–230 g) to GRLXL (550–900 g)."),
+       "For coffee wood, the Gorilla line — thick-cut chews from GRLS (155–230 g) to GRLXL (550–1,100 g)."),
       ("Can I say coffee wood is safer than rawhide?",
        "Avoid comparative safety claims without evidence. You can say factually that coffee wood does not soften, swell or develop an odour as it "
        "is worked."),
@@ -463,7 +463,7 @@ add("best-natural-chews-for-aggressive-chewers","Natural chew toys",
     "Choosing Natural Toys for Strong Chewers",
     "How retailers can respond to strong-chewer requests without confusing hardness, size or an aggressive-chewer label with guaranteed suitability.",
     answer("<strong>Short answer:</strong> for a strong chewer, the best natural option is a thick-cut coffee wood chew — VietPaw’s Gorilla "
-           "line, in four sizes from GRLS (155–230 g) to GRLXL (550–900 g) — given under supervision. Rope, coir and loofah toys are made for "
+           "line, in four sizes from GRLS (155–230 g) to GRLXL (550–1,100 g) — given under supervision. Rope, coir and loofah toys are made for "
            "tug, fetch or batting and can be pulled apart, so they are not chew toys for power chewers. No natural chew is indestructible: "
            "size it to the dog and replace it when it cracks or wears small."),
     [
@@ -528,7 +528,7 @@ add("best-natural-chews-for-aggressive-chewers","Natural chew toys",
     faqs=[
       ("What is the best natural chew for an aggressive chewer?",
        "A thick-cut coffee wood chew from VietPaw’s Gorilla line, used under supervision. It comes in four sizes, from GRLS (155–230 g) to "
-       "GRLXL (550–900 g)."),
+       "GRLXL (550–1,100 g)."),
       ("Are coffee wood chews indestructible?",
        "No. They are dense and usually wear into soft fibres, but a powerful chewer can split a stick or break a piece off. Nothing in this "
        "category is indestructible."),
@@ -551,14 +551,11 @@ add("how-long-do-coffee-wood-chews-last","Natural chew toys",
     "It is the question every customer asks and the one no honest supplier can answer with a number. We do not publish a figure in days or weeks, and this page sets out why, what determines the answer for an individual dog, and what to write on your product page instead of a promise you cannot keep.",
     [
     ("The short answer",
-      answer("Anywhere from a few days to several months, and the dog decides. A light gnawer may keep a size M "
-             "stick for two or three months; a determined chewer can reduce the same piece in under a week. There "
-             "is no published lifespan figure for coffee wood from us or from any other supplier, because "
-             "durability testing for chew toys would mean testing on animals and nobody in this category has "
-             "done it.")
-      + p("That is an unsatisfying answer for a product page, so the rest of this guide is about what to say "
-          "instead \u2014 and it turns out that a specific, honest answer converts better than a vague confident one, "
-          "because customers who buy on a lifespan promise are the ones who come back to complain.")),
+      answer("Anywhere from a few days to several months, and the dog decides. A gentle gnawer can keep one stick for "
+             "months, while a determined chewer can work through the same size in days. That describes the spread between "
+             "dogs; it is not a test result, and we do not publish an average or a guaranteed lifespan.")
+      + p("That is an unsatisfying answer for a product page, so the rest of this guide covers what to say instead, how "
+          "size changes the amount of wood a dog has to work through, and how to tell when a chew should be replaced.")),
 
     ("What actually drives the difference",
       p("Four variables account for most of the spread, and only two of them are under your control as a buyer.")
@@ -579,7 +576,7 @@ add("how-long-do-coffee-wood-chews-last","Natural chew toys",
          'stick for weeks or months; determined chewers get through one much faster. Choose the size that matches '
          'your dog\u2019s weight, supervise chewing, and replace the chew when it cracks, splinters or wears down '
          'small enough to swallow.\u201d</em></p></div>')
-      + p("Then publish the dimensions. A customer who can see that a size L is 19\u201320 cm long, 3.5\u20134.5 cm across and "
+      + p("Then publish the dimensions. A customer who can see that a size L is 3.5\u20134.5 cm across and "
           "120\u2013180 g can judge the value themselves, and a specific number builds more confidence than a vague "
           "superlative. The full table is on the "
           '<a href="/products/coffee-wood-dog-chew/">coffee wood chew product page</a>.')
@@ -590,14 +587,14 @@ add("how-long-do-coffee-wood-chews-last","Natural chew toys",
 
     ("When the chew has to be replaced",
       p("This is the part that matters more than lifespan, and it is a condition judgement rather than a calendar one.")
-      + fit(["The stick is intact, still comfortably larger than the dog\u2019s mouth, and the surface is worn smooth.",
-             "The dog is gnawing and shredding rather than trying to crack the piece.",
-             "Chewing is supervised and the chew is put away between sessions."],
-            ["It has cracked, split lengthwise or started breaking into hard pieces \u2014 remove it immediately.",
-             "It has worn down to a size the dog could swallow whole.",
-             "The dog has begun biting down to break pieces off rather than gnawing.",
-             "Any piece has come loose, or the dog is trying to swallow fragments rather than chew them."],
-            suit_head="Fine to keep in use", less_head="Replace it now")
+      + spec_table(["What you see","What it usually means","What to do"],[
+          ("Surface worn smooth or into soft fibres; stick intact","Normal gnawing wear","Keep using under supervision"),
+          ("A crack or a lengthwise split","The piece can break apart","Remove it now"),
+          ("Hard pieces breaking off, or fragments being swallowed","The dog is breaking the wood rather than gnawing it","Remove it and review whether this chew suits the dog"),
+          ("Worn short or thin enough to be swallowed whole","The size is no longer safe","Replace it"),
+          ("The dog bites down to crack the piece","Chewing style puts more force on the wood","Put it away; reconsider size or product, and ask a vet if teeth are a concern"),
+          ("Damp, soft, musty or visibly mouldy","Storage or transit moisture","Do not use it; keep the batch reference and photos, and tell your supplier"),
+        ], caption="A condition check to repeat during use. Condition decides, not the number of days.")
       + figure("/assets/img/coffee-wood-chew-size-row.jpg",
                "Hand holding four coffee wood chew sticks of increasing size for scale comparison",
                "Judge the replacement point against the dog\u2019s mouth, not against the original size. A stick that "
@@ -605,6 +602,18 @@ add("how-long-do-coffee-wood-chews-last","Natural chew toys",
       + p("A chew is not suitable for continued use just because wood remains. Never ask a customer to keep using a "
           "damaged item to reach an advertised number of days \u2014 which is one more reason not to advertise one.")
       + p(SAFETY)),
+
+    ("How much more wood is in the next size up",
+      p("Weight is the simplest guide to how much material a dog has to work through. These are the published reference bands "
+        "for three common sizes of the standard stick.")
+      + spec_table(["Size","Diameter","Weight band","Middle of the band"],[
+          ("M","2.5\u20133.5 cm","90\u2013110 g","about 100 g"),
+          ("L","3.5\u20134.5 cm","120\u2013180 g","about 150 g"),
+          ("XL","4.5\u20135.5 cm","230\u2013400 g","about 315 g"),
+        ], caption="Reference bands; coffee wood is a natural material and individual pieces vary.")
+      + p("At the middle of each band, an L carries about half as much again as an M, and an XL about twice as much as an L. "
+          "That does not translate into twice the number of days: chewing style still matters more, and a stick must suit the "
+          'dog before it is chosen for durability. Use the <a href="/guides/coffee-wood-chew-size-guide/">size guide</a> to match the dog first.')),
 
     ("Collecting feedback you can actually act on",
       p("If you want a real answer for your own range, the way to get it is customer-service records rather than a "
@@ -641,8 +650,7 @@ add("how-long-do-coffee-wood-chews-last","Natural chew toys",
        "rule instead; customers can judge value from a real specification."),
       ("Does a bigger size last longer?",
        "Usually yes, and by more than the length suggests. Material volume rises with the square of the diameter, so an "
-       "XL at 4.5\u20135.5 cm across holds considerably more wood than an L at 3.5\u20134.5 cm even though they differ by only "
-       "2\u20133 cm in length. Size up only if the dog\u2019s weight supports it \u2014 an oversized chew is awkward rather than "
+       "XL at 4.5\u20135.5 cm across holds considerably more wood than an L at 3.5\u20134.5 cm even though the difference in length is small. Size up only if the dog\u2019s weight supports it \u2014 an oversized chew is awkward rather than "
        "better."),
       ("Why does one stick last much longer than another of the same size?",
        "Coffee wood is a natural material and density varies from stem to stem, so two sticks in the same size band are "
@@ -650,8 +658,8 @@ add("how-long-do-coffee-wood-chews-last","Natural chew toys",
        "same density. Storage matters too: a stick that has picked up moisture works down faster."),
       ("Can I advertise that these last longer than rawhide?",
        "Only with a comparison you can evidence, and we are not aware of published data supporting it for this material. "
-       "What you can say factually is that coffee wood does not soften, swell or develop an odour as it is worked, which "
-       "is a different \u2014 and defensible \u2014 statement about how it behaves."),
+       "What you can say factually is that coffee wood is a non-edible chew that does not soften, swell or develop an odour as the dog works it, "
+       "which is a statement about behaviour during chewing, not about lifespan. Damp storage is a different matter: wood that absorbs moisture can soften."),
       ("When exactly should a customer throw the chew away?",
        "When it cracks or splits, when it starts breaking into hard pieces, when it has worn down small enough to swallow "
        "whole, or when the dog switches from gnawing to trying to crack pieces off. Condition decides, not the calendar."),
@@ -1064,8 +1072,8 @@ add("sustainable-pet-toy-materials-compared","Materials & claims",
 add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
     "Sourcing Natural Pet Toys from Vietnam: The First Order",
     "Plan a first natural pet toy order from Vietnam, covering the buying brief, samples, packaging, quality checks and shipment preparation.",
-    answer("<strong>Short answer:</strong> a first order of natural pet toys from Vietnam runs in six stages — brief, samples, quote, "
-           "approval, production and shipment. With VietPaw, plain goods take 8–10 days to produce for 50–200 pcs and 30–35 days by sea to the EU "
+    answer("<strong>Short answer:</strong> a first order of natural pet toys from Vietnam runs in seven steps — brief, samples, terms, "
+           "artwork for branded orders, production, shipment and receiving. With VietPaw, plain goods take 8–10 days to produce for 50–200 pcs and 30–35 days by sea to the EU "
            "or the US; orders with your own branding are confirmed per order. Start with 3 free samples, then a small stock-packed "
            "order from 50 pcs per product."),
     [
@@ -1073,11 +1081,20 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
       p("<dfn>Sourcing</dfn> here means buying finished pet toys directly from a Vietnamese manufacturer and importing them under your own "
         "name — as a brand, retailer, distributor or marketplace seller. Vietnam’s natural-material base is the reason buyers look here: "
         "coffee wood is collected in the Central Highlands, and coconut and loofah are grown in the country.")
-      + p("VietPaw manufactures four material collections — coffee wood, coconut fiber, hemp and loofah. Coffee wood is produced "
-          "at our two factories in Dak Lak and Gia Lai, and goods are shipped from our Ho Chi Minh City warehouse, where "
-          "packing, quality release and export documents are prepared; goods leave from Cat Lai port.")
-      + p("Most of the useful work on a first order happens before the purchase order: narrowing the assortment, approving a sample and "
-          "deciding what must be ready before the goods leave Vietnam.")),
+      + p('Production sites, ports and the checks you can ask for are set out on the <a href="/factory/">factory page</a>; this guide '
+          "is about the order itself. Most of the useful work on a first order happens before the purchase order: narrowing the "
+          "assortment, approving a sample and deciding what must be ready before the goods leave Vietnam.")),
+
+    ("An example first-order brief",
+      p("A brief does not need to be long. The example below is illustrative: replace each line with your own market, products and dates.")
+      + spec_table(["Brief line","Example entry","What it lets the supplier price or check"],[
+        ("Destination and channel","Hamburg, Germany; independent pet shops","Transit, Incoterm and the likely document list"),
+        ("Products and sizes","Coffee wood chew, sizes M and L","Sample selection, weights and pack format"),
+        ("Quantity","100 pcs of each size","The production-time band and carton count"),
+        ("Branding","Own hang tag; no printed box on the first run","Artwork steps and the print quantity to quote"),
+        ("Needed in warehouse","A target week, not only a ship date","Whether sampling, production and sea transit fit"),
+        ("Buyer requirements","Any retailer testing or labelling rule","What must be scoped and quoted separately"),
+      ])),
 
     ("First-order options compared",
       spec_table(["Option","Quantity","Packaging","Production time","Best for"],[
@@ -1097,25 +1114,22 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
         ("Agree the terms","Incoterm with a named place, payment, document list and inspection stage.","No gaps about who pays for what, or when."),
         ("Approve artwork (branded orders)","Logo, barcode, warnings and pack contents on a proof.","Locked print files; the production clock can start."),
         ("Release production","30% deposit for stock, 50% for a branded order.","8–10 days for 50–200 pcs; own-label confirmed per order."),
-        ("Inspect and ship","Final check, carton marks, seal number and the seven export documents.","Balance paid against documents; 30–35 days sea transit."),
+        ("Inspect and ship","Final check, carton marks, seal number and the agreed export documents.","Balance paid against documents; 30–35 days sea transit."),
         ("Receive and record","Count, inspect against the sample and log any issue with the batch reference.","A receiving report that improves the repeat order."),
       ])),
 
-    ("Documents and shipping data for every order",
-      spec_table(["Document or data","What it is","Why it matters"],[
-        ("Commercial Invoice","Goods, value and terms of sale","Customs valuation and duty"),
-        ("Packing List","Contents, cartons and weights","Clearance and receiving"),
-        ("Bill of Lading or Air Waybill","Transport contract and receipt","Taking delivery of the goods"),
-        ("Certificate of Origin","EUR.1 for the EU under the EVFTA; Form B as standard; Form VJ for Japan","Claiming preferential duty where the goods qualify"),
-        ("Phytosanitary Certificate","Plant-health certificate for plant-based goods","Required by many destinations for wood and fiber"),
-        ("Fumigation Certificate","Treatment record for the shipment","Wood and packaging import rules"),
-        ("Forest-Product Declaration","Proof of legal acquisition of the material","A prerequisite for the Certificate of Origin"),
-        ("Batch moisture readings","Coffee wood below 14% before packing","Available on request for your lot"),
-        ("Master carton","51 × 31 × 39 cm, 0.062 m³, 30 per pallet","Freight booking and warehouse planning"),
+    ("Export documents: what to ask for, and when",
+      spec_table(["Document or record","When to raise it","What to check"],[
+        ("Commercial Invoice and Packing List","Quotation, then again before dispatch","Product description, quantities, cartons, weights and contracting parties"),
+        ("Bill of Lading or Air Waybill","When the transport mode and Incoterm are agreed","Shipper, consignee, ports and cargo details match the invoice"),
+        ("Certificate of Origin","At quotation","The form that fits the destination, and whether the goods qualify for preferential duty"),
+        ("Phytosanitary and fumigation certificates","Before booking — they are issued against the shipment","Whether the destination requires them for your product"),
+        ("Forest-product declaration or other origin record","When the certificate or your customs entry calls for it","Ask your broker whether it is needed for this product and market"),
+        ("Batch moisture reading (coffee wood)","With the quality brief","The reading is linked to your lot; below 14% before packing"),
       ])
-      + p("We do not issue veterinary certificates — coffee wood is a wood article, not an animal by-product — or FSC certification, since "
-          "coffee is an agricultural crop outside its scope. Laboratory testing is arranged separately on request. Have your forwarder or "
-          "broker confirm the list for your destination before dispatch.")),
+      + p('Documents differ by product and destination, so agree the list with your broker and have it written into the quotation. '
+          'The <a href="/certifications/">testing and export-document page</a> explains the scope, including what we do not issue. '
+          'For carton size and freight data, see the <a href="/collections/coffee-wood/">coffee wood collection</a>.')),
 
     ("Approve the retail pack as carefully as the toy",
       p("Request a sample of the proposed pack, including label placement, barcode area and any protective wrapping. Check how the product "
@@ -1136,8 +1150,20 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
         ("Plain goods, 50–200 pcs","8–10 days","30–35 days","About 38–45 days"),
         ("Your own branding","Confirmed per order","30–35 days","Per order plus about 30–35 days"),
       ], caption="Add sample courier time, vessel booking, customs clearance and inland delivery.")
-      + p("A factory completion date is not a warehouse delivery date. When the first shipment arrives, record any differences while the "
-          "cartons and batch markings are still available. That receiving report is the foundation of a better repeat order.")),
+      + p("A factory completion date is not a warehouse delivery date. Put the sample courier, your own approval time and import "
+          "clearance on the same calendar before you promise a launch date.")),
+
+    ("When the first shipment arrives",
+      p("Check the delivery while the cartons and batch markings are still together. This receiving report is the foundation of a better repeat order.")
+      + spec_table(["Check","How","Keep as a record"],[
+        ("Count","Compare cartons and units with the packing list","Marked-up packing list"),
+        ("Condition","Open a carton from the middle of the stack, not only the nearest one","Photos of the container interior, affected cartons and stack position"),
+        ("Moisture (coffee wood)","Take your own pin-meter readings","Readings with size and batch reference"),
+        ("Sample match","Compare dimensions and appearance with the retained sample","Measurements and photos side by side"),
+        ("Pack and labels","Check artwork version, size labels and carton marks","A note of every difference"),
+      ])
+      + p('Photograph a problem before anything is disposed of. How a mould or weevil claim is assessed is described on the '
+          '<a href="/quality-control/">quality-control page</a>.')),
     ],
     ("See the VietPaw ordering process","/how-to-order/"),
     related=[("Manufacturing in Vietnam","/pet-toys-manufacturer-vietnam/"),("MOQ, pricing and lead times","/guides/pet-toy-moq-fob-pricing-lead-times/"),
@@ -1147,7 +1173,7 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
     faqs=[
       ("How long does a first order from Vietnam take?",
        "With VietPaw, about 38–45 days from production start to an EU or US port for a 50–200 pc plain order (8–10 days production plus 30–35 days "
-       "sea transit), or about 90–115 days with your own branding. Sample courier time, booking and clearance are extra."),
+       "sea transit). Orders with your own branding are confirmed per order; add the same sea transit. Sample courier time, booking and clearance are extra."),
       ("What is the smallest first order?",
        "Selected standard products start from 50 pcs per product. For coffee wood chews, the usual first steps are a Trial Box of 100 pcs or a Starting Box of 500 pcs; "
        "an own-label product carries the same 50 pcs minimum."),
@@ -1155,8 +1181,8 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
        "Yes, 3 free samples. You cover the courier, and standard samples are dispatched within 1 working day once the selection and courier "
        "arrangements are confirmed."),
       ("Which documents come with the shipment?",
-       "Seven: Commercial Invoice, Packing List, Bill of Lading or Air Waybill, Certificate of Origin, Phytosanitary Certificate, Fumigation "
-       "Certificate and a Forest-Product Declaration. Batch moisture readings are available on request."),
+       "The list is agreed per shipment: Commercial Invoice, Packing List and Bill of Lading or Air Waybill, plus a Certificate of Origin and "
+       "phytosanitary or fumigation certificates as your destination requires. Batch moisture readings are available on request."),
       ("Which port do goods ship from?",
        "Cat Lai, Ho Chi Minh City. Sea transit to the EU or the US is commonly quoted at 30–35 days port to port."),
       ("How can I check the supplier before ordering?",
@@ -1396,6 +1422,22 @@ add("private-label-oem-eco-pet-toys-explained","Sourcing & trade",
       + p("Allow separate time for development and production. A quote for making approved goods does not necessarily include the time spent "
           "refining a concept or revising artwork.")),
 
+    ("Which route fits your brief?",
+      spec_table(["Your situation","Likely route","Send first","Approve before bulk"],[
+        ("An existing product fits; you need your brand on it","Private label","Product, size, quantity, logo file","Unbranded sample, then branded sample and pack proof"),
+        ("An existing product nearly fits, but one part must change","OEM","Reference sample or drawing and the exact change","A prototype of the changed construction"),
+        ("You have your own design","OEM","Dimensioned drawing, materials and excluded components","Prototype against your drawing and tolerances"),
+        ("You have a play idea but no design","ODM","Target pet, use, market, price position and references","Concept, prototype and a written specification"),
+        ("You want to test demand before developing anything","Wholesale or private label","A short list of standard products","Samples and sell-through from a small first order"),
+      ])),
+
+    ("Five questions to settle with any supplier",
+      ul(["Is the standard design also sold to other buyers, and what would exclusivity cover?",
+          "Who owns the drawings, the developed design and any tooling, and where is that written?",
+          "Which changes need a new prototype or a new sample approval?",
+          "What is the print quantity for packaging, and who stores the unused stock?",
+          "Which costs are quoted separately: development, samples, engraving, printing, testing and freight?"])),
+
     ("The approval gates, step by step",
       steps([
         ("Agree the brief","Route (private label, OEM or ODM), intended pet and play type, market, target quantity and packaging.","A quote that separates development, branding, packaging and production."),
@@ -1421,13 +1463,13 @@ add("private-label-oem-eco-pet-toys-explained","Sourcing & trade",
        "At VietPaw, laser engraving starts at 50 pcs. An own-label product carries the same 50 pcs minimum; the print quantity for hang tags, labels or boxes is quoted separately."),
       ("Can I add my logo without printed packaging?",
        "Yes. Laser engraving on suitable coffee wood surfaces starts at 50 pcs and can ship in a standard pack; printed packaging is a separate "
-       "decision with its own 500-pc minimum."),
+       "decision, and its print quantity is confirmed in the quote."),
       ("Do I own the design?",
        "For a standard product sold under private label, no exclusivity is created unless you agree it. For OEM and ODM work, agree ownership and "
        "usage rights in writing before development starts."),
       ("How long does a private-label order take?",
-       "a per-order production schedule when the order carries your own label, printed box or engraving, most of it artwork approval and tooling. Add "
-       "30–35 days sea transit to the EU or the US. OEM and ODM projects get their own schedule after prototype approval."),
+       "There is no fixed figure: an order carrying your own label, printed box or engraving is confirmed per order, and artwork approval and "
+       "tooling take much of the time. Add 30\u201335 days sea transit to the EU or the US. OEM and ODM projects get their own schedule after prototype approval."),
     ],
     figures=[('laser-engraving-coffee-wood-chew.jpg','Laser engraving head marking a logo onto a coffee wood chew stick','Engraving is burned into the wood — nothing to peel off during chewing. From 50 pcs.'),('vacuum-bagged-chews-stacked.jpg','Coffee wood chews vacuum packed with a desiccant sachet, stacked ready for cartoning','Print quantities for tags, labels and boxes are quoted separately from engraving.'),('hemp-rope-ball-vacuum-packed-size-l.jpg','Hemp rope ball vacuum-packed with a size L label','Size label on the pack: the same reference should appear on the quote and the packing list.'),('laser-engraving-a-coffee-wood-chew.jpg','Laser engraving a logo onto a coffee wood chew','Engraving a logo directly onto the chew.'),('bagging-coffee-wood-chews-for-export.jpg','Staff bagging coffee wood chews before they go into the carton','Bagging ahead of your own retail pack.'),('palletised-export-cartons-with-size-labels.jpg','Palletised export cartons marked with size and quantity labels','Carton marks carry the size and quantity your packing list references.')])
 
@@ -1502,9 +1544,9 @@ add("pet-toy-moq-fob-pricing-lead-times","Sourcing & trade",
       steps([
         ("Send the brief","Product references, sizes, quantity per SKU, destination, sales channel and branding.","An itemised quote that separates product, branding, packaging and freight."),
         ("Approve samples","Select up to 3 free samples; you cover the courier. Standard samples leave within 1 working day of confirmation.","A physical reference with recorded dimensions."),
-        ("Approve artwork (branded orders only)","Logo, warnings, barcode and pack contents checked on a proof.","The stage that takes most of the 60–80-day window — start it early."),
+        ("Approve artwork (branded orders only)","Logo, warnings, barcode and pack contents checked on a proof.","Branded orders are scheduled per order and artwork approval takes much of that time — start it early."),
         ("Pay the deposit and release production","30% on a stock order, 50% on a branded order.","The production clock starts: 8–10 days for 50–200 pcs of plain goods; own-label confirmed per order."),
-        ("Inspect and document","Final check, packing, carton marks and the seven export documents.","Balance paid against the shipping documents."),
+        ("Inspect and document","Final check, packing, carton marks and the agreed export documents.","Balance paid against the shipping documents."),
         ("Ship and clear","Sea transit 30–35 days port to port, then import clearance and inland delivery.","Stock received, counted and inspected against the approved sample."),
       ])
       + spec_table(["Order type","Production","Sea transit","Planning total, factory to destination port"],[
@@ -1594,7 +1636,7 @@ add("pet-toy-safety-compliance-cpsia-reach","Compliance & risk",
         ("Component list","Per approved sample, on request"),
         ("Coffee wood composition","One untreated material — no glue, coating, preservative or colouring"),
         ("Laboratory testing","Arranged separately on request"),
-        ("Export documents","Seven with every order, including Certificate of Origin, phytosanitary and fumigation certificates"),
+        ("Export documents","Agreed per shipment: invoice, packing list, transport document and the certificates the destination requires"),
         ("Not issued","Veterinary certificates (not an animal by-product) and FSC certification (coffee is an agricultural crop)"),
       ])
       + p("Shipment documents such as origin or treatment certificates serve different purposes and are not substitutes for a product "
@@ -1812,8 +1854,8 @@ add("how-to-vet-an-eco-pet-toy-supplier","Compliance & risk",
         ("Sample and specification","A sample with written dimensions, components and tolerances","Photo approval only; “same as before”","3 free samples; dimensions recorded at approval"),
         ("Quality records","Checkpoints and a record linked to your lot","Generic certificate, no batch reference","Coffee wood: five QC checkpoints; moisture below 14% before packing, batch readings on request"),
         ("Product claims","Evidence matched to the exact product and pack","“Non-toxic”, “splinter-free” or “biodegradable” without scope","Claims limited to what is documented; testing arranged on request"),
-        ("Export documents","The document list for your destination","Unclear who issues the Certificate of Origin","Seven documents with every order"),
-        ("Capacity","A production slot for your SKU mix","Only an annual headline figure","No headline figure published; your slot confirmed in the quotation"),
+        ("Export documents","The document list for your destination","Unclear who issues the Certificate of Origin","Document list agreed per shipment and destination"),
+        ("Capacity","A production slot for your SKU mix","Only an annual headline figure","100,000 pieces a month across all product lines; your slot confirmed in the quotation"),
       ])),
 
     ("Supplier vetting, step by step",
@@ -1868,8 +1910,8 @@ add("how-to-vet-an-eco-pet-toy-supplier","Compliance & risk",
        "evidence. VietPaw provides dated photos and a video walkthrough on request, and inspection is arranged at the Ho Chi Minh "
        "City warehouse before the container is sealed."),
       ("Which documents should a natural pet toy supplier provide?",
-       "At minimum a Commercial Invoice, Packing List and transport document. For plant-based goods, expect a Certificate of Origin, "
-       "Phytosanitary and Fumigation Certificates; VietPaw also issues a Forest-Product Declaration."),
+       "At minimum a Commercial Invoice, Packing List and transport document. For plant-based goods, ask which of a Certificate of Origin, "
+       "phytosanitary and fumigation certificates your destination requires, and have them listed in the quotation."),
       ("How big should a first order be?",
        "Small enough to learn from. A stock-packed order from 50 pcs per product lets you check receiving quality and sell-through before "
        "committing to private label or container volume."),
@@ -1879,8 +1921,8 @@ add("how-to-vet-an-eco-pet-toy-supplier","Compliance & risk",
 add("coffee-wood-chew-size-guide","Natural chew toys",
     "Coffee Wood Chew Sizes: VietPaw's XS–XXL Reference",
     "Length, diameter and weight for all six coffee wood chew sizes, XS to XXL, with the dog weight band each size suits and how to confirm it on sample.",
-    answer("<strong>Short answer:</strong> VietPaw’s standard CC01 coffee wood chews come in six sizes, from XS (10 cm, 23–30 g, dogs up to "
-           "3 kg) to XXL (22–23 cm, 340–440 g, dogs of 20 kg and over). Choose by the dog’s weight band and go up one size for a dog at the top "
+    answer("<strong>Short answer:</strong> VietPaw’s standard CC01 coffee wood chews come in six sizes, from XS (10–11 cm, 23–30 g, dogs up to "
+           "3 kg) to XXL (22–23 cm, 325–600 g, dogs of 20 kg and over). Choose by the dog’s weight band and go up one size for a dog at the top "
            "of its band. For strong chewers, use the thick-cut Gorilla line (GRLS–GRLXL, 155 g to 1.1 kg) instead of stretching the standard range."),
     [
     ("How coffee wood chews are sized",
@@ -1935,7 +1977,7 @@ add("coffee-wood-chew-size-guide","Natural chew toys",
        "or a dog at the top of its band."),
       ("What size is best for a strong chewer?",
        "The thick-cut Gorilla line rather than a bigger standard stick. It runs from GRLS (5–6 × 8 cm, 155–230 g) to GRLXL (10–12 × 15 cm, "
-       "550–900 g)."),
+       "550–1,100 g)."),
       ("Why do two sticks of the same size weigh differently?",
        "Coffee wood is natural and its density varies. Grading controls the size band; the weight is published as a range."),
       ("How accurate is the length?",

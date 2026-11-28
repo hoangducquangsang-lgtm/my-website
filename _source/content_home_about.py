@@ -53,12 +53,12 @@ def home(root):
           "diameters, weights and carton counts \u2014 sits on the "
           '<a href="/products/coffee-wood-dog-chew/">product page</a>.')
         + spec_table(["Size", "Length", "Weight", "Reference dog weight", "Pcs per export carton"], [
-            ("XS", "10 cm", "23\u201330 g", "Up to 3 kg", "On request"),
+            ("XS", "10\u201311 cm", "23\u201330 g", "Up to 3 kg", "On request"),
             ("S", "13\u201314 cm", "35\u201345 g", "3\u20135 kg", "512"),
             ("M", "17\u201318 cm", "90\u2013110 g", "5\u20138 kg", "224"),
-            ("L", "19\u201320 cm", "120\u2013180 g", "8\u201312 kg", "126"),
-            ("XL", "21\u201322 cm", "230\u2013310 g", "12\u201320 kg", "85"),
-            ("XXL", "22\u201323 cm", "340\u2013440 g", "20 kg and over", "On request"),
+            ("L", "18\u201319 cm", "120\u2013180 g", "8\u201312 kg", "126"),
+            ("XL", "20\u201321 cm", "230\u2013400 g", "12\u201320 kg", "85"),
+            ("XXL", "22\u201323 cm", "325\u2013600 g", "20 kg and over", "On request"),
           ], caption="Reference figures for bulk-packed sticks. Coffee wood is a natural material and mass varies "
                      "within each band; dog weight is a starting point for choosing a size, not a veterinary "
                      "assessment. Retail-packed sets fit fewer units per carton.")

@@ -81,7 +81,7 @@ def build(root):
             ("Product/material test report","Named samples, methods, tested substances or physical properties","Blanket certification of every product and future batch"),
             ("QC / inspection record","Checks against an agreed specification for a sample or lot","Automatic legal approval in every country"),
             ("Export / shipment document","Origin, movement or treatment of specified goods","A universal pet-safety or sustainability certification")])),
-         section("Confirm documents for your shipment",p(CONTRACT_NOTICE)+p("VietPaw’s export-document offer covers: "+EXPORT_DOCS)+table(["Document","How to scope it"],[
+         section("Confirm documents for your shipment",p(CONTRACT_NOTICE)+p(EXPORT_DOCS)+table(["Document","How to scope it"],[
             ("Commercial invoice and packing list","Confirm product description, quantities, packages and contracting parties."),
             ("Certificate of Origin (CO)","Confirm the applicable form, issuing details and origin/destination requirements."),
             ("Fumigation Certificate","Confirm treatment applicability, covered goods, certificate details and destination requirements."),
@@ -301,7 +301,7 @@ def build_rfq(root):
     stats=('<div class="stats">'
         '<div><strong>40+</strong><span>Export markets</span></div>'
         '<div><strong>5</strong><span>Coffee wood QC checkpoints</span></div>'
-        '<div><strong>7</strong><span>Export documents per order</span></div></div>')
+        '<div><strong>50</strong><span>Pieces per product, starting MOQ on selected products</span></div></div>')
     steps_next=ul([
         "<strong>Within one business day.</strong> We confirm product availability, MOQ, sample terms and an indicative timeline.",
         "<strong>Sample selection.</strong> "+SAMPLES+" "+SAMPLE_DISPATCH,
@@ -316,7 +316,7 @@ def build_rfq(root):
 {stats}</div>
 <h3>Specifications before purchase</h3><p>Sizes, weights, moisture bands and carton data are published on the product and guide pages before you ask, so you can check them against your own brief first.</p>
 <h3>Five quality checkpoints</h3><p>Moisture, length tolerance, crack rejection, surface finish and packing are each checked and recorded against your lot.</p>
-<h3>Export documents with every order</h3><p>Seven documents ship with every order, the certificate of origin, phytosanitary certificate and fumigation certificate among them. The full list is below.</p>
+<h3>Export documents agreed per shipment</h3><p>The document list, including any certificate of origin, phytosanitary or fumigation certificate your destination needs, is confirmed in your quotation. The scope is set out below.</p>
 <h3>Samples</h3><p>{SAMPLES} {SAMPLE_DISPATCH}</p>
 <h3>Contact sales directly</h3><p><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="tel:{PHONE_TEL}">{PHONE}</a><br><a href="https://wa.me/{PHONE_TEL[1:]}">WhatsApp</a></p>
 <p class="small">Do not include payment-card information or confidential designs in this first enquiry. Request an agreed confidentiality process if needed.</p></div></div></section>

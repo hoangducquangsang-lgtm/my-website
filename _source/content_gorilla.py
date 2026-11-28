@@ -8,13 +8,13 @@ IMG = "/assets/img/"
 GORILLA_ROWS = [
     ("GRLS","5–6 × 8","155–230","60","9.3–13.8"),
     ("GRLM","6–8 × 10","260–350","52","13.5–18.2"),
-    ("GRLL","8–10 × 12","350–480","40","14.0–19.2"),
-    ("GRLXL","10–12 × 15","550–900","Built to a target carton weight","Confirmed per order"),
+    ("GRLL","8–10 × 12","350–480","52","18.2–25.0"),
+    ("GRLXL","10–12 × 15","550–1,100","Built to a target carton weight","Confirmed per order"),
 ]
 
 GORILLA_ENTRY = dict(name="Gorilla Coffee Wood Dog Chew",material="Coffee wood",collection="coffee-wood",group="Coffee Wood",
  image="gorilla-coffee-wood-chews-three-pieces.jpg",size="GRLS–GRLXL; four thick-cut sizes",moq="From 50 pcs per product, with your own label or plain.",
- lede="Thick-cut coffee wood chews for strong chewers — the same untreated coffee wood as our stick range, cut short and thick. Four sizes from GRLS (155–230 g) to GRLXL (550–900 g).",
+ lede="Thick-cut coffee wood chews for strong chewers — the same untreated coffee wood as our stick range, cut short and thick. Four sizes from GRLS (155–230 g) to GRLXL (550–1,100 g).",
  overview="",options=[],checks=[])
 
 def gorilla_sections(specifications):
@@ -22,7 +22,7 @@ def gorilla_sections(specifications):
     section("What the Gorilla line is",
         answer("The Gorilla line is VietPaw’s thick-cut coffee wood chew for strong chewers. It is the same coffee wood as our standard "
                "stick range, cut short and thick instead of long and slender, in four sizes from GRLS (5–6 × 8 cm, 155–230 g) to GRLXL "
-               "(10–12 × 15 cm, 550–900 g). Nothing is added to it, and nothing is done to it that is not done to a standard stick.")
+               "(10–12 × 15 cm, 550–1,100 g). Nothing is added to it, and nothing is done to it that is not done to a standard stick.")
         + p("Choose Gorilla when a dog gets through a standard chew within a weekend. For moderate chewers, the standard CC01 stick range "
             "(XS–XXL) remains the better fit — see the <a href=\"/products/coffee-wood-dog-chew/\">coffee wood dog chew</a> page.")
         + ul([
@@ -67,15 +67,15 @@ def gorilla_sections(specifications):
         ])),
 
     section("Amazon FBA and carton weights",
-        p("Standard Gorilla cartons for GRLS, GRLM and GRLL stay within Amazon’s 50 lb (22.7 kg) single-carton inbound limit. GRLXL "
-          "pieces range from 550 to 900 g, so a fixed count can push a carton over the limit; for FBA shipments GRLXL cartons are built to a "
+        p("At the counts above, GRLS and GRLM cartons stay within Amazon’s 50 lb (22.7 kg) single-carton inbound limit. A GRLL carton of 52 pieces can reach about 25 kg, so FBA shipments of GRLL need a lower count, confirmed in your quotation. GRLXL "
+          "pieces range from 550 to 1,100 g, so a fixed count can push a carton over the limit; for FBA shipments GRLXL cartons are built to a "
           "target weight rather than a fixed count. Tell us the channel when you request a quote.")
         + p(SEA_TRANSIT), True),
 
     section("Quality, moisture and documents",
         ul([MOISTURE,
             "Any cracked piece is rejected at grading. Roughly one piece in five is removed across the whole process.",
-            "Seven export documents ship with every order, including phytosanitary and fumigation certificates and a Certificate of Origin.",
+            "Export documents are agreed per shipment and listed in your quotation, including a Certificate of Origin and phytosanitary and fumigation certificates where the destination requires them.",
             "Pre-shipment inspection at our Ho Chi Minh City warehouse and batch moisture records are available on request."])
         + p(CAFFEINE)
         + p(SAFETY)),
@@ -84,7 +84,7 @@ def gorilla_sections(specifications):
 GORILLA_FAQ = [
     ("What is the Gorilla coffee wood chew?",
      "A thick-cut coffee wood chew for strong chewers — the same untreated coffee wood as our stick range, cut short and thick, in four sizes "
-     "from GRLS (155–230 g) to GRLXL (550–900 g)."),
+     "from GRLS (155–230 g) to GRLXL (550–1,100 g)."),
     ("Which Gorilla size should I choose?",
      "Choose a piece that stays much larger than the dog’s mouth throughout use. GRLXL (10–12 × 15 cm) is the most requested size; GRLL "
      "(8–10 × 12 cm) is the lower-cost entry point."),
@@ -94,7 +94,8 @@ GORILLA_FAQ = [
     ("What is the minimum order?",
      "50 pcs per product, plain or with your own label; the print quantity for a hang tag or printed box is confirmed in the quote."),
     ("Can I ship Gorilla chews to Amazon FBA?",
-     "Yes. GRLS, GRLM and GRLL cartons stay within the 50 lb (22.7 kg) inbound limit; GRLXL cartons are built to a target weight for FBA."),
+     "GRLS and GRLM cartons stay within the 50 lb (22.7 kg) inbound limit at the listed counts. A GRLL carton of 52 pieces can exceed it, "
+     "so its FBA count is confirmed in the quote; GRLXL cartons are built to a target weight."),
     ("Are samples free?",
      "Yes, 3 free samples; you cover the courier."),
 ]

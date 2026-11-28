@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Distinct commercial intents: manufacturer, service routes, factory and QC."""
-from content_helpers import publish, section, p, ul, table, cards, terms, trust_links, gallery, MOULD_COMMITMENT, SOURCE_OEM, LEAD, PRIVATE_LABEL, SAMPLES, SAMPLE_DISPATCH, QC_PROTOCOL, MOISTURE, RANGE_SCOPE
+from content_helpers import publish, section, p, ul, table, spec_table, steps, cards, terms, trust_links, gallery, INCOTERMS, PAYMENT, CARTON_NOTE, MOULD_COMMITMENT, SOURCE_OEM, LEAD, PRIVATE_LABEL, SAMPLES, SAMPLE_DISPATCH, QC_PROTOCOL, MOISTURE, RANGE_SCOPE
 from content_products import product_cards
 from common import SITES
 
@@ -46,77 +46,94 @@ def build(root):
         "Develop custom natural pet toys with VietPaw: specification review, prototypes, material selection, packaging and production approval in Vietnam.",
         "OEM & ODM Pet Toy Manufacturing",
         "Turn a drawing or product idea into an agreed manufacturing specification. Start with intended use, materials and dimensions, then work through prototype and production approval.",
-        [section("OEM or ODM: define the scope first",table(["Route","Starting point","Approval focus"],[
-            ("OEM","Your defined design/specification","Feasibility, tolerances and conformance to your brief"),
-            ("ODM","A design developed or adapted with our production team","Prototype, construction, ownership and final specification"),
-            ("Private label","An existing approved design","Branding and packaging rather than structural development")])+
-            p("These terms are used differently by suppliers. The written scope, deliverables and approvals matter more than the label.")),
-         section("Natural-material development options",ul([
-            "Coffee wood: stick dimensions, surface finish, engraving and wood/rope assemblies.",
-            "Coconut fiber: ball dimensions, winding or other coir constructions.",
-            "Hemp: rope geometry, knots, balls and connection details.",
-            "Loofah: silhouette, dimensions, stitching and optional fillings."])+
-            p(f'We develop designs and packaging at our own two factories — see our <a href="{SOURCE_OEM}">manufacturing and order information</a>. Material, construction, tooling, test and print requirements are quoted for the specific project.'),True),
-         section("The development and approval sequence",ul([
-            "<strong>Brief review:</strong> target pet, play context, destination, intended claims and indicative volume.",
-            "<strong>Feasibility:</strong> material availability, workable dimensions, manufacturing method and cost drivers.",
-            "<strong>Prototype:</strong> review form, finish, attachments and complete component list.",
-            "<strong>Design approval:</strong> freeze drawings, reference sample, artwork and inspection criteria.",
-            "<strong>Production release:</strong> confirm commercial terms, timing, quality records and change control."],True)),
+        [section("OEM or ODM: define the scope first",table(["Route","Who brings the design","What you approve"],[
+            ("OEM","You supply a design, drawing, reference or a defined change","Feasibility, tolerances and conformance to your brief"),
+            ("ODM","Developed or adapted with our production team","Concept, prototype, ownership terms and the final specification")])+
+            p('Suppliers use these terms differently, so write down the scope, deliverables and approvals. If an existing design already fits and only the branding changes, that is <a href="/services/private-label-pet-toys/">private label</a>, a shorter route.')),
+         section("What can be developed, by material",table(["Material","What can change","What to confirm on the prototype"],[
+            ('<a href="/collections/coffee-wood/">Coffee wood</a>',"Stick dimensions, surface finish, engraving and wood/rope assemblies","Length (±3 mm on the stick line), grading of the natural diameter, cracks, edge finish and attachment security"),
+            ('<a href="/collections/coconut-fiber/">Coconut fiber</a>',"Ball dimensions, winding and other coir constructions","Winding, diameter, loose fiber, core and binding components"),
+            ('<a href="/collections/hemp-fiber/">Hemp</a>',"Rope geometry, knots, balls and connection details","Knots, strand shedding, dimensions and pull points"),
+            ('<a href="/collections/loofah/">Loofah</a>',"Silhouette, dimensions, stitching and optional fillings","Dryness, seams, attachments, filling and shape consistency")])+
+            p("Coffee wood is produced at our two factories in Dak Lak and Gia Lai. For other materials, have the production location confirmed in your quotation. Material, construction, tooling, test and print requirements are quoted for the specific project."),True),
+         section("The development sequence, gate by gate",steps([
+            ("Brief review","Send the target pet, play context, destination, intended claims and indicative volume.","A shared description of what is being developed."),
+            ("Feasibility","We review material availability, workable dimensions, manufacturing method and cost drivers.","A decision on what can be made, and what must change."),
+            ("Prototype","Review form, finish, attachments and the complete component list. Prototype cost and timing are quoted separately.","A physical sample with your written comments."),
+            ("Design approval","Freeze the drawings, reference sample, artwork and inspection criteria.","One specification both sides inspect against."),
+            ("Production release","Confirm commercial terms, timing, quality records and how later changes are approved.","A scheduled order; changes go back through approval.")])),
+         section("What moves the cost and the schedule",table(["Factor","Why it matters","Settle it at"],[
+            ("New construction or tooling","Adds development work before any bulk production","Feasibility"),
+            ("Materials and excluded components","Changes sourcing, assembly and the claims you can make","Brief review"),
+            ("Prototype revisions","Each round adds sampling and courier time","Prototype"),
+            ("Testing your market or retailer requires","Laboratory work is arranged and quoted separately","Brief review"),
+            ("Packaging and artwork","Printed packaging has its own print quantity","Design approval"),
+            ("Quantity per SKU and reorder forecast","Separates development economics from reorder economics","Quotation")])+
+            p('The 50-piece starting MOQ applies to selected standard products and own-label runs; it is not a universal custom-development minimum. A custom project is scheduled after prototype approval, and sea transit is additional.'),True),
          section("Where development work happens",
             gallery([
               ("grading-chews-at-the-packing-bench.jpg","Sample grading at the bench."),
               ("laser-engraving-a-coffee-wood-chew.jpg","Engraving trials on the actual material."),
+              ("moisture-meter-reading-on-coffee-wood-chew.jpg","Moisture is part of the specification."),
               ("cut-coffee-wood-billets.jpg","Billets the construction is cut from."),
-            ]),True),
-         section("What to include in your OEM RFQ",table(["Input","Why it matters"],[
+            ])),
+         section("What to include in your OEM or ODM request",table(["Input","Why it matters"],[
             ("Drawing / reference and dimensions","Makes the design and tolerance discussion concrete"),
             ("Target pet, use and market","Informs construction, instructions and the test brief"),
             ("Materials and excluded components","Prevents unexpected blends, cores or finishes"),
             ("Quantity per SKU and forecast","Separates development economics from reorder economics"),
             ("Packaging and barcode files","Defines printing, assembly and carton requirements"),
             ("Ownership / confidentiality expectations","Allows terms to be agreed before sharing sensitive design files")])+
-            p("Design exclusivity, intellectual-property ownership and confidentiality are negotiated terms, not automatic benefits. Request an agreed process before sending sensitive files."),True),
-         section("Timing and cost boundaries",terms("Custom designs are quoted by construction and order size. The 50-piece starting MOQ is not a universal custom-development minimum.")+trust_links())],
+            p("Design exclusivity, intellectual-property ownership and confidentiality are negotiated terms, not automatic benefits. If you need a confidentiality agreement before sending design files, ask and we will arrange it.")+
+            p('Planning the commercial side: <a href="/guides/pet-toy-moq-fob-pricing-lead-times/">MOQ, pricing and lead times</a> · <a href="/how-to-order/">samples and payment</a> · <a href="/certifications/">testing and export documents</a>.')+
+            p('<a class="btn btn-primary" href="/request-a-quote/">Send your development brief</a>'),True)],
         active="Manufacturing",image="/assets/img/process-laser-engraving.jpg",
-        faqs=[("Can you copy a competitor's design?", "Provide a design you are entitled to use and describe your functional needs. Ownership and permission must be resolved before development."),
+        faqs=[("Who owns a design developed for my brand?", "Agree it in writing before development starts. Ownership, usage rights, territory and any exclusivity are negotiated terms and are not created automatically by placing an order."),
+              ("Can you copy a competitor's design?", "Provide a design you are entitled to use and describe your functional needs. Ownership and permission must be resolved before development."),
               ("Can a new design be finished in seven days?", "Do not assume so. Standard sampling and custom prototyping are different stages; timing depends on complexity, revisions and testing."),
               ("Do I need a prototype for a repeat order?", "Use a version-controlled approved sample. Re-sampling may be needed when materials, construction or packaging change.")])
     publish(root,"/services/private-label-pet-toys/","Private Label Pet Toys | Natural Materials | VietPaw",
         "Private-label pet toys from the same 50 pcs minimum, with custom hang tags and printed boxes quoted on their print quantity. Coffee wood laser engraving is available separately from 50 pcs.",
         "Private-Label Pet Toys for Your Brand",
         "Put your identity on an existing natural-material design, with an own-label product carrying the same 50 pcs minimum. Agree the product sample, labels, artwork and packaging before production.",
-        [section("Start with an existing product, then define the brand presentation",product_cards(["coffee-wood-dog-chew","hemp-fiber-ball","loofah-cat-toy"])+
-            p("Private label is suited to buyers who want a branded range without beginning with a new product construction. A changed shape or assembly may move the brief into OEM/ODM development.")),
-         section("Branding options by surface and pack",table(["Option","Typical application","What to approve"],[
-            ("Laser engraving — from 50 pcs","Suitable coffee wood surfaces","Logo size, placement, contrast and effect on the surface"),
-            ("Custom hang tag / label — print quantity quoted","Fiber toys and shaped products","Attachment, legibility, material and product identification"),
-            ("Custom printed box — print quantity quoted","Single products or assortment sets","Dieline, print, fit, coating and pack dimensions"),
-            ("Individual or bulk wrapping","Protection and handling","Bag specification, packing count and any required warning language")]),True),
-         section("A pack brief that prevents avoidable revisions",ul([
+        [section("Choose the product, then the branding that suits it",table(["Starting product","Branding that suits it","Check on the sample"],[
+            ('<a href="/products/coffee-wood-dog-chew/">Coffee wood dog chew</a>',"Laser engraving on the wood, hang tag, label or printed box","Logo legibility across natural grain and on narrow sizes"),
+            ('<a href="/products/coconut-fiber-dog-ball/">Coconut fiber dog ball</a>',"Hang tag, label or printed packaging","Tag attachment and loose fiber around it"),
+            ('<a href="/products/hemp-fiber-ball/">Hemp ball</a>',"Hang tag, label or printed packaging","Tag attachment, size identification and strand shedding"),
+            ('<a href="/products/loofah-cat-toy/">Loofah cat toy</a>',"Hang tag, label or printed packaging","Shape protection inside the pack")])+
+            p('Private label keeps the existing construction and changes the presentation. A changed shape or assembly moves the brief into <a href="/services/oem-odm-pet-toy-manufacturing/">OEM or ODM development</a>.')),
+         section("Branding options and starting quantities",table(["Option","Starting quantity","What to approve"],[
+            ("Laser engraving on coffee wood","50 pcs, charged separately","Logo size, placement, contrast and effect on the surface"),
+            ("Custom hang tag or label","Print quantity quoted","Attachment, legibility, material and product identification"),
+            ("Custom printed box — ivory board or unbleached kraft, no plastic window or laminate","Print quantity quoted","Dieline, print, fit and pack dimensions"),
+            ("Individual or bulk wrapping","Quoted with the order","Bag specification, packing count and any required warning language")])+
+            p("An own-label product starts at the same 50 pcs as a plain one. The packaging print quantity can be a separate figure, so ask who keeps any unused tags or boxes."),True),
+         section("What to send for artwork and packaging",ul([
             "Brand name, logo file, approved colors and contact information for the relevant market.",
             "Product name, complete material description, size and intended use.",
             "Supervision and replacement instructions appropriate to the product.",
-            "Barcode artwork from the buyer and clear unit/set/carton identification.",
-            "Any environmental or performance claim with evidence and scope."])+
+            "Barcode artwork from the buyer and clear unit, set and carton identification.",
+            "Any environmental or performance claim, with its evidence and scope."])+
             p("A natural-material toy in a plastic film is not a plastic-free pack. Confirm coatings, inks, glue and wrapping before approving final sustainability language.")),
-         section("Minimums and commercial scope",p(PRIVATE_LABEL)+
-            p("Selected standard products and laser engraving on suitable coffee wood surfaces start at 50 pcs. Engraving alone is a separate option; it does not lower the minimum for a private-label run with custom printed packaging.")+
-            p(SAMPLES+" "+SAMPLE_DISPATCH)+p(LEAD)+
-            p("Ask the quote to distinguish product cost, engraving, label printing, box printing, artwork support, media and freight. Do not assume customization is free.")+
-            p('<a href="/solutions/amazon-sellers/">Amazon preparation</a> · <a href="/solutions/eco-pet-shops/">Eco-retail packaging</a> · <a href="/solutions/startup-brands/">Startup launch planning</a>'),True),
+         section("From logo file to approved pack",steps([
+            ("Approve the unbranded product","Choose the product and size, and request samples.","A reference for material, size and finish."),
+            ("Send files and the pack brief","Logo, label text, barcode, warnings and pack contents.","A quote that separates product, engraving, printing and artwork support."),
+            ("Check the print proof","Review wording, barcode, dimensions and placement.","A locked artwork version."),
+            ("Approve a branded sample","Check the engraving or print on the real material and inside the pack.","The physical reference for production and reorders."),
+            ("Release production","Pay the 50% deposit that applies to an order with your own label or printed box; the balance is due against shipping documents.","A production date confirmed for your order."),
+            ("Reorder against the same reference","Quote the approved artwork version and component list; approve any change first.","Repeat orders that match.")]),True),
+         section("Minimums, samples and timing",table(["Item","Private-label planning figure"],[
+            ("Minimum","50 pcs per product"),
+            ("Samples","3 free standard samples; you cover the courier"),
+            ("Production time","Confirmed per order with your label, box or engraving"),
+            ("Sea transit","30–35 days port to port to the EU or the US, after production")])+
+            p('Selling through a particular channel? See <a href="/solutions/amazon-sellers/">Amazon preparation</a>, <a href="/solutions/eco-pet-shops/">eco-retail packaging</a> or <a href="/solutions/startup-brands/">startup launch planning</a>.')),
          section("Branding and packing, photographed",
             gallery([
               ("laser-engraving-a-coffee-wood-chew.jpg","Laser engraving on a coffee wood chew."),
               ("bagging-coffee-wood-chews-for-export.jpg","Bagging ahead of your own pack."),
               ("vacuum-packs-layered-in-export-carton.jpg","Packs layered into the export carton."),
-            ]),True),
-         section("Approval and reorder control",ul([
-            "Approve the unbranded product and size.",
-            "Approve a branded physical sample and packaging proof.",
-            "Record the approved artwork version and component list.",
-            "Confirm quote, lead time, inspection and shipping requirements.",
-            "Reorder against the same reference, with changes approved before production."],True)+trust_links())],
+            ])+trust_links(),True)],
         active="Manufacturing",image="/assets/img/process-laser-engraving.jpg",
         faqs=[("Can I use my own logo?", "Yes. Engraving is for suitable wood surfaces; fiber toys usually use tags, labels or branded packaging."),
               ("Is private label the same as exclusivity?", "No. Brand presentation does not automatically make an existing product design exclusive. Discuss any exclusivity separately."),
@@ -130,19 +147,39 @@ def build(root):
             ("Cat toys","Cat-specific balls and loofah play shapes.","/cat-toys/"),
             ("Material collections","Compare the four natural-material routes.","/materials/")])+
             p("Use one or two sample-approved products to establish the range, then add complementary designs where your retail data or distributor demand supports them. A broad catalogue is not a requirement to buy every format.")+p(RANGE_SCOPE)),
+         section("Wholesale order sizes and production time",spec_table(["Order size","Production time, plain goods","Typical use"],[
+            ("From 50 pcs per product","8–10 days for 50–200 pcs","Trying a line; sizes can be mixed inside the 50"),
+            ("Trial Box, 100 pcs (coffee wood)","8–10 days","Comparing sizes before a wider order"),
+            ("Starting Box, 500 pcs (coffee wood)","10–15 days","A first stocking order for a shop group or marketplace"),
+            ("200–1,000 pcs","10–15 days","Regular replenishment"),
+            ("1,000–5,000 pcs","25–27 days","Distributor or seasonal programme"),
+            ("Full 20 ft container","30–45 days","Container supply; the count depends on the pack configuration")],
+            caption="Stock sizes are picked from our Ho Chi Minh City warehouse. Production times exclude sampling and transit; orders with your own branding are confirmed per order."),True),
+         section("Carton data for freight planning",table(["Coffee wood reference","Pack","Pieces per master carton"],[
+            ("S3CC01S","Size S, pack of 3","300"),
+            ("CC01M","Size M, single","120"),
+            ("CC01L","Size L, single","100"),
+            ("CC01XL","Size XL, single","50")])+
+            p(CARTON_NOTE+' Other packs and mixed orders are calculated before the proforma; see the <a href="/products/coffee-wood-dog-chew/">full packing table</a>. Pallet and container counts are confirmed for your packed order.')),
          section("A comparable wholesale quote",table(["Quote line","Confirm before purchase"],[
             ("Product and size","Reference SKU, dimensions, materials and tolerance"),
-            ("Quantity","Minimum per SKU, size and packaging design"),
+            ("Quantity","Minimum per product, size mix and any packaging print quantity"),
             ("Unit and packaging cost","What is included in each stated price"),
-            ("Carton configuration","Units per pack/carton, carton size and gross weight"),
+            ("Carton configuration","Units per pack and carton, carton size and gross weight"),
             ("Commercial basis","Currency, validity, payment and named-place Incoterm"),
             ("Additional services","Testing, inspection, artwork or other quoted costs"),
             ("Delivery plan","Production slot, transport mode and destination responsibilities")]),True),
-         section("Mixed SKUs and volume planning",p("A mixed order combines approved line items; it does not erase each item's minimum. Confirm whether separate sizes or designs can share cartons and how retail units are identified. For a combo box, check that every item and the outer pack are specified.")+
+         section("Incoterms, payment and shipping",table(["Term","Wholesale planning information"],[
+            ("Incoterms",INCOTERMS),
+            ("Payment",PAYMENT),
+            ("Sea transit","30–35 days port to port from Cat Lai to the EU or the US; inland delivery and clearance are additional"),
+            ("Samples","3 free samples; you cover the courier, which may be credited against a first qualifying order"),
+            ("Export documents",'Agreed per shipment and destination — see <a href="/certifications/">testing and export documents</a>')])),
+         section("Mixed SKUs and volume planning",p("A mixed order combines approved line items. Confirm the minimum for each product, whether separate sizes or designs can share cartons and how retail units are identified. For a combo box, check that every item and the outer pack are specified.")+
             p("Volume pricing depends on product mix and packaging efficiency. Ask for relevant quantity breaks rather than assuming the same discount tiers for wood sticks, hand-shaped loofah and printed boxes.")+
-            p('<a href="/solutions/wholesalers/">Distributor supply planning</a> and <a href="/solutions/retail-chains/">retail-chain preparation</a> address recurring orders and rollout needs.')),
+            p('<a href="/solutions/wholesalers/">Distributor supply planning</a> and <a href="/solutions/retail-chains/">retail-chain preparation</a> address recurring orders and rollout needs.'),True),
          section("Stock, picking and dispatch",
-            p("Standard sizes that are already packed are picked from our Ho Chi Minh City warehouse; anything else follows the published production ladder, 8\u201310 days for 50\u2013200 pcs up to 30\u201345 days for a full 20 ft container.")+
+            p("Standard sizes that are already packed are picked from stock; anything else follows the production times above.")+
             gallery([
               ("warehouse-stock-of-packed-cartons.jpg","Packed cartons held as stock."),
               ("forklift-moving-an-export-pallet.jpg","Picking a pallet for dispatch."),
@@ -150,10 +187,11 @@ def build(root):
               ("stretch-wrapped-pallet-of-export-cartons.jpg","Wrapped and staged for collection."),
               ("forklift-loading-a-pallet-into-the-container.jpg","Loading into the container."),
               ("container-loaded-with-export-cartons.jpg","A loaded container before the doors close."),
-            ])),
-         section("Samples and repeat orders",terms()+p("Keep an approved sample, artwork version and carton configuration for reorders. A production change should be reviewed before it becomes a receiving-quality problem.")+trust_links(),True)],
+            ])+
+            p("Keep an approved sample, artwork version and carton configuration for reorders, and review any production change before it becomes a receiving problem.")+trust_links())],
         active="Manufacturing",image="/assets/img/pallet-stack-inspection.jpg",
         faqs=[("Is there a universal wholesale price list?", "Request current pricing for the actual product, quantities and pack. Catalogue examples are not binding quotations."),
+              ("Can sizes be mixed within the minimum?", "Yes. Sizes can be mixed inside the 50 pcs minimum for a product. Confirm the size split and carton plan in the quotation."),
               ("Do you sell every type of pet product?", "This website focuses on coffee wood, coconut fiber, hemp and loofah pet toys, rather than an all-category pet-supply offer."),
               ("Can I order without my own branding?", "Discuss a standard wholesale configuration. Custom packaging and development are separate options.")])
     publish(root,"/factory/","Pet Toy Factory Vietnam | Process & Verification | VietPaw",
