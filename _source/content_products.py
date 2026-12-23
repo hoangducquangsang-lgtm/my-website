@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 """Product specifications grounded in our product sheets."""
 from common import BASE_URL, BRAND
-from content_helpers import (publish, section, p, ul, table, cards, terms, trust_links, SAFETY, SAFETY_DOG_CHEW, MOISTURE,
+from content_helpers import (publish, section, p, ul, table, cards, terms, full_terms, trust_links, SAFETY, SAFETY_DOG_CHEW, MOISTURE,
                              answer, fit, steps, spec_table, figure, media, CARTON, SEA_TRANSIT,
                              INCOTERMS, PAYMENT, CAFFEINE, WEAR_BEHAVIOUR, SIZE_ADVICE, ORDER_TIERS,
-                             GORILLA, gorilla_table)
+                             GORILLA, gorilla_table, proof_strip, inline_cta)
 
 # Figures aligned 2026-11-20 with the published wholesale specification on
 # coffeewoodchew.com, which the owner confirms is the official source for coffee wood.
@@ -18,11 +18,16 @@ COFFEE_SIZES = [
 ]
 def coffee_size_table():
     return spec_table(
-        ["Size","Reference SKU","Length (cm)","Diameter (cm)","Weight (g)","Reference dog weight","Pcs per carton, single pack"],
-        [(a,b,c,d,e,f,g) for (a,b,c,d,e,f),g in zip(COFFEE_SIZES,COFFEE_CARTON)],
-        caption="Reference specification supplied for the VietPaw range. Coffee wood is a natural material: outline, grain and mass vary within each band. Dog weight is a starting reference for choosing a size, not a veterinary suitability assessment. Carton counts are for bulk-packed sticks; retail-packed and multi-piece sets fit fewer units per carton. Confirm the current size sheet, tolerances and carton data against your approved sample.")
+        ["Size","Reference SKU","Length (cm)","Diameter (cm)","Weight (g)","Reference dog weight","Pcs per carton, bulk packing","Pcs per carton, retail single pack"],
+        [(a,b,c,d,e,f,h,g) for (a,b,c,d,e,f),h,g in zip(COFFEE_SIZES,COFFEE_CARTON_BULK,COFFEE_CARTON)],
+        caption="Reference specification supplied for the VietPaw range. Coffee wood is a natural material: outline, grain and mass vary within each band. Dog weight is a starting reference for choosing a size, not a veterinary suitability assessment. Both carton counts are for a 51 \u00d7 31 \u00d7 39 cm master carton: bulk packing holds loose sticks, retail single pack holds one stick per retail pack. Confirm the current size sheet, tolerances and carton data against your approved sample.")
 
+# Owner confirmation 2026-12-23: two different pack counts, never to be mixed. Bulk packing: loose
+# sticks in the master carton. Retail packing (single): each stick in its own retail pack.
+COFFEE_CARTON_BULK = ["On request","512","224","126","85","On request"]
 COFFEE_CARTON = ["On request","On request","120","100","50","On request"]
+CARTON_FAQ = ("Bulk packing, loose sticks: S 512, M 224, L 126, XL 85 pieces per master carton. Retail packing, one stick per "
+              "pack: M 120, L 100, XL 50. XS and XXL are confirmed on request. The master carton is 51 × 31 × 39 cm for both.")
 
 # Pieces per master carton by pack configuration, from the official wholesale specification.
 COFFEE_PACKING = [
@@ -44,7 +49,7 @@ COFFEE_PACKING = [
 
 def coffee_packing_table():
     return spec_table(["Reference SKU","Configuration","Sets per carton","Pieces per carton"],COFFEE_PACKING,
-        caption="Master carton 51 \u00d7 31 \u00d7 39 cm as packed (0.062 m\u00b3). Any other pack configuration is calculated for the combination before a proforma is issued.")
+        caption="Retail packing. Master carton 51 \u00d7 31 \u00d7 39 cm as packed (0.062 m\u00b3). Bulk counts for loose sticks are in the size table. Any other pack configuration is calculated for the combination before a proforma is issued.")
 
 COFFEE_TOLERANCE = [
     ("Finished moisture","Below 14% before packing","Pin-type meter reading taken on the finished batch and again before the container is sealed. Ask for the reading filed against your lot."),
@@ -87,19 +92,19 @@ PRODUCTS = {
  checks=["Confirm size, diameter and weight bands against the approved reference sample.","Inspect edges, surface finish and visible cracks; agree unacceptable defects before production.",MOISTURE+" Agree drying, storage and packing requirements, including the measurement method and batch record."]),
 "gorilla-coffee-wood-dog-chew":None,
 "coconut-fiber-cat-ball":dict(name="Coconut Fiber Cat Ball",material="Coconut fiber",collection="coconut-fiber",group="Coconut Fiber",
- image="coconut-fiber-ball-top-view.jpg",size="Size and diameter selected by sample",moq="Request the current per-size minimum; selected standard lines start from 50 pcs.",
+ image="coconut-fiber-ball-top-view.jpg",size="Size and diameter selected by sample",moq="From 50 pcs per product on selected standard lines; sizes can be mixed inside the 50.",
  lede="A textured coconut-husk fiber ball for supervised batting and chasing. Build a cat-focused assortment with sample-approved dimensions, secure construction and private-label tags.",
  overview="This product uses coconut husk fiber as its headline material. Confirm the full construction, including any core, binding thread, adhesive or decorative attachment, before approving composition and environmental claims. Cat and dog versions should not be treated as interchangeable just because a photo looks similar.",
  options=["Choose the diameter and finished weight for the cat range; no dog-size chart is reused here.","Approve winding, surface texture and any internal or binding components.","Use a branded tag or small paper box; define whether units are sold singly or as a set."],
  checks=["Check for loose strands and attachment security before packing.","Compare sample diameter, mass and construction across the order.","Reject musty or visibly contaminated units and define clean, dry storage conditions."]),
 "coconut-fiber-dog-ball":dict(name="Coconut Fiber Dog Ball",material="Coconut fiber",collection="coconut-fiber",group="Coconut Fiber",
- image="coconut-fiber-ball-sizes-with-rope-toy.jpg",size="S: 4–6 cm; M: 6–8 cm; L: 8–10 cm (catalogue reference)",moq="Request MOQ by size and construction; selected standard lines start from 50 pcs.",
+ image="coconut-fiber-ball-sizes-with-rope-toy.jpg",size="S: 4–6 cm; M: 6–8 cm; L: 8–10 cm (catalogue reference)",moq="From 50 pcs per product on selected standard lines; sizes can be mixed inside the 50.",
  lede="A natural-texture ball for supervised fetch and carry play. Quote the diameter, finished weight, fiber construction and packing format your dog-toy range needs.",
  overview="Coconut fiber offers a different texture from molded rubber or plastic. The approved sample should determine winding density, size and construction; the material name alone does not establish durability, bounce, buoyancy or suitability for power chewing.",
  options=["Specify S, M or L only together with measurable dimensions and an approved sample.","Choose individual, multi-pack or assortment presentation; quote each component of a mixed box.","Private-label tags and box artwork can carry your handling instructions and product identification."],
  checks=["Check diameter, mass, winding consistency and loose fiber against the agreed sample.","Confirm there are no unapproved changes to the core or binding materials.","Review labeling, carton count and moisture protection before shipment."]),
 "hemp-fiber-ball":dict(name="Hemp Fiber Rope Ball",material="Hemp fiber",collection="hemp-fiber",group="Hemp Fiber",
- image="hemp-rope-balls-three-sizes.jpg",size="S: 4–5 cm; M: 6–7 cm; L: 8–9 cm (catalogue reference)",moq="Confirm MOQ by size; selected standard hemp products start from 50 pcs.",
+ image="hemp-rope-balls-three-sizes.jpg",size="S: 4–5 cm; M: 6–7 cm; L: 8–9 cm (catalogue reference)",moq="From 50 pcs per product on selected standard lines; sizes can be mixed inside the 50.",
  lede="A wound hemp-fiber ball for supervised interactive play. Compare three catalogue diameter bands and agree fiber composition, knot construction and packaging before ordering.",
  overview="Our supplied 2026 catalogue lists hemp balls in three sizes. A ball without a handle and a ball-with-rope are different products: identify the exact construction in the quote. Fiber identity, any blend and all binding components should be declared for the selected item.",
  options=["Catalogue reference diameters: S 4–5 cm, M 6–7 cm, L 8–9 cm; confirm current tolerances.","Choose the standalone ball or discuss a separately specified rope-handle version.","Use branded tags and paper packaging; do not laser-engrave loose fiber as though it were wood."],
@@ -123,9 +128,10 @@ IMG = "/assets/img/"
 
 def coffee_wood_sections(specifications):
     return [
+    proof_strip(),
     section("What a coffee wood dog chew actually is",
         answer("A coffee wood dog chew is a length of seasoned coffee-tree stem, cut to size, shaped and surface-finished into a chew. It is cut from the stem wood — not the bean, not the cherry — with no added flavouring, glue, coating, preservative or colouring. The piece your customer opens is one plant material and nothing else.")
-        +p("The wood comes from mature Robusta coffee stems in Vietnam's Central Highlands — Dak Lak, Gia Lai and Dak Nong. Growers take out the trees that have stopped paying their way and leave the rest alone, so these stems are material that already existed and previously went to firewood or were burned off in the field. Nobody fells a coffee tree that is still yielding cherries. Because coffee is a crop and not a commercial timber species, it has no entry in standard timber databases, so there is no published Janka hardness or density figure for it. Anyone quoting one is estimating.")
+        +p("The wood comes from mature Robusta coffee stems in Vietnam's Central Highlands — Dak Lak and Gia Lai. Growers take out the trees that have stopped paying their way and leave the rest alone, so these stems are material that already existed and previously went to firewood or were burned off in the field. Nobody fells a coffee tree that is still yielding cherries. Because coffee is a crop and not a commercial timber species, it has no entry in standard timber databases, so there is no published Janka hardness or density figure for it. Anyone quoting one is estimating.")
         +p(CAFFEINE)
         +p("Density and grain vary from stem to stem, which is why the size bands below are graded rather than machined, and why two sticks of the same size will not weigh exactly the same. That variation is inherent to the material, not a defect.")
         +media(ul([
@@ -139,7 +145,9 @@ def coffee_wood_sections(specifications):
 
     section("Specification",
         specifications+coffee_size_table()
-        +"<h3>Pieces per carton by pack configuration</h3>"+coffee_packing_table()
+        +inline_cta("Not sure which sizes fit your customers? Test them first.", "Request This Size as a Free Sample")
+        +"<h3>Retail packing: pieces per carton by pack configuration</h3>"+coffee_packing_table()
+        +inline_cta("Need a mixed carton or your own pack configuration?", "Get Carton &amp; FOB Pricing")
         +"<h3>Gorilla line for strong chewers</h3>"+p(GORILLA)+gorilla_table()
         +"<h3>Measured limits and process figures</h3>"
         +spec_table(["Parameter","Figure","What it means in practice"],COFFEE_TOLERANCE,
@@ -151,7 +159,7 @@ def coffee_wood_sections(specifications):
         ,True),
 
     section("How the chew is made",
-        p("Five checkpoints sit between a raw stem and a sealed carton. The sequence below is the part of the process we publish; drying temperatures, cycle times and the order of the drying stages are treated as proprietary and are not disclosed.")
+        p("Five checkpoints sit between a raw stem and a sealed carton. The main steps are below. Drying temperatures, drying times and the order of the drying stages are proprietary and are not published.")
         +steps([
             ("Intake and seasoning",
              "Stems arrive by trailer from scattered plots across a collection season and are held before processing — roughly a year, until green, flexible wood has become pale, light and hard.",
@@ -177,10 +185,10 @@ def coffee_wood_sections(specifications):
         +figure(IMG+"grading-chews-before-packing.jpg","Hand holding a coffee wood stick above a crate of graded pieces","Grading. Any cracked piece is removed at this bench.")
         +"</div>"),
 
-    section("Is it the right chew for this dog?",
-        answer("Coffee wood suits moderate, persistent chewers that work at a chew rather than trying to crack it. For strong chewers, choose the thicker Gorilla line below rather than a standard stick.")
+    section("Which customers this chew suits",
+        answer("Coffee wood suits moderate, persistent chewers that work at a chew rather than trying to crack it. For strong chewers, choose the thicker Gorilla line rather than a standard stick.")
         +fit(
-          ["Dogs that gnaw and shred rather than bite down hard, where a chew is expected to last weeks.",
+          ["Dogs that gnaw and shred rather than bite down hard.",
            "Customers who want a single-material, plastic-free chew and will read a supervision instruction.",
            "Ranges that already sell rawhide alternatives and need something that does not soften or swell.",
            "Retailers who can stock two or three sizes and advise on sizing at the till."],
@@ -195,7 +203,7 @@ def coffee_wood_sections(specifications):
     section("How to specify and order",
         steps(COFFEE_STEPS)
         +p(ORDER_TIERS)
-        +p('Comparing it against what you already stock? See <a href="/guides/coffee-wood-vs-antler-nylon-rawhide/">coffee wood versus antler, nylon and rawhide</a>, <a href="/guides/coffee-wood-chew-size-guide/">how to size a chew to the dog</a> and <a href="/guides/how-long-do-coffee-wood-chews-last/">how long a chew actually lasts</a>.')),
+        +p('Comparing it against what you already stock? See <a href="/guides/coffee-wood-vs-antler-nylon-rawhide/">coffee wood versus antler, nylon and rawhide</a> and <a href="/guides/coffee-wood-chew-size-guide/">how to size a chew to the dog</a>.')),
 
     section("Branding and packaging",
         media(p("Laser engraving burns your mark into the wood surface. There is no ink, no label and nothing to peel off, which is why it survives a chew better than a printed sleeve. Engraving needs a reasonably flat area, so placement is approved on a sample per size rather than assumed.")
@@ -209,17 +217,17 @@ def coffee_wood_sections(specifications):
         +p('Pricing for engraving and printed packaging is quoted with your order — we do not publish a per-piece figure here. See <a href="/services/private-label-pet-toys/">private label</a> for branding an approved design, or <a href="/services/oem-odm-pet-toy-manufacturing/">OEM/ODM</a> if the construction itself changes.'),True),
 
     section("Packing, cartons and shipping",
-        p(CARTON)+p(SEA_TRANSIT)
+        p('This specification is also summarised in <a href="/de/">German</a>, <a href="/fr/">French</a>, <a href="/es/">Spanish</a> and <a href="/ja/">Japanese</a>.')+p(CARTON)+p(SEA_TRANSIT)
         +spec_table(["Shipping detail","Reference"],[
             ("HS code","4421.99 — confirm the classification your own customs broker will use."),
             ("Master carton","51 × 31 × 39 cm, 0.062 m³"),
             ("Per pallet / 20 ft / 40 ft","Calculated for the actual pack configuration, not published as a fixed count"),
             ("Port of loading","Cat Lai, Ho Chi Minh City"),
-            ("Transit reference","30–35 days port to port, EU or US"),
+            ("Transit reference","28–45 days port to port, EU or US"),
             ("Incoterms",INCOTERMS),
             ("Payment",PAYMENT),
             ("Documents","Certificate of Origin, fumigation certificate, phytosanitary certificate, packing list, commercial invoice and bill of lading, subject to destination requirements. Batch moisture readings on request."),
-        ], caption="Planning references. Carton counts assume bulk-packed sticks; confirm the figures for your own packed SKU before booking freight.")
+        ], caption="Planning references. Carton counts depend on the pack configuration (see the tables above); confirm the figures for your own packed SKU before booking freight.")
         +p("<strong>The most common mistake in this category is moisture, and it happens at sea rather than at our factory.</strong> A sealed container cools overnight, water condenses on the steel and drips onto the top layers of cargo. Damage concentrated on the top layer and toward the doors points to condensation in transit; bloom spread evenly through the stack, including the middle and bottom, points to goods that were packed wet. Hanging desiccant in the container is inexpensive relative to a claim and is the single most useful addition for a monsoon-season sailing.")
         +media(ul(["Keep one sealed bag per lot and open it at month six — it tells you whether a later problem came from the shipment or from your own warehouse.",
                    "Store on pallets away from exterior walls and roller shutters, out of direct sun and away from metal-roofed structures.",
@@ -229,28 +237,28 @@ def coffee_wood_sections(specifications):
                "Coffee wood chews vacuum packed with a desiccant sachet before cartoning",
                "Vacuum packed with a desiccant sachet. Most mould claims trace back to the voyage, not the bench.")),
 
-    section("Order terms",terms("From 50 pcs per product on standard coffee wood sticks. Engraving, rope combinations and custom boxes are quoted separately.")
+    section("Order terms",full_terms("From 50 pcs per product on standard coffee wood sticks. Engraving, rope combinations and custom boxes are quoted separately.")
         +trust_links(),True),
     ]
 
 
 COFFEE_FAQ = [
- ("Is coffee wood safe for dogs?",
-  "It is safe in the sense that the standard stick is a single untreated plant material with no glue, coating, preservative or colouring, cut from stem wood rather than from the bean or cherry. It is not risk-free: any chew can break into pieces that should not be swallowed, and a strong chewer should have the thicker Gorilla line. Sell it with a supervision instruction and a replace-when-damaged instruction, and size it to the dog."),
- ("Does coffee wood splinter?",
-  "It can. Neither we nor any other supplier in this category has published test data showing that it cannot, and an independent dog trainer has documented a stick that began breaking into hard pieces during use. We do not use the phrase \u201csplinter-free\u201d and we would advise you not to print it either. What the process does control is cracking: any cracked piece is removed at grading."),
- ("How long does one chew last?",
-  "There is no published figure, because lifespan is set by the dog rather than by the material \u2014 a light gnawer may keep a size M stick for months while a determined chewer reduces the same piece in days. Size, moisture and how much time the dog actually spends with it all move the answer. Our guide on chew lifespan sets out what to tell customers instead of quoting a number."),
+ ("What safety wording should a coffee wood listing carry?",
+  "State that it is a non-edible chew toy for supervised use, to be sized to the dog and replaced when damaged. You can say the standard stick is one untreated plant material with no glue, coating, preservative or colouring. Do not call it risk-free: any chew can break into pieces that should not be swallowed. Point strong chewers to the thicker Gorilla line."),
+ ("Can I print \u201csplinter-free\u201d on the pack?",
+  "No. Neither we nor any other supplier in this category has published test data to support it, and an independent dog trainer has documented a stick that began breaking into hard pieces during use. What the process does control is cracking: any cracked piece is removed at grading."),
+ ("What can I tell customers about how long a chew lasts?",
+  "Do not print a number. No lifespan figure is published for coffee wood, because the dog sets it rather than the material. Accurate retail copy is: size the chew to the dog, supervise, and replace it when it cracks or wears small enough to swallow."),
  ("Can coffee wood chews be private labelled?",
   "Yes, in two ways. Laser engraving burns your mark into the wood and starts at 50 pcs on suitable surfaces. An own-label product carries the same 50 pcs minimum as a plain one, and printed packaging \u2014 hang tags, labels, boxes \u2014 is quoted with its own print quantity. Engraving and printing are priced separately, so a small engraved trial run is possible before you commit to printed packaging."),
  ("What moisture level are the chews packed at, and how do I verify it?",
   "Below 14%, measured with a pin-type meter on the finished batch and photographed, then read again before the container is sealed. Ask for the reading filed against your lot number, and if the shipment matters, have a third party witness the moisture reading, measure a sample, photograph the carton marks and witness stuffing before the doors close."),
  ("How many pieces fit in a carton and a container?",
-  "Pieces per master carton depend on the pack configuration: 120 for a size M single, 100 for a size L single, 50 for a size XL single, 300 for a pack of three in size S. The master carton is 51 \u00d7 31 \u00d7 39 cm as packed (0.062 m\u00b3), one size across the range. Pallet and container counts are calculated for the combination you order rather than published as fixed figures, so confirm them for your own pack format before you cost the freight."),
+  CARTON_FAQ+" A retail pack of three in size S holds 300 pieces per carton. Pallet and container counts are calculated for the combination you order rather than published as fixed figures, so confirm them for your own pack format before you cost the freight."),
  ("What documents come with the shipment?",
   "Certificate of Origin, fumigation certificate, phytosanitary certificate, packing list, commercial invoice and bill of lading, subject to what the destination requires. Batch moisture readings are available on request. Phytosanitary and fumigation certificates are issued per shipment and cannot be produced after the fact, so list them with the booking."),
  ("Coffee wood or olive wood \u2014 what is the practical difference?",
-  "Olive wood has published timber data (roughly 980 kg/m\u00b3 dried, Janka around 2,710 lbf) because it is a commercial timber; coffee is a crop, so no equivalent figures exist. For an EU buyer the bigger difference is usually logistics: EU-sourced olive wood needs no customs entry, no duty and no phytosanitary certificate and can be reordered in small quantities, while coffee wood is a 30\u201335 day sea shipment with an import entry. Neither material can support digestibility or dental-benefit claims."),
+  "Olive wood has published timber data (roughly 980 kg/m\u00b3 dried, Janka around 2,710 lbf) because it is a commercial timber; coffee is a crop, so no equivalent figures exist. For an EU buyer the bigger difference is usually logistics: EU-sourced olive wood needs no customs entry, no duty and no phytosanitary certificate and can be reordered in small quantities, while coffee wood is a 28\u201345 day sea shipment with an import entry. Neither material can support digestibility or dental-benefit claims."),
 ]
 
 from content_answers import PRODUCT_ANSWERS, PRODUCT_FAQS
@@ -268,7 +276,7 @@ def build(root):
         image="/assets/img/"+d["image"]
         specifications=table(["Specification","Details"],[
             ("Manufacturer and exporter",BRAND),
-            ("Material",d["material"]+"; confirm complete component list"),
+            ("Material",d["material"]),
             ("Sizes",d["size"]),("MOQ",d["moq"]),
             ("Branding","Laser engraving for suitable wood; labels, tags or boxes for fiber products."),
             ("Sample","Request a sample of this exact product and chosen packaging."),
@@ -289,10 +297,9 @@ def build(root):
             section("Product overview",(answer(PRODUCT_ANSWERS[slug]) if slug in PRODUCT_ANSWERS else "")+p(d["overview"])),
             section("Product specifications",specifications,True),
             section("Sizes, formats and private-label options",ul(d["options"])+p('For branding an existing item, see <a href="/services/private-label-pet-toys/">private-label pet toys</a>. For structural changes, use our <a href="/services/oem-odm-pet-toy-manufacturing/">OEM/ODM development service</a>.')),
-            section("Quality control and use instructions",ul(d["checks"])+p(SAFETY_DOG_CHEW if "dog" in slug else SAFETY)+trust_links(),True),
-            section("Packaging, samples and export planning",terms(d["moq"],wood=False)+p("Natural-material products are not interchangeable with their packaging. Confirm the bag film, paper coating, inks, adhesive and desiccant separately, especially for a plastic-free retail brief.")),
-            section("Recommended buyers and related products",p("Suitable sourcing conversations include pet brands, wholesalers and retailers building a sample-approved natural-material range. Marketplace acceptance and retail suitability remain specific to your listing and target market.")+
-                p(f'<a href="/collections/{d["collection"]}/">Explore the {d["group"].lower()} wholesale collection</a> or <a href="/services/wholesale-pet-products/">plan a mixed-product wholesale order</a>.'),True)]
+            section("Quality control and use instructions",ul(d["checks"])+p(SAFETY)+trust_links(),True),
+            section("Wholesale terms and range planning",terms(d["moq"],wood=False)+
+                p(f'<a href="/collections/{d["collection"]}/">About {d["group"].lower()} as a material</a> or <a href="/services/wholesale-pet-products/">plan a mixed-product wholesale order</a>.'))]
         schema={"@context":"https://schema.org","@type":"Product","@id":BASE_URL+path+"#product",
             "name":d["name"],"description":d["lede"],"url":BASE_URL+path,"image":BASE_URL+image,
             "material":d["material"],"brand":{"@id":BASE_URL+"/#brand","@type":"Brand","name":BRAND},
@@ -300,16 +307,14 @@ def build(root):
         coffee = slug=="coffee-wood-dog-chew"
         publish(root,path,
             "Gorilla Coffee Wood Chew for Strong Chewers — Wholesale | VietPaw" if gorilla else
-            "Coffee Wood Dog Chew — Sizes, Specification & Wholesale | VietPaw" if coffee
+            "Private Label Coffee Wood Dog Chews: Sizes XS–XXL | VietPaw" if coffee
               else d["name"]+" | Wholesale & Private Label | VietPaw",
             ("Thick-cut coffee wood chews for strong chewers: GRLS\u2013GRLXL, 155 g to 1.1 kg, carton data, FBA notes. From 50 pcs per product; own label at the same 50 pcs minimum." if gorilla else
              "Six sizes XS–XXL with lengths, diameters, weights and carton counts. Packed below 14% moisture, ±3 mm length tolerance, five QC checkpoints. Wholesale and private label from Vietnam."
              if coffee else
              f'Source {d["name"].lower()} from Vietnam. Review sizes, sample options, private-label packaging and order requirements before requesting a quote.'),
-            "Gorilla Coffee Wood Chew for Strong Chewers" if gorilla else "Coffee Wood Dog Chew Sticks" if coffee else d["name"]+" — Wholesale & Private Label",
+            "Gorilla Coffee Wood Chew for Strong Chewers" if gorilla else "Private Label Coffee Wood Dog Chew Sticks" if coffee else d["name"]+" — Wholesale & Private Label",
             d["lede"],sections,image=image,product=d["name"],
             trail=[("Home","/"),(d["group"],"/collections/"+d["collection"]+"/"),(d["name"],None)],
-            faqs=GORILLA_FAQ if gorilla else COFFEE_FAQ if slug=="coffee-wood-dog-chew" else [("Can I order this exact sample?", "Yes, request the product, size and packaging combination. Samples are free — up to 3 per request; you cover the courier. We confirm availability and the courier cost before dispatch."),
-                  ("Are the photos and dimensions a binding specification?", "No. Photos show the range and natural variation. The agreed sample, drawing and purchase-order specification define the supplied product."),
-                  ("Is private labeling available?", "Discuss the artwork, packaging and order quantity with us. New shapes, printed boxes and special finishes may have separate minimums and costs.")] + PRODUCT_FAQS.get(slug, []),
+            faqs=GORILLA_FAQ if gorilla else COFFEE_FAQ if slug=="coffee-wood-dog-chew" else PRODUCT_FAQS.get(slug, []),
             schemas=[schema])

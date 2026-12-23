@@ -54,7 +54,7 @@ for route, data in manifest.items():
     check_schema(doc.schemas)
     organization = next(item for item in doc.schemas if item.get("@type") == "Organization")
     assert organization["name"] == "VietPaw", route
-    assert "legalName" not in organization, route
+    assert organization.get("legalName") == "WINVN INT CO., LTD", route
     if route in EXPECTED_TITLES:
         assert doc.title == EXPECTED_TITLES[route], (route, doc.title)
     if route == "/contact/":

@@ -5,7 +5,7 @@ from common import BASE_URL, BRAND, page, write_page, breadcrumb_html
 from guide_dates import GUIDE_UPDATED_DATES, updated_time
 from content_helpers import (section, p, ul, table, cards, rfq_bar, FTC, CPSC, ECHA, AAHA,
                              answer, fit, steps, spec_table, figure, SAFETY_DOG_CHEW as SAFETY)
-from content_products import coffee_size_table
+from content_products import coffee_size_table, CARTON_FAQ
 from content_helpers import GORILLA, gorilla_table
 
 ARTICLES=[]
@@ -78,8 +78,7 @@ add("olive-wood-vs-coffee-wood-dog-chews","Natural chew toys",
       p("A loose olive stick quoted ex-works in Spain and a boxed, barcoded coffee wood SKU delivered to your warehouse are not comparable "
         "prices. Match the specification, the saleable unit, the packaging, the quantity and the Incoterm, then add inspection, testing, "
         "transport, duties and handling.")
-      + p("For coffee wood the planning figures are: export master carton 51 \u00d7 31 \u00d7 39 cm (0.062 m\u00b3) holding 120 pieces of "
-          "size M, 100 of size L or 50 of size XL packed loose; HS code commonly 4421.99; sea transit roughly 28\u201345 days port to port "
+      + p("For coffee wood the planning figures are: export master carton 51 \u00d7 31 \u00d7 39 cm (0.062 m\u00b3) holding 224 pieces of size M, 126 of size L or 85 of size XL in bulk packing, or 120, 100 and 50 as retail single packs; HS code commonly 4421.99; sea transit roughly 28\u201345 days port to port "
           "to the EU or the US, before inland legs and clearance. Hanging desiccant is cheap relative to a moisture claim and is the single "
           "most useful addition for a monsoon-season sailing.")),
 
@@ -103,13 +102,13 @@ add("olive-wood-vs-coffee-wood-dog-chews","Natural chew toys",
       ("Is olive wood harder than coffee wood?",
        "There is no published comparison. Olive wood has standardised timber figures of about 2,710 lbf Janka and 980 kg/m\u00b3 dried; coffee "
        "is an agricultural crop that has never been through that testing, so no comparable number exists. Anyone quoting one is estimating."),
-      ("Which lasts longer, olive wood or coffee wood?",
-       "It depends far more on the dog than on the species. Both are hard woods that wear down gradually; a power chewer can break a piece off "
+      ("Which of the two can I describe as longer-lasting?",
+       "Neither, without your own test data. Wear depends far more on the dog than on the species. Both are hard woods that wear down gradually; a power chewer can break a piece off "
        "either. For coffee wood, match strong chewers to the thick-cut Gorilla line rather than a longer standard stick."),
       ("Is coffee wood cheaper than olive wood?",
        "The ex-factory price is usually lower, but the landed cost depends on freight and order size. Sea transit from Vietnam runs roughly "
        "28\u201345 days port to port, so for small frequent EU reorders olive wood can land cheaper despite a higher unit price."),
-      ("Are both safe for dogs?",
+      ("What safety wording fits both materials?",
        "Both are untreated non-edible wood toys for supervised play. Neither supports a splinter-free, dental or digestibility claim. Choose a "
        "size the dog cannot swallow whole and replace damaged pieces."),
       ("Can I stock both in the same range?",
@@ -126,7 +125,7 @@ add("where-does-coffee-wood-come-from","Natural chew toys",
     answer("<strong>Short answer:</strong> our coffee wood is the stem of Robusta coffee plants aged 20 years and over, grown on smallholder "
            "plots in Vietnam's Central Highlands \u2014 principally Dak Lak and Gia Lai. Growers remove trees that have stopped yielding "
            "economically as part of normal replanting; the stems, which previously went to firewood or were burned off in the field, are cut to billets of roughly 50\u201370 cm "
-           "in the field, held about a year in ventilated shade, then machined, dried below 14% moisture and graded at our factory."),
+           "in the field, air-seasoned for about a year, then machined, dried below 14% moisture and graded at our factory."),
     [
     ("The plant, not a forest",
       p("Coffee wood is the woody stem of <dfn>Coffea canephora</dfn> \u2014 Robusta \u2014 which is the variety that dominates Vietnam's "
@@ -154,7 +153,7 @@ add("where-does-coffee-wood-come-from","Natural chew toys",
     ("From plot to sealed carton",
       steps([
         ("Collection at the plantation edge","Stems from scattered smallholder plots are cut to billets and lifted by hand onto trailers.","Intake arrives across a collection season rather than in container loads."),
-        ("Seasoning","Billets are held about a year in ventilated shade.","Green stems that were heavy, dark and flexible become pale, light and hard."),
+        ("Seasoning","Billets are air-seasoned for about a year.","Green stems that were heavy, dark and flexible become pale, light and hard."),
         ("Cutting and shaping","Stems are cross-cut to the length band, bark removed, surface finished.","Sizes follow the natural stem and vary slightly piece to piece."),
         ("Controlled drying","Shaped pieces are racked for the drying stages.","Finished moisture below 14%. Most rejection happens here \u2014 pieces that were going to crack crack on the rack."),
         ("Grading and packing","Pieces are sorted into diameter bands, cracked pieces pulled, moisture measured and the carton marks checked against the packing list.","A sealed carton whose marks and moisture record match the paperwork."),
@@ -272,9 +271,9 @@ add("natural-dog-chew-toys-guide","Natural chew toys",
     faqs=[
       ("What are natural dog chew toys made of?",
        "Plant materials such as coffee wood, coconut fiber (coir), hemp and loofah, rather than rubber, nylon or plastic."),
-      ("Are natural chew toys edible?",
+      ("Can I list natural chew toys as edible?",
        "No. A coffee wood stick or a coir ball is a toy, not food. Pieces and loose fibres should not be swallowed."),
-      ("Which natural chew is best for a strong chewer?",
+      ("Which natural chew should I stock for strong chewers?",
        "A thick-cut coffee wood chew from the Gorilla line, in four sizes from GRLS (155–230 g) to GRLXL (550–1,100 g)."),
       ("How many products should a first range have?",
        "Usually three to five, each with a distinct job, in two or three sizes each. It is easier to explain and to reorder than a long list."),
@@ -282,7 +281,7 @@ add("natural-dog-chew-toys-guide","Natural chew toys",
        "Start from the dogs your customers own. For coffee wood, the CC01 table links each size to a reference dog weight; go up one size for "
        "keen chewers and use Gorilla for strong chewers."),
       ("Can I mix materials in one order?",
-       "Yes. Minimums are confirmed per product and size in the quotation, and samples can cover several lines."),
+       "Yes. Each product has its own minimum, and sizes can be mixed inside it. Samples can cover several lines."),
     ],
     figures=[('shiba-inu-chewing-coffee-wood-stick.jpg','A Shiba Inu lying on the floor gnawing a coffee wood chew stick',"Gnawing rather than cracking. Chewing style decides which material suits a dog, more than the dog's weight does."),('coconut-fiber-ball-with-rope-toy.jpg', 'Coconut fiber ball beside a knotted coir rope toy', 'Fetch and carry is a different job from chewing — give each product one role in the range.'),('coconut-fiber-balls-and-rope-toy.jpg','Two coconut fiber balls of different sizes and a knotted rope toy','Balls and rope from the same coir line — one material, three formats.'),('coffee-wood-chew-size-row.jpg', 'Coffee wood chew sticks laid out from smallest to largest', 'The graded size range, smallest to largest.')])
 
@@ -371,7 +370,7 @@ add("are-coffee-wood-chews-safe-for-dogs","Natural chew toys",
        "Contact a vet, especially if the piece was large or the dog shows discomfort, vomiting or changes in appetite. Do not keep using a chew "
        "that is breaking apart."),
     ],
-    figures=[('coffee-wood-chew-grain-detail.jpg','Close-up of a finished coffee wood chew stick showing grain and surface finish','One untreated plant material: no glue, coating, preservative or colouring.'),('grading-chews-before-packing.jpg','Hand holding a coffee wood stick above a crate of graded pieces','Grading. Any cracked piece is pulled out at this bench.'),('coffee-wood-chews-three-in-vacuum-pack.jpg','Three coffee wood chews sealed in a clear vacuum bag','Vacuum-packed at our warehouse: the bag keeps the wood at its packing moisture until it is opened.'),('shiba-inu-chewing-coffee-wood-stick.jpg', 'A dog lying on the floor gnawing a coffee wood chew stick', 'Supervised chewing with a correctly sized stick.'),('coffee-wood-chew-single-stick.jpg', 'A single finished coffee wood chew stick on a white background', 'Check the surface and both ends before the first use.')])
+    figures=[('coffee-wood-chew-grain-detail.jpg','Close-up of a finished coffee wood chew stick showing grain and surface finish','One untreated plant material: no glue, coating, preservative or colouring.'),('grading-chews-before-packing.jpg','Hand holding a coffee wood stick above a crate of graded pieces','Grading. Any cracked piece is pulled out at this bench.'),('coffee-wood-chews-three-in-vacuum-pack.jpg','Three coffee wood chews sealed in a clear vacuum bag','Vacuum-packed at the factory: the bag keeps the wood at its packing moisture until it is opened.'),('shiba-inu-chewing-coffee-wood-stick.jpg', 'A dog lying on the floor gnawing a coffee wood chew stick', 'Supervised chewing with a correctly sized stick.'),('coffee-wood-chew-single-stick.jpg', 'A single finished coffee wood chew stick on a white background', 'Check the surface and both ends before the first use.')])
 
 add("coffee-wood-vs-antler-nylon-rawhide","Natural chew toys",
     "Coffee Wood, Antler, Nylon or Rawhide: What Are You Comparing?",
@@ -440,10 +439,10 @@ add("coffee-wood-vs-antler-nylon-rawhide","Natural chew toys",
              ("Natural material comparison","/guides/sustainable-pet-toy-materials-compared/")],
     image="vietpaw-coffee-wood-sizes.png",
     faqs=[
-      ("Is coffee wood better than antler?",
+      ("Should I stock coffee wood or antler?",
        "They suit different buyers. Coffee wood is plant-based and is usually cleared with plant-health documents; antler is animal-derived and may fall under "
        "animal by-product rules. Both are non-edible hard chews."),
-      ("Is coffee wood a good rawhide alternative?",
+      ("Can I range coffee wood as a rawhide alternative?",
        "For buyers who want a non-edible chew that does not soften, swell or develop an odour, yes. It is a toy, not a treat, so it replaces the "
        "chewing activity rather than the food."),
       ("Is a nylon chew biodegradable?",
@@ -451,7 +450,7 @@ add("coffee-wood-vs-antler-nylon-rawhide","Natural chew toys",
       ("Does coffee wood need a veterinary certificate for export?",
        "No. It is a wood article, not an animal by-product. Phytosanitary and fumigation certificates are arranged for the shipment where the "
        "destination requires them."),
-      ("Which option is best for strong chewers?",
+      ("Which option should I range for strong chewers?",
        "For coffee wood, the Gorilla line — thick-cut chews from GRLS (155–230 g) to GRLXL (550–1,100 g)."),
       ("Can I say coffee wood is safer than rawhide?",
        "Avoid comparative safety claims without evidence. You can say factually that coffee wood does not soften, swell or develop an odour as it "
@@ -521,27 +520,27 @@ add("best-natural-chews-for-aggressive-chewers","Natural chew toys",
           "question to investigate.")
       + p(SAFETY)),
     ],
-    ("Strong-chewer product selection","/collections/aggressive-chewers/"),
+    ("Strong-chewer product selection","/products/gorilla-coffee-wood-dog-chew/"),
     related=[("Hemp rope constructions","/products/hemp-rope-dog-toy/"),("Are coffee wood chews safe?","/guides/are-coffee-wood-chews-safe-for-dogs/"),
              ("Coffee wood size guide","/guides/coffee-wood-chew-size-guide/"),("How long coffee wood chews last","/guides/how-long-do-coffee-wood-chews-last/")],
     image="vietpaw-hemp-wood-assortment.jpg",
     faqs=[
-      ("What is the best natural chew for an aggressive chewer?",
+      ("Which natural chew should I stock for aggressive chewers?",
        "A thick-cut coffee wood chew from VietPaw’s Gorilla line, used under supervision. It comes in four sizes, from GRLS (155–230 g) to "
        "GRLXL (550–1,100 g)."),
-      ("Are coffee wood chews indestructible?",
+      ("Can I market coffee wood chews as indestructible?",
        "No. They are dense and usually wear into soft fibres, but a powerful chewer can split a stick or break a piece off. Nothing in this "
        "category is indestructible."),
-      ("Are rope toys safe for power chewers?",
+      ("Can I sell rope toys for power chewers?",
        "Only for supervised, owner-led tug. Left alone, a strong chewer can shred rope and swallow strands."),
-      ("What size chew should a strong chewer have?",
+      ("Which Gorilla size should I recommend to customers?",
        "A Gorilla piece that stays much larger than the dog’s mouth throughout use. The four sizes run from GRLS (5–6 × 8 cm) to GRLXL "
        "(10–12 × 15 cm); confirm the choice with a sample."),
-      ("Why not just buy a longer standard stick?",
+      ("Why not order a longer standard stick instead?",
        "Length adds little for a strong chewer. Thickness adds far more wood per piece, which is why the Gorilla line is cut much thicker than "
        "the standard CC01 range."),
-      ("When should a strong chewer’s toy be replaced?",
-       "When it cracks, splits, frays badly, loses pieces or wears small enough to swallow — on condition, not on a calendar."),
+      ("What replacement advice should go on the pack?",
+       "Replace the toy when it cracks, splits, frays badly, loses pieces or wears small enough to swallow. Judge by condition, not by a calendar."),
     ],
     figures=[('golden-retriever-chewing-coffee-wood.jpg','Golden retriever chewing a coffee wood stick surrounded by other chews','A strong chewer needs a thicker chew — that is what the Gorilla line is for.'),('coffee-wood-chew-size-row.jpg','Coffee wood chew sticks in six sizes on a light background','Sizing up is usually safer than sizing down for a strong chewer.'),('thick-coffee-wood-chews-vacuum-pack.jpg','Three thick, knotted coffee wood pieces in a vacuum bag','Thicker stems give more wood per piece — the idea behind the Gorilla line.'),('golden-retriever-gnawing-coffee-wood.jpg', 'Golden retriever gnawing a thick coffee wood piece on a bench', 'A strong chewer working at a thick piece of coffee wood.')])
 
@@ -722,7 +721,7 @@ add("plastic-free-biodegradable-pet-toys-guide","Materials & claims",
       + p("Where evidence is limited, precise language still works: “coffee wood stick”, “coconut-fiber outer surface”, “paper sleeve”. A "
           "customer should be able to understand exactly what each statement covers.")),
     ],
-    ("Plan a plastic-free product range","/collections/plastic-free/"),
+    ("Material and packaging claims we can support","/sustainability/"),
     related=[("Material and packaging approach","/sustainability/"),("Are dog toys biodegradable?","/guides/are-dog-toys-biodegradable/"),
              ("Natural materials compared","/guides/sustainable-pet-toy-materials-compared/")],
     sources=[("FTC environmental-claims guidance",FTC)],
@@ -812,8 +811,8 @@ add("are-dog-toys-biodegradable","Materials & claims",
              ("EU Directive 2024/825 on empowering consumers for the green transition","https://eur-lex.europa.eu/eli/dir/2024/825/oj")],
     image="vietpaw-loofah-growing.png",
     faqs=[
-      ("Are natural dog toys biodegradable?",
-       "Their plant materials — wood, coir, hemp, loofah — decompose under the right conditions. Whether a finished toy can be called "
+      ("Can I sell natural dog toys as biodegradable?",
+       "Only with evidence. The plant materials — wood, coir, hemp, loofah — decompose under the right conditions. Whether a finished toy can be called "
        "biodegradable depends on every component, the disposal conditions and test evidence for that product."),
       ("Can I label a coffee wood chew as biodegradable?",
        "Not without evidence for the finished chew under stated disposal conditions. You can say what it is made of: untreated coffee wood, with "
@@ -823,7 +822,7 @@ add("are-dog-toys-biodegradable","Materials & claims",
       ("Is compostable the same as biodegradable?",
        "No. Compostable means breaking down within a defined time in a composting process, tested to a named standard such as EN 13432 for "
        "industrial composting. Home and industrial composting are different."),
-      ("How long does a natural dog toy take to break down?",
+      ("Can I print a breakdown time on the pack?",
        "There is no reliable general figure. It depends on the material, construction, size and conditions; VietPaw does not publish a "
        "decomposition time."),
       ("Can I still use “eco-friendly” in the EU?",
@@ -876,10 +875,10 @@ add("what-is-coconut-fiber-pet-toys","Materials & claims",
       spec_table(["Item","Detail"],[
         ("Products","Coconut fiber cat ball; coconut fiber dog ball (S / M / L references)"),
         ("Sizes","Diameter and finished weight set by the approved sample"),
-        ("Minimum order","Selected standard lines from 50 pcs; per-size minimum confirmed in the quote"),
+        ("Minimum order","From 50 pcs per product on selected standard lines; sizes can be mixed"),
         ("Branding","Hang tags, labels or small boxes; print quantity confirmed in the quote"),
         ("Samples","3 free samples; you cover the courier"),
-        ("Production","Two factories of our own in Vietnam, Dak Lak and Gia Lai; specification and QC controlled by VietPaw"),
+        ("Production","Two factories in Vietnam, Dak Lak and Gia Lai; specification and QC controlled by VietPaw"),
       ])),
 
     ("A cat ball is not simply the smallest dog ball",
@@ -905,20 +904,19 @@ add("what-is-coconut-fiber-pet-toys","Materials & claims",
     faqs=[
       ("Is coconut fiber the same as coir?",
        "Yes. Coir is the name for coconut husk fibre. Brown coir from mature coconuts is the coarse type used in textured pet toys."),
-      ("Are coconut fiber toys safe for dogs?",
+      ("What use instructions do coconut fiber dog toys need?",
        "They are designed for supervised fetch and carry play, not for forceful chewing. Choose a size that cannot be swallowed, remove loose "
        "strands and replace the toy when it starts to come apart."),
-      ("Do coir toys shed?",
-       "Yes, short fibres come away as the toy is worked. That is normal for the material; a toy that unwinds or loses large clumps should be "
+      ("Will shedding cause returns?",
+       "It can if the pack does not mention it. Short fibres come away as the toy is worked. That is normal for the material; a toy that unwinds or loses large clumps should be "
        "replaced."),
-      ("Can coconut fiber toys get wet?",
-       "Coir tolerates moisture better than many plant fibres, but a toy should be dried thoroughly after it gets wet. Store stock dry; musty "
-       "units are rejected at inspection."),
-      ("Is coconut fiber good for cats?",
-       "A light, textured coir ball suits batting and chasing. Specify the cat version separately — diameter, weight and any attachment — rather "
+      ("How should coconut fiber stock be stored?",
+       "Keep it dry and ventilated; musty units are rejected at inspection. Coir tolerates moisture better than many plant fibres, but a toy that gets wet should be dried thoroughly, so say so on the pack."),
+      ("Can I use coconut fiber in a cat range?",
+       "Yes. A light, textured coir ball suits batting and chasing. Specify the cat version separately — diameter, weight and any attachment — rather "
        "than using the smallest dog ball."),
       ("What is the minimum order for coconut fiber toys?",
-       "Selected standard lines start from 50 pcs; the per-size minimum is confirmed in the quote. Print quantities for tags, "
+       "Selected standard lines start from 50 pcs per product, and sizes can be mixed inside the 50. Print quantities for tags, "
        "labels and boxes are quoted separately."),
     ],
     figures=[('coconut-fiber-rope-toy-flat-lay.jpg', 'Knotted coconut fiber rope toy on a marble surface', 'Coir rope with knotted ends — the same fibre as the balls, a different construction.'),('coconut-fiber-ball-with-rope-toy.jpg', 'Coconut fiber ball beside a knotted coir rope toy', 'Specify diameter and finished weight together; diameter alone hides a loosely wound batch.'),('coconut-fiber-ball-sizes-with-rope-toy.jpg','Small and large coconut fiber balls beside a coir rope toy','Two ball sizes side by side: size names only mean something with measured diameters.')])
@@ -983,9 +981,8 @@ add("non-toxic-cat-toys-wholesale-buying-guide","Materials & claims",
     faqs=[
       ("Is there a non-toxic certification for cat toys?",
        "No single one. Ask for test reports that name your product, the substances or properties assessed and the method."),
-      ("Are loofah cat toys safe?",
-       "Loofah is a light plant fibre suited to batting and carrying. Check the complete toy — thread, eyes, tails and any filling — and remove "
-       "it when it is damaged or pieces come loose."),
+      ("What should I check before listing loofah cat toys?",
+       "Loofah is a light plant fibre suited to batting and carrying. Check the complete toy — thread, eyes, tails and any filling — and tell customers to remove it when it is damaged or pieces come loose."),
       ("Do VietPaw cat toys contain catnip?",
        "Only where the quoted SKU says so. Catnip is optional, and its amount and source are confirmed per product."),
       ("Can I print “non-toxic” on the pack?",
@@ -1056,16 +1053,16 @@ add("sustainable-pet-toy-materials-compared","Materials & claims",
     related=[("Coconut fiber explained","/guides/what-is-coconut-fiber-pet-toys/"),("Toys for strong chewers","/guides/best-natural-chews-for-aggressive-chewers/"),
              ("Private-label development","/services/private-label-pet-toys/"),("Material and packaging claims","/sustainability/")],
     faqs=[
-      ("Which natural material is most durable for dogs?",
+      ("Which material should lead a dog range for strong chewers?",
        "Coffee wood. For strong chewers, VietPaw’s thick-cut Gorilla line gives the most wood per piece."),
-      ("Which material is best for cats?",
+      ("Which materials should I choose for a cat range?",
        "Loofah shapes and small coconut fiber balls suit batting and carrying."),
       ("Is hemp the same as coconut fiber?",
        "No. They are different plant fibres. Hemp is spun into rope; coir is the coarse husk fibre of the coconut."),
       ("Which materials are by-products?",
        "Coffee stem wood and coconut husk come from existing agriculture. Hemp and loofah are grown crops, so we do not call them waste."),
       ("Can I mix materials in one order?",
-       "Yes. Minimums are confirmed per product and size, and one sample request can cover several materials."),
+       "Yes. Each product has its own minimum, with sizes mixed inside it, and one sample request can cover several materials."),
     ],
     figures=[('loofah-drying-under-greenhouse-cover.jpg','Rows of loofah gourds drying under a greenhouse cover','Each material has a different, and differently provable, origin story.'),('coffee-wood-seasoning-racks.jpg','Rows of coffee wood sticks seasoning on factory drying racks','Coffee stem and coconut husk have genuine by-product stories. Hemp and loofah are grown crops.'),('coconut-fiber-rope-toy-knotted.jpg', 'Coconut fiber rope toy with a knot at each end', 'Coconut fiber rope with two knots, for supervised tug and carry.'),('hemp-rope-balls-three-sizes.jpg','Three hemp rope balls in small, medium and large','Three hemp ball sizes: measure each against the approved sample.'),('hemp-rope-ball-large.jpg', 'Large knotted hemp rope ball close up', 'Large hemp rope ball: look at knot tightness and loose ends on the sample.'),('loofah-rabbit-shape-cat-toy.jpg', 'Rabbit-shaped loofah cat toy', 'Loofah: light, open fibre cut into shapes for cat play.'),('coffee-wood-chews-group-white-background.jpg', 'Several coffee wood chews of different sizes on a white background', 'Coffee wood: dense, hard chews graded by size.')])
 
@@ -1073,7 +1070,7 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
     "Sourcing Natural Pet Toys from Vietnam: The First Order",
     "Plan a first natural pet toy order from Vietnam, covering the buying brief, samples, packaging, quality checks and shipment preparation.",
     answer("<strong>Short answer:</strong> a first order of natural pet toys from Vietnam runs in seven steps — brief, samples, terms, "
-           "artwork for branded orders, production, shipment and receiving. With VietPaw, plain goods take 8–10 days to produce for 50–200 pcs and 30–35 days by sea to the EU "
+           "artwork for branded orders, production, shipment and receiving. With VietPaw, plain goods take 8–10 days to produce for 50–200 pcs and 28–45 days by sea to the EU "
            "or the US; orders with your own branding are confirmed per order. Start with 3 free samples, then a small stock-packed "
            "order from 50 pcs per product."),
     [
@@ -1114,7 +1111,7 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
         ("Agree the terms","Incoterm with a named place, payment, document list and inspection stage.","No gaps about who pays for what, or when."),
         ("Approve artwork (branded orders)","Logo, barcode, warnings and pack contents on a proof.","Locked print files; the production clock can start."),
         ("Release production","30% deposit for stock, 50% for a branded order.","8–10 days for 50–200 pcs; own-label confirmed per order."),
-        ("Inspect and ship","Final check, carton marks, seal number and the agreed export documents.","Balance paid against documents; 30–35 days sea transit."),
+        ("Inspect and ship","Final check, carton marks, seal number and the agreed export documents.","Balance paid against documents; 28–45 days sea transit."),
         ("Receive and record","Count, inspect against the sample and log any issue with the batch reference.","A receiving report that improves the repeat order."),
       ])),
 
@@ -1147,8 +1144,8 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
 
     ("Work backwards from the date you need stock",
       spec_table(["Order type","Production","Sea transit","Factory to destination port"],[
-        ("Plain goods, 50–200 pcs","8–10 days","30–35 days","About 38–45 days"),
-        ("Your own branding","Confirmed per order","30–35 days","Per order plus about 30–35 days"),
+        ("Plain goods, 50–200 pcs","8–10 days","28–45 days","About 36–55 days"),
+        ("Your own branding","Confirmed per order","28–45 days","Per order plus about 28–45 days"),
       ], caption="Add sample courier time, vessel booking, customs clearance and inland delivery.")
       + p("A factory completion date is not a warehouse delivery date. Put the sample courier, your own approval time and import "
           "clearance on the same calendar before you promise a launch date.")),
@@ -1172,7 +1169,7 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
     image="export-packed-box.jpg",
     faqs=[
       ("How long does a first order from Vietnam take?",
-       "With VietPaw, about 38–45 days from production start to an EU or US port for a 50–200 pc plain order (8–10 days production plus 30–35 days "
+       "With VietPaw, about 36–55 days from production start to an EU or US port for a 50–200 pc plain order (8–10 days production plus 28–45 days "
        "sea transit). Orders with your own branding are confirmed per order; add the same sea transit. Sample courier time, booking and clearance are extra."),
       ("What is the smallest first order?",
        "Selected standard products start from 50 pcs per product. For coffee wood chews, the usual first steps are a Trial Box of 100 pcs or a Starting Box of 500 pcs; "
@@ -1184,12 +1181,12 @@ add("sourcing-eco-pet-toys-vietnam","Sourcing & trade",
        "The list is agreed per shipment: Commercial Invoice, Packing List and Bill of Lading or Air Waybill, plus a Certificate of Origin and "
        "phytosanitary or fumigation certificates as your destination requires. Batch moisture readings are available on request."),
       ("Which port do goods ship from?",
-       "Cat Lai, Ho Chi Minh City. Sea transit to the EU or the US is commonly quoted at 30–35 days port to port."),
+       "Cat Lai, Ho Chi Minh City. Sea transit to the EU or the US is commonly quoted at 28–45 days port to port."),
       ("How can I check the supplier before ordering?",
-       "Ask for dated photos of the line making your product, a video walkthrough and the batch moisture record. Pre-shipment "
+       "Ask for dated photos of the line making your product, a production video and the batch moisture record. Pre-shipment "
        "inspection can be arranged at our Ho Chi Minh City warehouse before the container is sealed."),
     ],
-    figures=[('coffee-wood-workshop-stacked-billets.jpg','Workshop interior with stacked coffee wood billets','Billets are cut to 50–70 cm in the field and held about a year in ventilated shade.'),('container-loading-forklift.jpg','Forklift loading pallets of cartons into a container','Loading port is Cat Lai, Ho Chi Minh City; 30–35 days port to port to the EU or the US.'),('coffee-wood-chews-graded-sizes-stacked.jpg','Packs of graded coffee wood chews stacked from small to large','Graded sizes stacked from smallest to largest, ready for cartoning.'),('hemp-rope-ball-packed-size-m.jpg','Hemp rope ball vacuum-packed with a size M label','Packed size M ball — pack format changes carton counts before it changes the price.'),('coffee-wood-chews-on-drying-racks.jpg','Rows of shaped coffee wood chews laid out on drying racks','Drying racks at our factory — ask any supplier to show you this stage.'),('moisture-meter-probes-in-chew-stick.jpg','Moisture meter probes pressed into a coffee wood chew stick','A moisture reading you can ask to see for your own lot.'),('inspector-checking-cartons-with-a-checklist.jpg','Inspector checking cartons against a printed checklist','Carton marks checked against the packing list before loading.'),('applying-the-container-seal-before-departure.jpg','Numbered seal applied to the container before departure','Seal number recorded before the container leaves Ho Chi Minh City.')])
+    figures=[('coffee-wood-workshop-stacked-billets.jpg','Workshop interior with stacked coffee wood billets','Billets are cut to 50–70 cm in the field and air-seasoned for about a year.'),('container-loading-forklift.jpg','Forklift loading pallets of cartons into a container','Loading port is Cat Lai, Ho Chi Minh City; 28–45 days port to port to the EU or the US.'),('coffee-wood-chews-graded-sizes-stacked.jpg','Packs of graded coffee wood chews stacked from small to large','Graded sizes stacked from smallest to largest, ready for cartoning.'),('hemp-rope-ball-packed-size-m.jpg','Hemp rope ball vacuum-packed with a size M label','Packed size M ball — pack format changes carton counts before it changes the price.'),('coffee-wood-chews-on-drying-racks.jpg','Rows of shaped coffee wood chews laid out on drying racks','Drying racks at our factory — ask any supplier to show you this stage.'),('moisture-meter-probes-in-chew-stick.jpg','Moisture meter probes pressed into a coffee wood chew stick','A moisture reading you can ask to see for your own lot.'),('inspector-checking-cartons-with-a-checklist.jpg','Inspector checking cartons against a printed checklist','Carton marks checked against the packing list before loading.'),('applying-the-container-seal-before-departure.jpg','Numbered seal applied to the container before departure','Seal number recorded before the container leaves Ho Chi Minh City.')])
 
 add("natural-dog-toy-manufacturer-vietnam","Sourcing & trade",
     "Choosing a Natural Dog Toy Manufacturer in Vietnam",
@@ -1203,20 +1200,17 @@ add("natural-dog-toy-manufacturer-vietnam","Sourcing & trade",
       p("A <dfn>natural dog toy manufacturer</dfn> makes chews and toys from plant materials — wood, coir, hemp, loofah — in its own "
         "production facilities, and can show you the line that makes your product. Buyers in Vietnam also meet two other kinds of supplier:")
       + spec_table(["Supplier type","What it does","What you gain","What to verify"],[
-        ("Manufacturer","Makes the product in its own facilities","Direct control of specification, quality and schedule","The site that makes your SKU, and a walkthrough"),
+        ("Manufacturer","Makes the product in its own facilities","Direct control of specification, quality and schedule","The site that makes your SKU, and a video of the line"),
         ("Trading company","Buys from one or more factories and resells","Range across categories, one invoice","Which factory makes each item; whether it can change"),
         ("Sourcing agent","Finds and manages factories for a fee","Local presence without your own staff","Fee structure, and who is liable if goods are wrong"),
       ])
-      + p("None of these is wrong. What matters is that you know which one you are dealing with and where the work is done. VietPaw "
-          "owns its two factories, in Dak Lak and Gia Lai, and is not a trading company: it owns "
-          "the specification, the production plan and the quality release — OEM manufacturing rather than resale. It will name the "
-          "site that makes your SKU and arrange a walkthrough of it.")),
+      + p("None of these is wrong. What matters is that you know which one you are dealing with and where the work is done. VietPaw is the B2B brand of WINVN INT CO., LTD, which operates two factories in Dak Lak and Gia Lai. We will name the site that makes your SKU and send a dated video of the line.")),
 
     ("VietPaw at a glance",
       spec_table(["Item","Detail","Where to check"],[
-        ("Company","Registered in Vietnam on 12 November 2019; exporting to 40+ countries","About page; contract details in your quotation"),
-        ("Factories","Two factories of our own: Dak Lak and Gia Lai, Central Highlands","Factory page; dated photos and video walkthrough on request"),
-        ("Head office and export","Ho Chi Minh City office and warehouse; shipments leave from Cat Lai","Contact page"),
+        ("Company","WINVN INT CO., LTD, registered in Vietnam on 12 November 2019; exporting to 40+ countries","About page; contract details in your quotation"),
+        ("Factories","Two, operated by WINVN INT CO., LTD: Dak Lak and Gia Lai, Central Highlands","Factory page; dated photos and production video on request"),
+        ("Head office and export","Ho Chi Minh City office and export warehouse; shipments leave from Cat Lai","Contact page"),
         ("Materials","Coffee wood, coconut fiber, hemp and loofah","Collection pages"),
         ("Coffee wood QC","Drying and quality protocol with five QC checkpoints; moisture below 14% before packing","Batch readings on request"),
         ("Minimums","From 50 pcs per product, own label included; print quantity quoted separately","How to order"),
@@ -1228,14 +1222,13 @@ add("natural-dog-toy-manufacturer-vietnam","Sourcing & trade",
         "the knots and attachments are completed. For coffee wood, the path through our line looks like this:")
       + steps([
         ("Collect and cut the stems","Coffee wood is collected in the Central Highlands and cut into billets of 50–70 cm.","Raw material with a known origin."),
-        ("Season the billets","Billets are held for about a year in ventilated shade.","Wood that is dry through before shaping."),
+        ("Season the billets","Billets are air-seasoned for about a year.","Wood that is dry through before shaping."),
         ("Dry to the protocol","The drying and quality protocol runs with five QC checkpoints.","Moisture below 14% on every batch before packing."),
         ("Size and finish","Sticks are cut to the size bands and the surface is finished on our line.","Pieces within the size band for each SKU."),
         ("Grade","Any piece with a crack is removed at the grading bench.","Only graded pieces go to packing."),
-        ("Pack and release","Packed to the approved pack, marked and released from Ho Chi Minh City.","Batch reference and moisture reading available for your lot."),
+        ("Pack and release","Packed at the factory to the approved pack, marked, then shipped from Ho Chi Minh City.","Batch reference and moisture reading available for your lot."),
       ])
-      + p("We keep the protocol’s operating parameters confidential; the published figure is the finished-batch moisture threshold, not the "
-          "drying recipe. Ask for the record linked to your order.")),
+      + p("Drying temperatures, drying times and the order of the drying stages are proprietary and are not published. The published figure is finished-batch moisture below 14%. Ask for the record linked to your order.")),
 
     ("Evaluate capacity for your mix, not the largest headline",
       p("A monthly capacity figure tells you little about a short run of several sizes with different labels. Ask how your order fits the "
@@ -1267,12 +1260,9 @@ add("natural-dog-toy-manufacturer-vietnam","Sourcing & trade",
     image="process-raw-sticks.jpg",
     faqs=[
       ("Where does VietPaw manufacture?",
-       "Coffee wood is produced at VietPaw’s two factories, in Dak Lak and Gia Lai, and goods ship from its Ho Chi Minh City "
-       "warehouse. VietPaw controls the manufacturing: the specification, the production plan, the QC checkpoints, the quality "
-       "release and the export documents are all VietPaw’s. It will name the site that makes your order."),
+       "VietPaw’s coffee wood, coconut fiber, hemp and loofah toys are made at two factories, in Dak Lak and Gia Lai, operated by WINVN INT CO., LTD, the company behind the brand. Goods are packed at the factory and ship from the Ho Chi Minh City export warehouse. We will name the site that makes your order."),
       ("How is VietPaw’s production capacity confirmed?",
-       "No headline monthly figure is published. The slot and dates for your order depend on the SKU mix and packaging and are "
-       "confirmed in your quotation."),
+       "Capacity is 100,000 pieces a month across all product lines. The slot and dates for your order depend on the SKU mix and packaging and are confirmed in your quotation."),
       ("Which dog toys does VietPaw make?",
        "Coffee wood chews, coconut fiber toys, hemp rope toys and loofah toys, including wood-and-rope combinations made to an approved "
        "specification."),
@@ -1282,10 +1272,10 @@ add("natural-dog-toy-manufacturer-vietnam","Sourcing & trade",
       ("What is the minimum order?",
        "Selected standard products start from 50 pcs per product, and an own-label product carries the same minimum."),
       ("How do I tell a manufacturer from a trading company?",
-       "Ask which site makes your specific SKU and request a walkthrough of that line. A manufacturer can show you; a trading company will "
+       "Ask which site makes your specific SKU and request a dated video of that line. A manufacturer can show you; a trading company will "
        "usually name, or decline to name, the factories it buys from."),
     ],
-    figures=[('coffee-wood-chew-finishing-bench.jpg','Row of workers shaping and finishing coffee wood chew sticks at benches','Shaping and surface finishing at one of our two factories in the Central Highlands.'),('pallet-stack-inspection.jpg','Staff inspecting a stack of palletised export cartons','Buyer-arranged inspection is welcome — please arrange in advance so the line is running.'),('hemp-ball-and-loop-toy-set.jpg','Hemp rope balls with a double-ended loop toy','Hemp balls and a loop toy — specify each construction on its own line.'),('coffee-wood-chews-three-in-vacuum-pack.jpg','Three coffee wood chews sealed in a clear vacuum bag','Vacuum-packed at our warehouse: the bag keeps the wood at its packing moisture until it is opened.'),('coffee-stem-intake-yard.jpg','Coffee stems delivered and heaped in the intake yard','Raw material intake at one of our two factories in Dak Lak and Gia Lai.'),('grading-chews-at-the-packing-bench.jpg','Staff grading coffee wood chews at the packing bench','Grading bench: cracked pieces are taken out piece by piece.'),('staff-packing-chews-into-export-carton.jpg','Two staff packing coffee wood chews into an export carton','Packing into export cartons at our warehouse.'),('ho-chi-minh-city-warehouse-aisle.jpg','Aisle of stacked export cartons in the Ho Chi Minh City warehouse','Goods are shipped from our warehouse in Ho Chi Minh City.')])
+    figures=[('coffee-wood-chew-finishing-bench.jpg','Row of workers shaping and finishing coffee wood chew sticks at benches','Shaping and surface finishing at one of our two factories in the Central Highlands.'),('pallet-stack-inspection.jpg','Staff inspecting a stack of palletised export cartons','Buyer-arranged pre-shipment inspection takes place at the Ho Chi Minh City export warehouse.'),('hemp-ball-and-loop-toy-set.jpg','Hemp rope balls with a double-ended loop toy','Hemp balls and a loop toy — specify each construction on its own line.'),('coffee-wood-chews-three-in-vacuum-pack.jpg','Three coffee wood chews sealed in a clear vacuum bag','Vacuum-packed at the factory: the bag keeps the wood at its packing moisture until it is opened.'),('coffee-stem-intake-yard.jpg','Coffee stems delivered and heaped in the intake yard','Raw material intake at one of our two factories in Dak Lak and Gia Lai.'),('grading-chews-at-the-packing-bench.jpg','Staff grading coffee wood chews at the packing bench','Grading bench: cracked pieces are taken out piece by piece.'),('staff-packing-chews-into-export-carton.jpg','Two staff packing coffee wood chews into an export carton','Packing into export cartons at our warehouse.'),('ho-chi-minh-city-warehouse-aisle.jpg','Aisle of stacked export cartons in the Ho Chi Minh City warehouse','Goods are shipped from our warehouse in Ho Chi Minh City.')])
 
 add("wholesale-coconut-fiber-cat-toys-supplier","Sourcing & trade",
     "Sourcing Coconut-Fiber Cat Toys for Wholesale",
@@ -1323,12 +1313,12 @@ add("wholesale-coconut-fiber-cat-toys-supplier","Sourcing & trade",
 
     ("VietPaw order facts",
       spec_table(["Item","Detail"],[
-        ("Minimum","Selected standard lines from 50 pcs; per-size minimum in the quote"),
+        ("Minimum","From 50 pcs per product on selected standard lines; sizes can be mixed"),
         ("Private label","Hang tags, labels and printed boxes, print quantity confirmed in the quote"),
         ("Samples","3 free; buyer covers courier; dispatched within 1 working day once confirmed"),
         ("Production","8–10 days for 50–200 pcs, up to 30–45 days for a 20 ft container; own-label confirmed per order"),
         ("Export master carton","51 \u00d7 31 \u00d7 39 cm (0.062 m\u00b3); pieces per carton depend on the pack"),
-        ("Sea transit","30–35 days port to port from Cat Lai to the EU or the US"),
+        ("Sea transit","28–45 days port to port from Cat Lai to the EU or the US"),
         ("Payment","30% deposit stock / 50% branded; balance against documents"),
       ])),
 
@@ -1350,7 +1340,7 @@ add("wholesale-coconut-fiber-cat-toys-supplier","Sourcing & trade",
     image="coconut-fiber-ball-top-view.jpg",
     faqs=[
       ("What is the minimum order for coconut-fiber cat toys?",
-       "Selected standard lines start from 50 pcs; the per-size minimum is confirmed in the quote. Print quantities for tags, "
+       "Selected standard lines start from 50 pcs per product, and sizes can be mixed inside the 50. Print quantities for tags, "
        "labels and boxes are quoted separately."),
       ("Can I get samples first?",
        "Yes — 3 free samples; you cover the courier. Standard samples are dispatched within 1 working day once confirmed."),
@@ -1358,7 +1348,7 @@ add("wholesale-coconut-fiber-cat-toys-supplier","Sourcing & trade",
        "Yes. An own-label product carries the same 50 pcs minimum; hang tags, labels and printed boxes are quoted with their own print quantity and scheduled per order, mostly artwork approval and "
        "printing."),
       ("How long does delivery take?",
-       "8–10 days to produce 50–200 pcs of plain goods, then 30–35 days by sea from Cat Lai to the EU or the US."),
+       "8–10 days to produce 50–200 pcs of plain goods, then 28–45 days by sea from Cat Lai to the EU or the US."),
       ("Is a cat ball just a small dog ball?",
        "No. Specify the cat version separately — diameter, weight and any attachment — and keep its instructions separate from dog toys."),
     ],
@@ -1469,7 +1459,7 @@ add("private-label-oem-eco-pet-toys-explained","Sourcing & trade",
        "usage rights in writing before development starts."),
       ("How long does a private-label order take?",
        "There is no fixed figure: an order carrying your own label, printed box or engraving is confirmed per order, and artwork approval and "
-       "tooling take much of the time. Add 30\u201335 days sea transit to the EU or the US. OEM and ODM projects get their own schedule after prototype approval."),
+       "tooling take much of the time. Add 28\u201345 days sea transit to the EU or the US. OEM and ODM projects get their own schedule after prototype approval."),
     ],
     figures=[('laser-engraving-coffee-wood-chew.jpg','Laser engraving head marking a logo onto a coffee wood chew stick','Engraving is burned into the wood — nothing to peel off during chewing. From 50 pcs.'),('vacuum-bagged-chews-stacked.jpg','Coffee wood chews vacuum packed with a desiccant sachet, stacked ready for cartoning','Print quantities for tags, labels and boxes are quoted separately from engraving.'),('hemp-rope-ball-vacuum-packed-size-l.jpg','Hemp rope ball vacuum-packed with a size L label','Size label on the pack: the same reference should appear on the quote and the packing list.'),('laser-engraving-a-coffee-wood-chew.jpg','Laser engraving a logo onto a coffee wood chew','Engraving a logo directly onto the chew.'),('bagging-coffee-wood-chews-for-export.jpg','Staff bagging coffee wood chews before they go into the carton','Bagging ahead of your own retail pack.'),('palletised-export-cartons-with-size-labels.jpg','Palletised export cartons marked with size and quantity labels','Carton marks carry the size and quantity your packing list references.')])
 
@@ -1479,7 +1469,7 @@ add("pet-toy-moq-fob-pricing-lead-times","Sourcing & trade",
     answer("<strong>Short answer:</strong> at VietPaw, selected standard products start at 50 pcs per product, laser engraving at 50 pcs and "
            "an own-label product at the same 50 pcs. Plain orders of 50–200 pcs are produced in 8–10 days; orders with your own label, "
            "printed box or engraving are confirmed per order. An FOB price covers the goods loaded on board at a named port — sea transit "
-           "to the EU or the US adds another 30–35 days."),
+           "to the EU or the US adds another 28–45 days."),
     [
     ("What MOQ, FOB and lead time mean",
       p("<dfn>MOQ</dfn> (minimum order quantity) is the smallest quantity a supplier will produce or pack under one set of terms. "
@@ -1504,7 +1494,7 @@ add("pet-toy-moq-fob-pricing-lead-times","Sourcing & trade",
         ("Samples","3 free; buyer covers courier","Standard samples dispatched within 1 working day once confirmed"),
         ("Production, plain goods","8–10 days for 50–200 pcs; 30–45 days for a 20 ft container","Published production ladder"),
         ("Production, your own branding","Confirmed per order","Own label, printed box or engraving; most of it is artwork approval and tooling"),
-        ("Sea transit","30–35 days port to port","From Cat Lai, Ho Chi Minh City, to the EU or the US"),
+        ("Sea transit","28–45 days port to port","From Cat Lai, Ho Chi Minh City, to the EU or the US"),
         ("Deposit","30% stock / 50% branded","Balance against shipping documents; air freight paid in full before handover"),
         ("Export master carton","51 \u00d7 31 \u00d7 39 cm (0.062 m\u00b3)","One carton size across the range"),
         ("Container load","Calculated for the pack configuration","Pallet and container counts are confirmed for your packed SKU, not published as fixed figures"),
@@ -1547,11 +1537,11 @@ add("pet-toy-moq-fob-pricing-lead-times","Sourcing & trade",
         ("Approve artwork (branded orders only)","Logo, warnings, barcode and pack contents checked on a proof.","Branded orders are scheduled per order and artwork approval takes much of that time — start it early."),
         ("Pay the deposit and release production","30% on a stock order, 50% on a branded order.","The production clock starts: 8–10 days for 50–200 pcs of plain goods; own-label confirmed per order."),
         ("Inspect and document","Final check, packing, carton marks and the agreed export documents.","Balance paid against the shipping documents."),
-        ("Ship and clear","Sea transit 30–35 days port to port, then import clearance and inland delivery.","Stock received, counted and inspected against the approved sample."),
+        ("Ship and clear","Sea transit 28–45 days port to port, then import clearance and inland delivery.","Stock received, counted and inspected against the approved sample."),
       ])
       + spec_table(["Order type","Production","Sea transit","Planning total, factory to destination port"],[
-        ("Plain goods, 50–200 pcs","8–10 days","30–35 days","About 38–45 days"),
-        ("Your label, printed box or engraving","Confirmed per order","30–35 days","Per order plus about 30–35 days"),
+        ("Plain goods, 50–200 pcs","8–10 days","28–45 days","About 36–55 days"),
+        ("Your label, printed box or engraving","Confirmed per order","28–45 days","Per order plus about 28–45 days"),
       ], caption="Excludes sample courier time, vessel booking, customs clearance and inland delivery.")
       + p("Work backwards from the date stock must be on sale, and leave time to receive and inspect it. Do not apply the stock window "
           "to a private-label launch.")),
@@ -1584,13 +1574,13 @@ add("pet-toy-moq-fob-pricing-lead-times","Sourcing & trade",
        "Plain goods follow the published production ladder. With your own label, printed box or engraving, most of the time goes on artwork "
        "approval, printing and tooling rather than on making the product."),
       ("When does the lead time start?",
-       "After the sample, artwork and order are approved and the deposit is received. Production time is not an arrival date; add 30–35 days "
+       "After the sample, artwork and order are approved and the deposit is received. Production time is not an arrival date; add 28–45 days "
        "sea transit plus clearance."),
       ("What are the payment terms?",
        "A 30% deposit on a stock order or 50% on a branded order, with the balance against shipping documents. Air shipments are paid in full "
        "before the goods are handed over at the airport."),
     ],
-    figures=[('stacking-cartons-in-container.jpg','Worker stacking export cartons inside a shipping container beside a forklift','Pieces per carton follow the pack configuration: 120 for a size M single, 50 for a size XL single. Pack format changes the count before it changes the price.'),('warehouse-inspection-clipboard.jpg','Warehouse staff checking stock against a document','Plain goods run 8–10 days for 50–200 pcs; printed packaging is confirmed per order.'),('coffee-wood-chews-pack-with-desiccant.jpg','Coffee wood chews packed with a labelled desiccant sachet','Moisture protection is part of the pack specification — agree the sachet material as well as the bag.'),('hemp-rope-ball-packed-size-m.jpg','Hemp rope ball vacuum-packed with a size M label','Packed size M ball — pack format changes carton counts before it changes the price.'),('warehouse-stock-of-packed-cartons.jpg','Packed cartons held as warehouse stock','Stock held packed, which is why a stock order ships in days.'),('stretch-wrapped-pallet-of-export-cartons.jpg','Stretch-wrapped pallet of export cartons ready for dispatch','Pallet wrapped and staged for the booked date.'),('forklift-loading-a-pallet-into-the-container.jpg','Forklift placing a pallet of cartons into the container','Loading at our Ho Chi Minh City warehouse.'),('container-loaded-with-export-cartons.jpg','Container loaded with stacked export cartons','A loaded container before the doors close.')])
+    figures=[('stacking-cartons-in-container.jpg','Worker stacking export cartons inside a shipping container beside a forklift','Pieces per carton follow the pack: size M is 224 in bulk and 120 as a retail single pack. Pack format changes the count before it changes the price.'),('warehouse-inspection-clipboard.jpg','Warehouse staff checking stock against a document','Plain goods run 8–10 days for 50–200 pcs; printed packaging is confirmed per order.'),('coffee-wood-chews-pack-with-desiccant.jpg','Coffee wood chews packed with a labelled desiccant sachet','Moisture protection is part of the pack specification — agree the sachet material as well as the bag.'),('hemp-rope-ball-packed-size-m.jpg','Hemp rope ball vacuum-packed with a size M label','Packed size M ball — pack format changes carton counts before it changes the price.'),('warehouse-stock-of-packed-cartons.jpg','Packed cartons held as warehouse stock','Stock held packed, which is why a stock order ships in days.'),('stretch-wrapped-pallet-of-export-cartons.jpg','Stretch-wrapped pallet of export cartons ready for dispatch','Pallet wrapped and staged for the booked date.'),('forklift-loading-a-pallet-into-the-container.jpg','Forklift placing a pallet of cartons into the container','Loading at our Ho Chi Minh City warehouse.'),('container-loaded-with-export-cartons.jpg','Container loaded with stacked export cartons','A loaded container before the doors close.')])
 
 add("pet-toy-safety-compliance-cpsia-reach","Compliance & risk",
     "CPSIA, REACH and Pet Toys: Ask the Right Compliance Question",
@@ -1667,7 +1657,7 @@ add("pet-toy-safety-compliance-cpsia-reach","Compliance & risk",
       ("Is there a “REACH certificate”?",
        "Not as a universal approval. There are test reports and declarations for defined substances and samples; check what each one covers."),
       ("Does VietPaw provide test reports?",
-       "Laboratory testing is arranged separately on request, scoped to your product and market."),
+       "One SGS report for coffee wood, covering heavy elements on the submitted sample, is published in full on our testing page. Other laboratory testing is arranged on request, scoped to your product and market."),
     ],
     figures=[('inspection-documents-at-pallets.jpg','Two staff reviewing inspection documents beside stacked pallets','Compliance is decided per SKU and per destination, not per supplier.'),('export-container-exterior.jpg','Worker beside a green export container being loaded at a warehouse','Customs and marketplace checks are separate gates with separate paperwork.'),('hemp-rope-balls-three-sizes.jpg','Three hemp rope balls in small, medium and large','Three hemp ball sizes: measure each against the approved sample.')])
 
@@ -1696,7 +1686,7 @@ add("sourcing-pet-toys-vietnam-vs-china","Sourcing & trade",
         ("US import duty","Tariff treatment has changed repeatedly since 2025","Tariff treatment has changed repeatedly since 2025","Check the current rate for both origins at the time of order"),
         ("Origin rules","Goods must be wholly obtained or substantially transformed in Vietnam","Same principle","Transshipped or merely repacked goods do not change origin"),
         ("Minimum order","VietPaw: from 50 pcs per product on selected standard products","Varies widely by supplier","Compare the same quantity and pack"),
-        ("Lead time","VietPaw: 8–10 days for 50–200 pcs plain, own-label per order; 30–35 days sea to the EU or US","Varies by supplier and port","Compare approved sample to stock on sale, stage by stage"),
+        ("Lead time","VietPaw: 8–10 days for 50–200 pcs plain, own-label per order; 28–45 days sea to the EU or US","Varies by supplier and port","Compare approved sample to stock on sale, stage by stage"),
       ], caption="Duty rates and trade measures change. Confirm them for the actual goods with your customs broker before ordering.")),
 
     ("Build the landed-cost comparison line by line",
@@ -1760,17 +1750,17 @@ add("sourcing-pet-toys-vietnam-vs-china","Sourcing & trade",
 
 add("pet-toy-safety-testing-requirements","Compliance & risk",
     "Pet Toy Safety Testing: Build a Product-Specific Plan",
-    "Prepare a useful pet toy assessment brief and distinguish laboratory testing, factory inspection and shipment documentation.",
+    "Prepare a useful pet toy assessment brief and distinguish laboratory testing, lot inspection and shipment documentation.",
     answer("<strong>Short answer:</strong> there is no single mandatory safety test for pet toys in the US or the EU. Build a plan for your "
            "product instead: describe the finished toy, list the markets and retailer requirements, then choose the checks that answer real "
-           "questions — physical construction, chemical content for the materials used, and factory inspection of the production lot. Keep "
+           "questions — physical construction, chemical content for the materials used, and inspection of the production lot. Keep "
            "laboratory reports, inspection records and shipment documents separate; each answers a different question."),
     [
     ("Three kinds of evidence",
       p("<dfn>Laboratory testing</dfn> measures defined substances or properties in a named sample using a stated method — for example heavy "
         "metals in a dye or phthalates in a plastic part.")
       + p("<dfn>Physical-construction review</dfn> looks at how the toy could come apart: edges, loose parts, knots, seams and attachments.")
-      + p("<dfn>Factory inspection</dfn> checks whether a production lot matches the approved specification — dimensions, finish, moisture, pack "
+      + p("<dfn>Lot inspection</dfn> checks whether a production lot matches the approved specification — dimensions, finish, moisture, pack "
           "and carton marks. <dfn>Shipment documents</dfn>, such as phytosanitary or fumigation certificates, cover the movement of goods, not "
           "product safety.")),
 
@@ -1801,7 +1791,7 @@ add("pet-toy-safety-testing-requirements","Compliance & risk",
         ("Moisture","Below 14% before packing; batch readings on request"),
         ("Cracks","Any cracked piece rejected at grading"),
         ("Length tolerance","±3 mm on the coffee wood stick line"),
-        ("Buyer inspection","Pre-shipment inspection at the Ho Chi Minh City warehouse; dated photos and video walkthrough on request"),
+        ("Buyer inspection","Pre-shipment inspection at the Ho Chi Minh City warehouse; dated photos and production video on request"),
         ("Laboratory testing","Arranged separately on request"),
       ])),
 
@@ -1850,7 +1840,7 @@ add("how-to-vet-an-eco-pet-toy-supplier","Compliance & risk",
     ("The supplier vetting checklist",
       spec_table(["Check","What to ask for","Red flag","What VietPaw provides"],[
         ("Legal entity and payment","Registration details and the beneficiary named on the contract","Bank account in a different name; bank details changed by email","Company details, beneficiary and terms in the quotation, invoice and contract"),
-        ("Production location","Site details and a walkthrough for your product","Only warehouse photos; no named site","Two factories of our own in Dak Lak and Gia Lai; dated photos, video walkthrough and pre-shipment inspection"),
+        ("Production location","Site details and a dated video of your product line","Only warehouse photos; no named site","Two factories in Dak Lak and Gia Lai; dated photos, production video and pre-shipment inspection"),
         ("Sample and specification","A sample with written dimensions, components and tolerances","Photo approval only; “same as before”","3 free samples; dimensions recorded at approval"),
         ("Quality records","Checkpoints and a record linked to your lot","Generic certificate, no batch reference","Coffee wood: five QC checkpoints; moisture below 14% before packing, batch readings on request"),
         ("Product claims","Evidence matched to the exact product and pack","“Non-toxic”, “splinter-free” or “biodegradable” without scope","Claims limited to what is documented; testing arranged on request"),
@@ -1863,7 +1853,7 @@ add("how-to-vet-an-eco-pet-toy-supplier","Compliance & risk",
         ("Confirm who you contract with","Match the company name, address and bank beneficiary across quote, invoice and contract.","One verified counterparty before any payment.","If payment details ever change, verify by a contact route you already trust."),
         ("Pick one real SKU","Ask for its construction, dimensions, packing and production sequence.","Concrete answers you can inspect later."),
         ("Approve a sample against a written spec","Measure it, list its components and record acceptable natural variation.","A reference that survives staff changes and repeat orders."),
-        ("Verify where the work happens","Request site details and a walkthrough, or book an inspection.","You know who controls production and where to inspect."),
+        ("Verify where the work happens","Request site details and a dated video, or book a pre-shipment inspection.","You know who controls production and how it is evidenced."),
         ("Match claims to evidence","Component list for material claims; report scope for test claims; defined scope for environmental claims.","Only supportable claims reach your pack."),
         ("Put the order plan in writing","Approval stages, quality criteria, inspection timing, document list and a process for non-conforming goods.","A first delivery you can measure against what was agreed."),
         ("Start small","A stock-packed first order from 50 pcs per product.","Receiving data before you commit volume."),
@@ -1887,7 +1877,7 @@ add("how-to-vet-an-eco-pet-toy-supplier","Compliance & risk",
           "packaging need approval. A look-alike replacement may change the product or its claims even when it seems commercially convenient.")),
 
     ("Make the production review specific",
-      p("Request current location information and a walkthrough or inspection arrangement for the relevant process. Discuss order-specific "
+      p("Request current location information, a dated video of the relevant process and a pre-shipment inspection arrangement. Discuss order-specific "
         "scheduling rather than relying only on a large annual-capacity figure.")
       + p("The goal is to understand who controls the work and how a problem will be traced. A warehouse image can show stock or packing, but "
           "it does not answer every question about production equipment, ownership or available capacity. Before the container is sealed, ask "
@@ -1900,14 +1890,12 @@ add("how-to-vet-an-eco-pet-toy-supplier","Compliance & risk",
     image="pallet-stack-inspection.jpg",
     faqs=[
       ("How do I verify a pet toy supplier in Vietnam?",
-       "Match the company name, address and bank beneficiary across the quote, invoice and contract; request site details and a walkthrough "
-       "or a third-party inspection; and approve a physical sample against a written specification before paying a deposit."),
+       "Match the company name, address and bank beneficiary across the quote, invoice and contract; request site details, a dated video or a third-party pre-shipment inspection; and approve a physical sample against a written specification before paying a deposit."),
       ("What should I do if a supplier changes its bank details?",
        "Do not pay until you have confirmed the change through a contact route you already trust, such as a known phone number. Changed bank "
        "details sent by email are a common fraud pattern."),
-      ("Do I need to visit the factory?",
-       "Not always. A dated walkthrough, a video tour of your product line or an independent pre-shipment inspection gives similar "
-       "evidence. VietPaw provides dated photos and a video walkthrough on request, and inspection is arranged at the Ho Chi Minh "
+      ("How do I verify production remotely?",
+       "Ask for dated photos, a video of your product line and an independent pre-shipment inspection. VietPaw provides dated photos and a production video on request, and inspection is arranged at the Ho Chi Minh "
        "City warehouse before the container is sealed."),
       ("Which documents should a natural pet toy supplier provide?",
        "At minimum a Commercial Invoice, Packing List and transport document. For plant-based goods, ask which of a Certificate of Origin, "
@@ -1945,7 +1933,7 @@ add("coffee-wood-chew-size-guide","Natural chew toys",
 
     ("Choosing and approving a size, step by step",
       steps([
-        ("Start from the dog’s weight","Find the band in the CC01 table.","A first-choice size."),
+        ("Start from your customers’ dogs","Match their typical weight to a band in the CC01 table.","A first-choice size."),
         ("Adjust for chewing style","Keen chewer or top of the band: one size up. Strong chewer: Gorilla.","A size that lasts and cannot be swallowed."),
         ("Order samples of the sizes you will sell","Up to 3 free samples; you cover the courier.","Pieces to measure side by side."),
         ("Measure and record","Length, diameter at the narrowest and widest point, and weight.","A written reference that matches the table."),
@@ -1958,7 +1946,7 @@ add("coffee-wood-chew-size-guide","Natural chew toys",
         "reference identifies the size. Include the finished weight band in the specification so the factory and your receiving team use the "
         "same definition.")
       + p("For mixed cartons, show the quantity of each SKU clearly. “Assorted sizes” is not enough if the warehouse needs to reconcile barcode "
-          "counts or replenish separate retail lines. Export carton counts for loose sticks are in the table above.")),
+          "counts or replenish separate retail lines. Bulk and retail carton counts are both in the table above.")),
 
     ("Size changes during use",
       p("The starting dimensions are not the removal rule. Supervise use, inspect the chew and remove it when it cracks or wears down to a size "
@@ -1972,20 +1960,20 @@ add("coffee-wood-chew-size-guide","Natural chew toys",
              ("How long coffee wood chews last","/guides/how-long-do-coffee-wood-chews-last/"),("Private-label pack development","/services/private-label-pet-toys/")],
     image="vietpaw-coffee-wood-sizes.png",
     faqs=[
-      ("What size coffee wood chew should I choose for my dog?",
+      ("How do I match sizes to the dogs my customers own?",
        "Use the dog’s weight: XS up to 3 kg, S 3–5 kg, M 5–8 kg, L 8–12 kg, XL 12–20 kg, XXL 20 kg and over. Go up one size for a keen chewer "
        "or a dog at the top of its band."),
-      ("What size is best for a strong chewer?",
+      ("What should I order for strong chewers?",
        "The thick-cut Gorilla line rather than a bigger standard stick. It runs from GRLS (5–6 × 8 cm, 155–230 g) to GRLXL (10–12 × 15 cm, "
        "550–1,100 g)."),
       ("Why do two sticks of the same size weigh differently?",
        "Coffee wood is natural and its density varies. Grading controls the size band; the weight is published as a range."),
       ("How accurate is the length?",
        "Length is cut to ±3 mm. Diameter follows the natural stem and is controlled by grading into bands."),
-      ("Is XS suitable for puppies?",
+      ("Can I sell XS as a puppy size?",
        "Not automatically. XS is the smallest size, not a puppy product. Ask a vet before giving a puppy a hard chew."),
       ("How many sticks fit in an export carton?",
-       "For loose sticks: S 512, M 224, L 126, XL 85; XS and XXL on request. Retail packaging reduces the count."),
+       CARTON_FAQ),
     ],
     figures=[('coffee-wood-chew-size-row.jpg','Coffee wood chew sticks laid out from smallest to largest','Six graded sizes. Length is cut to ±3 mm; diameter follows the natural stem and is graded into bands.'),('puppy-holding-coffee-wood-chew.jpg','Golden retriever puppy holding a coffee wood chew in its mouth',"Judge the fit against the dog's mouth, not against the size label."),('coffee-wood-chews-size-range-packed.jpg','Coffee wood chews in several sizes laid out in their vacuum packs','The size range, packed: each size is graded into its own diameter band.'),('coffee-wood-chews-mixed-sizes.jpg', 'Coffee wood chews in mixed sizes lying together', 'Mixed sizes from one grading run: the label only means something with a measurement.')])
 
@@ -2018,6 +2006,9 @@ FEATURE = {
 }
 
 def build(root):
+    from common import RETIRED_GUIDES
+    retired = {r.split("/",1)[1] for r in RETIRED_GUIDES}
+    ARTICLES[:] = [a for a in ARTICLES if a["slug"] not in retired]
     clusters={}
     for a in ARTICLES:
         clusters.setdefault(a["cluster"],[]).append(a)

@@ -48,11 +48,11 @@
       if (!product.includes(key)) return;
       productBoxes.forEach(box => { if (box.value === matches[key]) box.checked = true; });
     });
+    // Product interest is optional: a buyer can send name and email alone. Any stale
+    // validity message from an older version of this script is cleared.
     const checkProducts = () => {
-      if (!productBoxes.length) return true;
-      const ok = productBoxes.some(box => box.checked);
-      productBoxes[0].setCustomValidity(ok ? "" : "Select at least one product.");
-      return ok;
+      if (productBoxes.length) productBoxes[0].setCustomValidity("");
+      return true;
     };
     productBoxes.forEach(box => box.addEventListener("change", checkProducts));
     let sending = false;

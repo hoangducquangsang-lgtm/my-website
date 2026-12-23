@@ -12,12 +12,9 @@ from datetime import date
 
 GUIDE_UPDATED_DATES = {
     "olive-wood-vs-coffee-wood-dog-chews": "2026-09-06",
-    "where-does-coffee-wood-come-from": "2026-09-02",
     "natural-dog-chew-toys-guide": "2026-08-30",
-    "are-coffee-wood-chews-safe-for-dogs": "2026-08-27",
     "coffee-wood-vs-antler-nylon-rawhide": "2026-08-23",
     "best-natural-chews-for-aggressive-chewers": "2026-08-20",
-    "how-long-do-coffee-wood-chews-last": "2026-08-16",
     "coffee-wood-chew-size-guide": "2026-08-13",
     "plastic-free-biodegradable-pet-toys-guide": "2026-08-09",
     "are-dog-toys-biodegradable": "2026-08-06",
@@ -33,6 +30,13 @@ GUIDE_UPDATED_DATES = {
     "pet-toy-safety-compliance-cpsia-reach": "2026-07-02",
     "pet-toy-safety-testing-requirements": "2026-06-28",
     "how-to-vet-an-eco-pet-toy-supplier": "2026-06-25",
+}
+# Retired 2026-12-23 (consumer-intent guides, see common.RETIRED_GUIDES). Their dates are
+# kept only so the published schedule keeps its original 3-4 day spacing in validation.
+RETIRED_GUIDE_DATES = {
+    "where-does-coffee-wood-come-from": "2026-09-02",
+    "are-coffee-wood-chews-safe-for-dogs": "2026-08-27",
+    "how-long-do-coffee-wood-chews-last": "2026-08-16",
 }
 MONTHS = "January February March April May June July August September October November December".split()
 

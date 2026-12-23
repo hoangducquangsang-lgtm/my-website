@@ -3,13 +3,14 @@
 import re
 from html import escape
 from urllib.parse import urlencode
-from common import page, write_page, breadcrumb_html, rfq_bar, BRAND
+from common import page, write_page, breadcrumb_html, rfq_bar, BRAND, WHATSAPP_BTN
 
 MOQ = "From 50 pcs per product. Sizes can be mixed inside the 50, and an own-label product carries the same minimum. Packaging quantities are confirmed in the quote."
 PRIVATE_LABEL = "An own-label product carries the same 50 pcs minimum as a plain one. Laser engraving on the wood starts at 50 pcs and is charged separately. Printed retail packaging \u2014 ivory board or unbleached kraft, paper and card only, with no plastic window or laminate \u2014 is quoted with its own print quantity. Artwork files and a print proof are exchanged before production."
 SAMPLES = "3 free samples per customer. Buyer covers the courier, which may be credited against a first qualifying order."
 SAMPLE_DISPATCH = "Standard samples can be dispatched within 1 working day once the selection and courier arrangements are confirmed. Custom prototype timing is quoted separately."
-LEAD = "Production lead time for plain goods: 8–10 days for 50–200 pcs, 10–15 days for 200–1,000 pcs, 25–27 days for 1,000–5,000 pcs and 30–45 days for a full 20 ft container. Own-label, printed-box and engraved orders are confirmed per order. These exclude sampling and transit; add 30–35 days port-to-port sea transit for the EU or the US. Production time is not an arrival date."
+DRYING_PRIVATE = "Drying temperatures, drying times and the order of the drying stages are proprietary and are not published."
+LEAD = "Production lead time for plain goods: 8–10 days for 50–200 pcs, 10–15 days for 200–1,000 pcs, 25–27 days for 1,000–5,000 pcs and 30–45 days for a full 20 ft container. Own-label, printed-box and engraved orders are confirmed per order. These exclude sampling and transit; add 28–45 days port-to-port sea transit for the EU or the US. Production time is not an arrival date."
 # Owner instruction 2026-11-20: publish the commitment stated on coffeewoodchew.com.
 MOULD_COMMITMENT = ("The two things we commit to on coffee wood are no weevils and no mould. A claim is assessed on "
                     "evidence: photographs of the container interior and the affected cartons, the stack position, a carton "
@@ -102,7 +103,7 @@ IMAGE_DESCRIPTIONS = {
     "bagging-coffee-wood-chews-for-export.jpg": "Staff bagging coffee wood chews before they go into the carton",
     "vacuum-packs-layered-in-export-carton.jpg": "Vacuum packs of coffee wood chews layered inside an export carton",
     "polybagged-chews-layered-in-carton.jpg": "Polybagged coffee wood chews layered in a carton",
-    "packing-vacuum-packs-into-export-carton.jpg": "Warehouse staff laying vacuum packs into an export carton",
+    "packing-vacuum-packs-into-export-carton.jpg": "Staff laying vacuum packs into an export carton",
     "palletised-export-cartons-with-size-labels.jpg": "Palletised export cartons marked with size and quantity labels",
     "grading-chews-at-the-packing-bench.jpg": "Staff grading coffee wood chews at the packing bench",
     "vacuum-pack-with-desiccant-sachet-in-carton.jpg": "Vacuum pack of chews with a desiccant sachet inside the carton",
@@ -130,11 +131,11 @@ IMAGE_DESCRIPTIONS = {
 }
 
 
-CARTON = "Export master carton 51 × 31 × 39 cm as packed (0.062 m³), one carton size across the range; port of loading Cat Lai, Ho Chi Minh City. Pieces per carton depend on the size and pack configuration — see the packing table. Pallet configuration and cartons per container are calculated for the actual order rather than published."
+CARTON = "Export master carton 51 × 31 × 39 cm as packed (0.062 m³), one carton size across the range; port of loading Cat Lai, Ho Chi Minh City. Pieces per carton depend on the size and pack configuration — see the <a href=\"/products/coffee-wood-dog-chew/\">packing table</a>. Pallet configuration and cartons per container are calculated for the actual order rather than published."
 COFFEE_PRODUCTION_LEAD = ("Where a size is not in stock and has to be produced, the published production ladder for plain goods is "
                           "8\u201310 days for 50\u2013200 pcs, 10\u201315 days for 200\u20131,000 pcs, 25\u201327 days for 1,000\u20135,000 pcs and 30\u201345 days for a full "
                           "20 ft container, before sampling and transit. Stock sizes do not wait for a production run.")
-SEA_TRANSIT = "Sea transit from Cat Lai, Ho Chi Minh City, is commonly quoted at 30–35 days port to port for the EU and the US. Inland legs, customs clearance and any consolidation are additional."
+SEA_TRANSIT = "Sea transit from Cat Lai, Ho Chi Minh City, is commonly quoted at 28–45 days port to port for the EU and the US. Inland legs, customs clearance and any consolidation are additional."
 
 def answer(text):
     """The direct answer a reader (or an AI assistant) should be able to lift verbatim."""
@@ -149,7 +150,7 @@ def steps(items):
     """Step - action - result, the shape buyers and assistants can both follow."""
     out = []
     for i,(name,action,result,*note) in enumerate(items,1):
-        extra = f'<p class="small"><strong>Note:</strong> {note[0]}</p>' if note else ""
+        extra = f'<p class="small"><strong>Note:</strong> {note[0]}</p>' if note and note[0] else ""
         out.append(f'<li><strong>{name}</strong><br><em>Action:</em> {action}<br><em>Result:</em> {result}{extra}</li>')
     return '<ol class="steps">'+"".join(out)+"</ol>"
 
@@ -181,12 +182,29 @@ def gallery(items, cols=3):
         for name, caption in items)
     return f'<div class="grid grid-{cols}">' + figs + '</div>'
 
-def video_figure(src, poster, caption, fallback):
-    """Click-to-play WebM figure. preload=none keeps it off the critical path."""
+def video_figure(src, poster, caption, fallback, size=(480, 854)):
+    """Click-to-play video figure (WebM or H.264 MP4). preload=none keeps it off the critical path."""
+    mime = "video/mp4" if src.endswith(".mp4") else "video/webm"
     return ('<figure class="video-figure"><video controls preload="none" playsinline '
-            f'poster="{poster}" width="480" height="854">'
-            f'<source src="{src}" type="video/webm">{fallback}</video>'
+            f'poster="{poster}" width="{size[0]}" height="{size[1]}">'
+            f'<source src="{src}" type="{mime}">{fallback}</video>'
             f'<figcaption>{caption}</figcaption></figure>')
+
+# Owner instruction 2026-12-23: footage from the owner's "Go cafe" video folder (Gỗ Cà Phê 12, 13
+# and 50), re-encoded to H.264 MP4 540x960 for the web. The WINVN INT watermark is kept by choice.
+FINISHING_VIDEOS = [
+    ("coffee-wood-sanding-by-hand", "Sanding a chew by hand against the sanding wheel to even out the surface and ends."),
+    ("coffee-wood-bench-sanding", "Bench sanding: each stick is finished piece by piece; finished chews go into the tray beside the wheel."),
+    ("coffee-wood-drum-sanding", "Drum sanding brings the surface to the finish approved on your sample."),
+]
+
+def finishing_video(slug, caption):
+    return video_figure(f"/assets/video/{slug}.mp4", f"/assets/img/{slug}-poster.jpg", caption,
+                        "Your browser cannot play this video. It shows a coffee wood chew being sanded on our line.",
+                        size=(540, 960))
+
+def finishing_videos():
+    return '<div class="grid grid-3 video-row">' + "".join(finishing_video(s, c) for s, c in FINISHING_VIDEOS) + "</div>"
 
 
 def media(body, src, alt, caption, reverse=False):
@@ -213,8 +231,8 @@ SIZE_ADVICE = ("When a dog sits at the top of a band, or is known to be a determ
                "one size too small is the thing everybody is trying to avoid.")
 CARTON_NOTE = "One export master carton size, 51 × 31 × 39 cm as packed (0.062 m³); port of loading Cat Lai, Ho Chi Minh City."
 ORDER_TIERS = ("Trial Box 100 pcs and Starting Box 500 pcs are the usual first steps above the 50 pcs per product "
-               "minimum, which sizes can be mixed inside. Where a size is already packed in our warehouse it is picked "
-               "from stock; anything else follows the production ladder above rather than a stock promise.")
+               "minimum, which sizes can be mixed inside. Where a size is held as packed stock in our export warehouse it is picked "
+               "from stock; anything else follows the production lead times on this page.")
 
 def image_description(src, fallback):
     return IMAGE_DESCRIPTIONS.get(src.rsplit("/",1)[-1], fallback)
@@ -243,23 +261,47 @@ def cards(items, cols=3):
 
 def hero(title, lede, eyebrow="Wholesale & Private Label", image=None, request="sample", product=None, ctas=True):
     query = urlencode({"request":request, **({"product":product} if product else {})})
-    actions = f'<div class="hero-ctas"><a class="btn btn-primary" href="/request-a-quote/?{escape(query, quote=True)}">{"Request This Product Sample" if product else "Request Samples & Pricing"}</a><a class="btn btn-outline" href="/how-to-order/">How to Order</a></div>' if ctas else ""
+    actions = f'<div class="hero-ctas"><a class="btn btn-primary" href="/request-a-quote/?{escape(query, quote=True)}">{"Request This Product Sample" if product else "Request Samples & Pricing"}</a>{WHATSAPP_BTN}<a class="btn btn-outline" href="/how-to-order/">How to Order</a></div>' if ctas else ""
     content = f'<div><p class="hero-eyebrow">{eyebrow}</p><h1>{title}</h1><p class="hero-lede">{lede}</p>{actions}</div>'
     visual = f'<img src="{image}" alt="{escape(image_description(image,title))}" loading="eager">' if image else ""
     if image and image.endswith("vietpaw-hemp-wood-assortment.jpg"):
         visual = '<figure>'+visual+'<figcaption>Sample assortment showing rope-ball and coffee wood combinations. Standalone balls and rope-only designs are quoted separately; the approved sample defines your order.</figcaption></figure>'
     return f'<section class="hero"><div class="wrap{" hero-inner" if image else ""}">{content}{visual}</div></section>'
 
+def proof_strip():
+    """Evidence line under the hero. The SGS item names the report's scope (one clause of
+    ASTM F963, one size-L sample) so it is not read as full F963 compliance."""
+    return ('<section class="proof-strip" aria-label="Key evidence"><div class="wrap"><ul>'
+            '<li><a href="/certifications/"><strong>SGS-tested</strong> heavy elements, ASTM F963 \u00a74.3.5</a></li>'
+            '<li><strong>40+ countries</strong> exported to</li>'
+            '<li><strong>&lt;14% moisture</strong> coffee wood at packing</li>'
+            '<li><strong>3 free samples</strong> you cover courier</li>'
+            '</ul></div></section>')
+
+def inline_cta(text, label, product="Coffee Wood Dog Chew"):
+    query = urlencode({"request":"sample","product":product})
+    return (f'<div class="inline-cta"><p>{text}</p><div class="cta-pair"><a class="btn btn-primary" '
+            f'href="/request-a-quote/?{escape(query, quote=True)}">{label}</a>{WHATSAPP_BTN}</div></div>')
+
 def faq(items):
     return section("Buyer questions", "".join(f'<div class="faq-item"><h3>{q}</h3><p>{a}</p></div>' for q,a in items))
 
 def terms(moq=MOQ, wood=True):
+    """Short terms for product, category and buyer pages. The full table lives once, on /how-to-order/."""
+    return table(["Order detail","Planning information"],[
+        ("Product MOQ",moq),
+        ("Samples","3 free samples; you cover the courier"),
+        ("Production, plain goods","8–10 days for 50–200 pcs, up to 30–45 days for a full 20 ft container")]) + p(
+        'Own-label timing, packaging, documents and Incoterms are in the <a href="/how-to-order/#order-terms">full order terms</a>.')
+
+def full_terms(moq=MOQ, wood=True):
     return table(["Order detail","Planning information"],[
         ("Product MOQ",moq),("Private label",PRIVATE_LABEL),
         ("Samples",SAMPLES+" "+SAMPLE_DISPATCH),("Production lead time",LEAD),
         ("Branding","Laser engraving on suitable coffee wood surfaces starts at 50 pcs and is charged separately. Custom development is quoted separately."),
         ("Packaging","Bulk bags, individual packs and paper or card boxes — ivory board or unbleached kraft, no plastic window or laminate. Print quantities for boxes, hang tags and labels are confirmed in the quote."),
         ("Export documents",EXPORT_DOCS if wood else EXPORT_DOCS_FIBER),
+        ("Incoterms","EXW, FCA, FOB, CIF, DAP and DDP are quoted, always with the named place."),
         ("Shipping","Confirm destination, Incoterm with named place, transport mode, carton data and the shipment-specific document list. Freight is not included unless stated.")])
 
 def trust_links():

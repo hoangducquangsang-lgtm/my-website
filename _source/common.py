@@ -4,7 +4,7 @@ import json
 import os
 import re
 from html import escape
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, quote
 from responsive_images import responsive_markup, optimized_url, optimize_schema
 
 DOMAIN = "vietpaw.com"
@@ -22,7 +22,12 @@ GOOGLE_TAG_HTML = f"""<!-- Google tag (gtag.js) -->
 BRAND = "VietPaw"
 BRAND_TAGLINE = "Natural Pet Products"
 BRAND_ENTITY_STATEMENT = f"{BRAND} is a Vietnamese manufacturer and exporter of natural-material pet toys"
-BRAND_RELATIONSHIP = f"{BRAND_ENTITY_STATEMENT}. Coffee wood is produced at our two factories in Dak Lak and Gia Lai, Vietnam, and goods ship from our warehouse in Ho Chi Minh City."
+# Owner instruction 2026-12-23: state plainly that VietPaw is the B2B brand and WINVN INT CO., LTD the
+# company that operates the two factories. All four product lines are made and packed there; the Ho Chi
+# Minh City address is the office and export warehouse. This replaces the footer-only rule of 2026-09-24.
+LEGAL_NAME = "WINVN INT CO., LTD"
+BRAND_COMPANY = f"{BRAND} is the B2B brand of {LEGAL_NAME}, which operates two factories in Dak Lak and Gia Lai, Vietnam"
+BRAND_RELATIONSHIP = f"{BRAND_COMPANY}. Coffee wood, coconut fiber, hemp and loofah pet toys are made and packed at the factories, then shipped from the export warehouse in Ho Chi Minh City."
 BRAND_INTRO = f"{BRAND} manufactures natural-material pet toys in Vietnam and exports them to brands, wholesalers and retailers worldwide."
 # Production and finishing sites. Street addresses are published only where confirmed.
 # Owner instruction 2026-11-20: coffee wood is produced at our two factories in Dak Lak and
@@ -34,7 +39,7 @@ FACTORY_LOCATIONS = "Dak Lak and Gia Lai"
 SITES = [
     ("Our factory — Dak Lak", "Dak Lak province, Central Highlands, Vietnam"),
     ("Our factory — Gia Lai", "Gia Lai province, Central Highlands, Vietnam"),
-    ("Head office, warehouse and export dispatch",
+    ("Office and export warehouse",
      "Floor 1, 70 Street No. 10, Van Phuc Residence 1, Quarter 22, Hiep Binh Ward, Ho Chi Minh City, Vietnam"),
 ]
 # Current audit brief: VietPaw is the site brand; our production team is identified in legal contexts.
@@ -44,6 +49,10 @@ CONTRACT_NOTICE = ("Company registration details, the payment beneficiary and th
 # Contact and export reach supplied directly by the site owner on 2026-08-30.
 PHONE = "+84 906 111 016"
 PHONE_TEL = "+84906111016"
+# Owner instruction 2026-12-23: a WhatsApp button sits beside every sample-request button.
+# The prefilled message is a short opener the buyer can edit before sending.
+WHATSAPP_URL = "https://wa.me/" + PHONE_TEL[1:] + "?text=" + quote("Hi Sarah, I'd like to ask about VietPaw samples and wholesale pricing.")
+WHATSAPP_BTN = f'<a class="btn btn-outline btn-whatsapp" href="{WHATSAPP_URL}">WhatsApp</a>'
 EMAIL = "sarah@vietpaw.com"
 # Legal details confirmed against WINVNINT and the owner's correction on 2026-08-31.
 ADDRESS = "Floor 1, 70 Street No. 10, Van Phuc Residence 1, Quarter 22, Hiep Binh Ward, Ho Chi Minh City, Vietnam"
@@ -51,19 +60,18 @@ REGISTERED_YEAR = "2019"
 REGISTRATION_DATE = "12 November 2019"
 COUNTRIES = "40+"
 REVIEW_DATE = "2026-08-30"
-# Owner instruction 2026-09-24: the only place the legal company is named on the site.
 FOOTER_LEGAL = "VietPaw is an international B2B brand of WINVN INT CO., LTD"
+BUSINESS_REG_NO = "0316014351"
 PAGES = {}
 
 NAV = [
     ("Dog Toys", "/dog-toys/", [
         ("All Dog Toys", "/dog-toys/"), ("Chew Toys", "/dog-toys/chew-toys/"),
         ("Gorilla Chews for Strong Chewers", "/products/gorilla-coffee-wood-dog-chew/"),
-        ("Rope & Tug Toys", "/dog-toys/rope-toys/"), ("Fetch & Ball Toys", "/dog-toys/fetch-toys/"),
-        ("Enrichment Toys", "/dog-toys/puzzle-toys/")]),
+        ("Rope & Tug Toys", "/dog-toys/rope-toys/"), ("Fetch & Ball Toys", "/dog-toys/fetch-toys/")]),
     ("Cat Toys", "/cat-toys/", [
-        ("All Cat Toys", "/cat-toys/"), ("Balls & Chasers", "/cat-toys/balls/"),
-        ("Catnip & Play Shapes", "/cat-toys/catnip-toys/")]),
+        ("All Cat Toys", "/cat-toys/"), ("Coconut Fiber Cat Balls", "/products/coconut-fiber-cat-ball/"),
+        ("Loofah Cat Toys", "/products/loofah-cat-toy/")]),
     ("Materials", "/materials/", [
         ("All Materials", "/materials/"), ("Coffee Wood", "/collections/coffee-wood/"),
         ("Coconut Fiber", "/collections/coconut-fiber/"), ("Hemp Fiber", "/collections/hemp-fiber/"),
@@ -142,17 +150,19 @@ def footer_html():
 <div class="wrap footer-grid">
 <div class="footer-brand"><div class="footer-logo"><span class="brand-logo" aria-hidden="true"></span>{BRAND}</div>
 <p class="footer-legal">{FOOTER_LEGAL}</p>
+<p class="footer-legal">Business registration no. {BUSINESS_REG_NO}</p>
 <p class="footer-brand-tagline"><em>Natural Pet Products</em></p>
 <p class="footer-tagline">Natural pet toys manufactured in Vietnam — coffee wood, coconut fiber, hemp fiber &amp; loofah. Wholesale, private label &amp; OEM/ODM. Registered in {REGISTERED_YEAR}, exporting to {COUNTRIES} countries.</p>
 <ul class="footer-contact"><li>{ADDRESS}</li><li><a href="tel:{PHONE_TEL}">{PHONE}</a></li>
 <li><a href="https://wa.me/{PHONE_TEL[1:]}">WhatsApp: {PHONE}</a></li>
 <li><a href="mailto:{EMAIL}">{EMAIL}</a></li></ul>
 <div class="footer-social">{social_html("Follow VietPaw")}</div></div>{cols}</div>
+<div class="wrap footer-langs"><p>Languages: {" · ".join(f'<a href="{href}" hreflang="{code}" lang="{code}">{LANGUAGE_NAMES[code]}</a>' for code, href in ALTERNATES.items())}</p></div>
 <div class="wrap footer-bottom"><p>&copy; 2026 {BRAND}. All rights reserved. Product specifications and order terms are confirmed in your quotation.</p></div>
 </footer>"""
 
 def rfq_bar(text="Ready to evaluate a sample for your range?", cta="Request Sample Options"):
-    return f'<section class="rfq-bar"><div class="wrap rfq-bar-inner"><p>{text}</p><a class="btn btn-primary" href="/request-a-quote/?request=sample">{cta}</a></div></section>'
+    return f'<section class="rfq-bar"><div class="wrap rfq-bar-inner"><p>{text}</p><div class="cta-pair"><a class="btn btn-primary" href="/request-a-quote/?request=sample">{cta}</a>{WHATSAPP_BTN}</div></div></section>'
 
 def breadcrumb_html(trail):
     items, ld_items = [], []
@@ -167,7 +177,7 @@ def breadcrumb_html(trail):
 
 def organization_schema():
     return {"@context":"https://schema.org","@type":"Organization","@id":BASE_URL+"/#organization",
-            "name":BRAND,"url":BASE_URL+"/",
+            "name":BRAND,"legalName":LEGAL_NAME,"foundingDate":"2019-11-12","url":BASE_URL+"/",
             "brand":{"@id":BASE_URL+"/#brand","@type":"Brand","name":BRAND},
             "description":BRAND_RELATIONSHIP,
             "telephone":PHONE,"email":EMAIL,
@@ -198,7 +208,6 @@ TITLE_OVERRIDES = {
  "/guides/sourcing-pet-toys-vietnam-vs-china/": "Sourcing Pet Toys: Vietnam vs China | VietPaw",
  "/guides/sustainable-pet-toy-materials-compared/": "Sustainable Pet Toy Materials Compared | VietPaw",
  "/guides/what-is-coconut-fiber-pet-toys/": "What Is Coconut Fiber in Pet Toys? Coir Guide | VietPaw",
- "/guides/where-does-coffee-wood-come-from/": "Where Does Coffee Wood Come From? Origin | VietPaw",
  "/materials/": "Pet Toy Materials: Coffee Wood, Coir, Hemp | VietPaw",
  "/products/gorilla-coffee-wood-dog-chew/": "Gorilla Coffee Wood Dog Chew \u2014 Wholesale | VietPaw",
  # 2026-11-02 SEO pass (audit muc 1.5): pages with impressions but 0% CTR.
@@ -218,13 +227,12 @@ META_OVERRIDES = {
  "/contact/": "Email sarah@vietpaw.com or WhatsApp +84 906 111 016 for natural pet toy samples, wholesale quotes, private label and OEM/ODM from Vietnam.",
  "/dog-toys/chew-toys/": "Non-edible natural dog chews led by coffee wood sticks and the Gorilla line for strong chewers. Compare sizes and specifications before ordering.",
  "/dog-toys/": "Coffee wood chews, coconut fiber balls and hemp rope toys from Vietnam. Compare by chewing style, see sizes, order wholesale or private label from 50 pcs.",
- "/dog-toys/puzzle-toys/": "Texture-led natural enrichment toys for dogs. Current products focus on material and shape; treat-dispensing designs are custom development.",
  "/dog-toys/rope-toys/": "Natural-fiber rope, knotted and ball-with-rope dog toys for supervised tug play. Specify fiber, rope geometry and packaging for wholesale.",
  # 2026-11-02 SEO pass (audit muc 1.5). Every factual claim below is checked against
  # live page content: no lifespan figure is asserted, and no factory ownership is implied.
- "/guides/": "22 buyer guides on natural pet toy materials, chew sizing, supplier checks, MOQ, lead times and which product claims you can actually support.",
+ "/guides/": "19 buyer guides on natural pet toy materials, chew sizing, supplier checks, MOQ, lead times and which product claims you can actually support.",
  "/pet-toys-manufacturer-vietnam/": "Natural pet toys built to your specification in Vietnam: coffee wood, coconut fiber, hemp and loofah. Five QC checkpoints, export documents, MOQ from 50 pcs.",
- "/products/coffee-wood-dog-chew/": "Coffee wood dog chews in six sizes XS–XXL with lengths, diameters, weights and carton counts. Below 14% moisture, ±3 mm length tolerance.",
+ "/products/coffee-wood-dog-chew/": "Private label coffee wood dog chews from 50 pcs: six sizes XS–XXL, your engraving, label or box, carton counts and moisture below 14%.",
  "/solutions/amazon-sellers/": "Natural pet toys for Amazon FBA sellers: pack dimensions, barcode artwork, carton weights and a marketplace prep brief before production.",
  "/solutions/eco-pet-shops/": "Natural pet toys for eco retailers: choose natural-material formats, check the whole pack and confirm which sourcing statements you can support.",
  "/solutions/pet-brands/": "Natural pet toy manufacturing for pet brands, with defined construction, artwork and approval stages that keep every reorder consistent.",
@@ -245,8 +253,13 @@ def auto_faq_schema(content, path):
     return {"@context":"https://schema.org","@type":"FAQPage","@id":BASE_URL+path+"#faq",
             "mainEntity":[{"@type":"Question","name":strip(q),"acceptedAnswer":{"@type":"Answer","text":strip(a)}} for q,a in items]}
 
+# Owner instruction 2026-12-23: German, French, Spanish and Japanese entry pages. The English
+# home page and the four localised coffee wood landing pages point to each other with hreflang.
+ALTERNATES = {"en": "/", "de": "/de/", "fr": "/fr/", "es": "/es/", "ja": "/ja/"}
+LANGUAGE_NAMES = {"en": "English", "de": "Deutsch", "fr": "Fran\u00e7ais", "es": "Espa\u00f1ol", "ja": "\u65e5\u672c\u8a9e"}
+
 def page(title, meta_description, path, content, active_top="", schemas=None,
-         og_image="/assets/img/vietpaw-natural-toy-assortment.png", noindex=False):
+         og_image="/assets/img/vietpaw-natural-toy-assortment.png", noindex=False, lang="en"):
     # VietPaw is the public site brand; WINVN is identified in manufacturer/legal data.
     if re.search(r"\bWINVN\b", title, re.I) or not re.search(r"\bVietPaw\b", title):
         raise ValueError(f"Public page title must use VietPaw, not WINVN: {title}")
@@ -263,6 +276,11 @@ def page(title, meta_description, path, content, active_top="", schemas=None,
         i = content.find('<section class="rfq-bar"')
         sec = f'<section class="section"><div class="wrap"><h2>More questions</h2>{extra}</div></section>'
         content = content[:i] + sec + content[i:] if i >= 0 else content + sec
+    from content_links import related_section
+    related = related_section(path)
+    if related:
+        i = content.find('<section class="rfq-bar"')
+        content = content[:i] + related + content[i:] if i >= 0 else content + related
     title = TITLE_OVERRIDES.get(path, title)
     meta_description = META_OVERRIDES.get(path, meta_description)
     canonical = BASE_URL+path
@@ -283,16 +301,20 @@ def page(title, meta_description, path, content, active_top="", schemas=None,
     article_author = next((s.get("author",{}).get("name") for s in schemas if s.get("@type")=="Article"),None)
     author_meta = f'<meta name="author" content="{escape(article_author,quote=True)}">' if article_author else ""
     PAGES[path] = {"title":title,"description":meta_description,"indexable":not noindex}
-    form_script = '<script src="/assets/rfq.js?v=20260924-form" defer></script>' if "data-enquiry-form" in content else ""
-    sticky = "" if path=="/request-a-quote/" else f'<aside class="sticky-contact" aria-label="Contact sales"><a class="btn btn-primary" href="/request-a-quote/?request=sample">Request Sample</a><a class="btn btn-outline desktop-contact" href="https://wa.me/{PHONE_TEL[1:]}">WhatsApp</a></aside>'
+    form_script = '<script src="/assets/rfq.js?v=20261223-form" defer></script>' if "data-enquiry-form" in content else ""
+    sticky = "" if path=="/request-a-quote/" else f'<aside class="sticky-contact" aria-label="Contact sales"><a class="btn btn-primary" href="/request-a-quote/?request=sample">Request Sample</a><a class="btn btn-outline btn-whatsapp" href="{WHATSAPP_URL}">WhatsApp</a></aside>'
+    hreflang = ""
+    if path in ALTERNATES.values():
+        hreflang = "".join(f'<link rel="alternate" hreflang="{code}" href="{BASE_URL}{href}">' for code, href in ALTERNATES.items())
+        hreflang += f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}/">'
     return f"""<!DOCTYPE html>
-<html lang="en"><head>
+<html lang="{lang}"><head>
 {GOOGLE_TAG_HTML}
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(title)}</title>
 <meta name="description" content="{escape(meta_description,quote=True)}">
 {author_meta}
-<link rel="canonical" href="{canonical}">
+<link rel="canonical" href="{canonical}">{hreflang}
 <meta name="robots" content="{'noindex,follow' if noindex else 'index,follow'}">
 <meta property="og:title" content="{escape(title,quote=True)}">
 <meta property="og:site_name" content="{BRAND}">
@@ -301,7 +323,7 @@ def page(title, meta_description, path, content, active_top="", schemas=None,
 <meta property="og:url" content="{canonical}"><meta property="og:image" content="{BASE_URL}{og_image}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(title,quote=True)}">
 <meta name="twitter:description" content="{escape(meta_description,quote=True)}"><meta name="twitter:image" content="{BASE_URL}{og_image}">
-<link rel="stylesheet" href="/assets/style.css?v=20260925-palette"><link rel="icon" type="image/svg+xml" href="/assets/vietpaw-favicon.svg">
+<link rel="stylesheet" href="/assets/style.css?v=20261223-wa"><link rel="icon" type="image/svg+xml" href="/assets/vietpaw-favicon.svg">
 {schema_tags}</head><body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
@@ -312,7 +334,32 @@ def page(title, meta_description, path, content, active_top="", schemas=None,
 </div></header><main id="main">{content}</main>{footer_html()}{sticky}<script src="/assets/track.js?v=20261102-events" defer></script><script src="/assets/local-preview.js?v=20260831-clean-urls" defer></script>{form_script}<script src="/assets/navigation.js?v=20260830-exclusive" defer></script></body></html>
 """
 
+# Owner instruction 2026-12-23: guides that attract dog-owner (consumer) searches rather than
+# business buyers are retired. Each route keeps a redirect stub (written by build.py) to the
+# coffee wood page that answers the buyer version of the question.
+RETIRED_GUIDES = {
+    "guides/how-long-do-coffee-wood-chews-last": "/products/coffee-wood-dog-chew/",
+    "guides/are-coffee-wood-chews-safe-for-dogs": "/products/coffee-wood-dog-chew/",
+    "guides/where-does-coffee-wood-come-from": "/collections/coffee-wood/",
+    # Owner instruction 2026-12-23: thin, near-duplicate pages merged into the page named here.
+    "collections/teething-puppies": "/dog-toys/",
+    "collections/plastic-free": "/guides/plastic-free-biodegradable-pet-toys-guide/",
+    "collections/aggressive-chewers": "/products/gorilla-coffee-wood-dog-chew/",
+    "dog-toys/puzzle-toys": "/dog-toys/",
+    "cat-toys/balls": "/cat-toys/",
+    "cat-toys/catnip-toys": "/cat-toys/",
+}
+
+def strip_retired_links(html):
+    """Drop list items that only point to a retired guide, then unlink any remaining mention."""
+    for route in RETIRED_GUIDES:
+        href = re.escape("/" + route + "/")
+        html = re.sub(r'<li><a href="' + href + r'">.*?</li>', "", html)
+        html = re.sub(r'<a href="' + href + r'">(.*?)</a>', r"\1", html)
+    return html
+
 def write_page(root, path, html):
+    html = strip_retired_links(html)
     target = os.path.join(root, path.strip("/"), "index.html")
     os.makedirs(os.path.dirname(target), exist_ok=True)
     # Public links use clean directory URLs; local-preview.js adapts file:// navigation only.

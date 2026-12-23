@@ -1,270 +1,250 @@
 {
   "/": {
-    "fingerprint": "eee6f884fe5b8474",
-    "lastmod": "2026-11-28"
+    "fingerprint": "b00ae0f94d8b788c",
+    "lastmod": "2026-12-23"
   },
   "/about/": {
-    "fingerprint": "290cdc0f8934facf",
-    "lastmod": "2026-11-28"
+    "fingerprint": "5a206d25a032ebab",
+    "lastmod": "2026-12-23"
   },
   "/capabilities/": {
-    "fingerprint": "8085e018cfd058a1",
-    "lastmod": "2026-11-28"
+    "fingerprint": "c9532dea2fbdb110",
+    "lastmod": "2026-12-23"
   },
   "/cat-toys/": {
-    "fingerprint": "fdbb0e0161572c7a",
-    "lastmod": "2026-11-28"
-  },
-  "/cat-toys/balls/": {
-    "fingerprint": "3052dc59c1b87aad",
-    "lastmod": "2026-11-28"
-  },
-  "/cat-toys/catnip-toys/": {
-    "fingerprint": "bf1dd53d060cee9e",
-    "lastmod": "2026-11-28"
+    "fingerprint": "3d0a942bf3c592b4",
+    "lastmod": "2026-12-23"
   },
   "/certifications/": {
-    "fingerprint": "c2016bd91fd5feda",
-    "lastmod": "2026-11-28"
-  },
-  "/collections/aggressive-chewers/": {
-    "fingerprint": "6538a0862b92cf22",
-    "lastmod": "2026-11-28"
+    "fingerprint": "24eec50e5dc2ad86",
+    "lastmod": "2026-12-23"
   },
   "/collections/coconut-fiber/": {
-    "fingerprint": "58ca3ee8fd94dbdd",
-    "lastmod": "2026-11-28"
+    "fingerprint": "73ac29b03371faa4",
+    "lastmod": "2026-12-23"
   },
   "/collections/coffee-wood/": {
-    "fingerprint": "5a5aefb24216a4b6",
-    "lastmod": "2026-11-28"
+    "fingerprint": "2e92a40a334bec2c",
+    "lastmod": "2026-12-23"
   },
   "/collections/hemp-fiber/": {
-    "fingerprint": "f36262e2127126e7",
-    "lastmod": "2026-11-28"
+    "fingerprint": "007254e527aacf41",
+    "lastmod": "2026-12-23"
   },
   "/collections/loofah/": {
-    "fingerprint": "bd83f9107b6933fe",
-    "lastmod": "2026-11-28"
-  },
-  "/collections/plastic-free/": {
-    "fingerprint": "c8d248a09eb61f42",
-    "lastmod": "2026-11-28"
-  },
-  "/collections/teething-puppies/": {
-    "fingerprint": "6ace8afa5284ecbc",
-    "lastmod": "2026-11-28"
+    "fingerprint": "6c9cda1bb615e235",
+    "lastmod": "2026-12-23"
   },
   "/contact/": {
-    "fingerprint": "e898042a52900bf8",
-    "lastmod": "2026-11-28"
+    "fingerprint": "7355fdf504ac30a8",
+    "lastmod": "2026-12-23"
+  },
+  "/de/": {
+    "fingerprint": "d5451f5135bdf85d",
+    "lastmod": "2026-12-23"
   },
   "/dog-toys/": {
-    "fingerprint": "2301b584770aa690",
-    "lastmod": "2026-11-28"
+    "fingerprint": "ca4a6638994456c7",
+    "lastmod": "2026-12-23"
   },
   "/dog-toys/chew-toys/": {
-    "fingerprint": "4dea4e1d26dd6e93",
-    "lastmod": "2026-11-28"
+    "fingerprint": "1abafa88bc902357",
+    "lastmod": "2026-12-23"
   },
   "/dog-toys/fetch-toys/": {
-    "fingerprint": "6e0d51855b64393d",
-    "lastmod": "2026-11-28"
-  },
-  "/dog-toys/puzzle-toys/": {
-    "fingerprint": "7c51b09e3adde4b7",
-    "lastmod": "2026-11-28"
+    "fingerprint": "35a84a38f13ff501",
+    "lastmod": "2026-12-23"
   },
   "/dog-toys/rope-toys/": {
-    "fingerprint": "43ccde24117c2332",
-    "lastmod": "2026-11-28"
+    "fingerprint": "cb7d81e8de893c5f",
+    "lastmod": "2026-12-23"
+  },
+  "/es/": {
+    "fingerprint": "f1cec2864245dc25",
+    "lastmod": "2026-12-23"
   },
   "/factory/": {
-    "fingerprint": "13f31230a77df10e",
-    "lastmod": "2026-11-28"
+    "fingerprint": "0c32a0c83fa47dde",
+    "lastmod": "2026-12-23"
+  },
+  "/fr/": {
+    "fingerprint": "101f5d0fd2f10eaf",
+    "lastmod": "2026-12-23"
   },
   "/guides/": {
-    "fingerprint": "87555626c8e95d63",
-    "lastmod": "2026-11-28"
-  },
-  "/guides/are-coffee-wood-chews-safe-for-dogs/": {
-    "fingerprint": "3a379af536f7e803",
-    "lastmod": "2026-08-27"
+    "fingerprint": "3166d8db31ca5798",
+    "lastmod": "2026-12-23"
   },
   "/guides/are-dog-toys-biodegradable/": {
-    "fingerprint": "304e3091916b7cea",
+    "fingerprint": "72c5366d0ad4112a",
     "lastmod": "2026-08-06"
   },
   "/guides/best-natural-chews-for-aggressive-chewers/": {
-    "fingerprint": "b07cc7a4681b11c2",
+    "fingerprint": "5743733fafd9dd96",
     "lastmod": "2026-08-20"
   },
   "/guides/coffee-wood-chew-size-guide/": {
-    "fingerprint": "3df6074adc60a5fc",
+    "fingerprint": "40c90d72a5d32f3c",
     "lastmod": "2026-08-13"
   },
   "/guides/coffee-wood-vs-antler-nylon-rawhide/": {
-    "fingerprint": "fe0b966f9047f22e",
+    "fingerprint": "f791f78cff5cfff2",
     "lastmod": "2026-08-23"
   },
-  "/guides/how-long-do-coffee-wood-chews-last/": {
-    "fingerprint": "60c5637973294485",
-    "lastmod": "2026-08-16"
-  },
   "/guides/how-to-vet-an-eco-pet-toy-supplier/": {
-    "fingerprint": "2356bd2f5da294e8",
+    "fingerprint": "c90fbfa51f18108c",
     "lastmod": "2026-06-25"
   },
   "/guides/natural-dog-chew-toys-guide/": {
-    "fingerprint": "291c452eff1b93b2",
+    "fingerprint": "239b9eae3f50d08a",
     "lastmod": "2026-08-30"
   },
   "/guides/natural-dog-toy-manufacturer-vietnam/": {
-    "fingerprint": "9e0c3189a5d42b6e",
+    "fingerprint": "56a953c59c5a2e50",
     "lastmod": "2026-07-19"
   },
   "/guides/non-toxic-cat-toys-wholesale-buying-guide/": {
-    "fingerprint": "cd8774a3e0ed8921",
+    "fingerprint": "f3e7184c3ccd2f94",
     "lastmod": "2026-07-30"
   },
   "/guides/olive-wood-vs-coffee-wood-dog-chews/": {
-    "fingerprint": "8aeeec119b7b41e0",
+    "fingerprint": "b9bcf6288d8a86e7",
     "lastmod": "2026-09-06"
   },
   "/guides/pet-toy-moq-fob-pricing-lead-times/": {
-    "fingerprint": "6c0ecffe2770b34f",
+    "fingerprint": "2b84e8b3332c9701",
     "lastmod": "2026-07-09"
   },
   "/guides/pet-toy-safety-compliance-cpsia-reach/": {
-    "fingerprint": "6e60b230d6315412",
+    "fingerprint": "9ae2a4ad79ec755c",
     "lastmod": "2026-07-02"
   },
   "/guides/pet-toy-safety-testing-requirements/": {
-    "fingerprint": "60694f730d9fd976",
+    "fingerprint": "0f265981639544e2",
     "lastmod": "2026-06-28"
   },
   "/guides/plastic-free-biodegradable-pet-toys-guide/": {
-    "fingerprint": "0d5557acdbadbc3b",
+    "fingerprint": "cbdfde18bcd3bac4",
     "lastmod": "2026-08-09"
   },
   "/guides/private-label-oem-eco-pet-toys-explained/": {
-    "fingerprint": "6cf919e13c3cb30e",
+    "fingerprint": "7fce9ca82ee2cd74",
     "lastmod": "2026-07-12"
   },
   "/guides/sourcing-eco-pet-toys-vietnam/": {
-    "fingerprint": "9d438696a43d4402",
+    "fingerprint": "fb3447c92692e20e",
     "lastmod": "2026-07-23"
   },
   "/guides/sourcing-pet-toys-vietnam-vs-china/": {
-    "fingerprint": "a228c3a23a690f1d",
+    "fingerprint": "69106b577d7f12f0",
     "lastmod": "2026-07-05"
   },
   "/guides/sustainable-pet-toy-materials-compared/": {
-    "fingerprint": "b56935556cef747c",
+    "fingerprint": "3e1f9f90b5144a3a",
     "lastmod": "2026-07-26"
   },
   "/guides/what-is-coconut-fiber-pet-toys/": {
-    "fingerprint": "a0b9c0a652f24c3c",
+    "fingerprint": "2ab1f8756187a9e4",
     "lastmod": "2026-08-02"
   },
-  "/guides/where-does-coffee-wood-come-from/": {
-    "fingerprint": "ab19e3bd5fd5c893",
-    "lastmod": "2026-09-02"
-  },
   "/guides/wholesale-coconut-fiber-cat-toys-supplier/": {
-    "fingerprint": "17e817689a039662",
+    "fingerprint": "8a56c524cce55afe",
     "lastmod": "2026-07-16"
   },
   "/how-to-order/": {
-    "fingerprint": "f65492161ca0c548",
-    "lastmod": "2026-11-28"
+    "fingerprint": "456ef88a960b13fb",
+    "lastmod": "2026-12-23"
+  },
+  "/ja/": {
+    "fingerprint": "37608031182912c2",
+    "lastmod": "2026-12-23"
   },
   "/materials/": {
-    "fingerprint": "6160ee8b31b5c82e",
-    "lastmod": "2026-11-20"
+    "fingerprint": "7444f0909df12fa5",
+    "lastmod": "2026-12-23"
   },
   "/pet-toys-manufacturer-vietnam/": {
-    "fingerprint": "de1302633df7db2e",
-    "lastmod": "2026-11-28"
+    "fingerprint": "0c51b7bb0abe41d7",
+    "lastmod": "2026-12-23"
   },
   "/products/coconut-fiber-cat-ball/": {
-    "fingerprint": "8361abe5017d4bc9",
-    "lastmod": "2026-11-28"
+    "fingerprint": "12e079d3a03a44c6",
+    "lastmod": "2026-12-23"
   },
   "/products/coconut-fiber-dog-ball/": {
-    "fingerprint": "0fa0a77dd119a223",
-    "lastmod": "2026-11-28"
+    "fingerprint": "7ac27a0cbc0ed037",
+    "lastmod": "2026-12-23"
   },
   "/products/coffee-wood-dog-chew/": {
-    "fingerprint": "74dd39d86ff89e56",
-    "lastmod": "2026-11-28"
+    "fingerprint": "0031144fa0e0aeab",
+    "lastmod": "2026-12-23"
   },
   "/products/gorilla-coffee-wood-dog-chew/": {
-    "fingerprint": "ed67f71cee709c51",
-    "lastmod": "2026-11-28"
+    "fingerprint": "64460289e0fcbcdb",
+    "lastmod": "2026-12-23"
   },
   "/products/hemp-fiber-ball/": {
-    "fingerprint": "b47ff1fa82a43055",
-    "lastmod": "2026-11-28"
+    "fingerprint": "3e1bc852892318d4",
+    "lastmod": "2026-12-23"
   },
   "/products/hemp-rope-dog-toy/": {
-    "fingerprint": "ebf8bde4447bdb32",
-    "lastmod": "2026-11-28"
+    "fingerprint": "13d2024d7e49a2be",
+    "lastmod": "2026-12-23"
   },
   "/products/loofah-cat-toy/": {
-    "fingerprint": "7d894228589e5b61",
-    "lastmod": "2026-11-28"
+    "fingerprint": "2cfb3a29d83ea2a8",
+    "lastmod": "2026-12-23"
   },
   "/quality-control/": {
-    "fingerprint": "035c84c4f2644d51",
-    "lastmod": "2026-11-20"
+    "fingerprint": "d334f3b970bfc956",
+    "lastmod": "2026-12-23"
   },
   "/request-a-quote/": {
-    "fingerprint": "12349a7dfd32c90a",
-    "lastmod": "2026-11-28"
+    "fingerprint": "6f4605ba29081d74",
+    "lastmod": "2026-12-23"
   },
   "/services/oem-odm-pet-toy-manufacturing/": {
-    "fingerprint": "5bb33a56cfc9571a",
-    "lastmod": "2026-11-28"
+    "fingerprint": "74f28366badfa054",
+    "lastmod": "2026-12-23"
   },
   "/services/private-label-pet-toys/": {
-    "fingerprint": "cfa5bac2f2db7579",
-    "lastmod": "2026-11-28"
+    "fingerprint": "c0af41d10d96a74c",
+    "lastmod": "2026-12-23"
   },
   "/services/wholesale-pet-products/": {
-    "fingerprint": "886b7d2a48000c36",
-    "lastmod": "2026-11-28"
+    "fingerprint": "1449b9d796ba64d6",
+    "lastmod": "2026-12-23"
   },
   "/solutions/": {
-    "fingerprint": "08cfbfcbf435cd98",
-    "lastmod": "2026-11-28"
+    "fingerprint": "f0c48adf85798b75",
+    "lastmod": "2026-12-23"
   },
   "/solutions/amazon-sellers/": {
-    "fingerprint": "1c45488bcda8b4cd",
-    "lastmod": "2026-11-28"
+    "fingerprint": "b79993a7d1e9758d",
+    "lastmod": "2026-12-23"
   },
   "/solutions/eco-pet-shops/": {
-    "fingerprint": "f74fdfb2387e3882",
-    "lastmod": "2026-11-28"
+    "fingerprint": "c305164e95d026e2",
+    "lastmod": "2026-12-23"
   },
   "/solutions/pet-brands/": {
-    "fingerprint": "93b136a15b21613f",
-    "lastmod": "2026-11-28"
+    "fingerprint": "25e0db30d2c70cec",
+    "lastmod": "2026-12-23"
   },
   "/solutions/retail-chains/": {
-    "fingerprint": "4ff0346f714b71ec",
-    "lastmod": "2026-11-28"
+    "fingerprint": "c419198018659409",
+    "lastmod": "2026-12-23"
   },
   "/solutions/startup-brands/": {
-    "fingerprint": "5318872b0a7f5b3f",
-    "lastmod": "2026-11-28"
+    "fingerprint": "d43149025943a05e",
+    "lastmod": "2026-12-23"
   },
   "/solutions/wholesalers/": {
-    "fingerprint": "0618212019964403",
-    "lastmod": "2026-11-28"
+    "fingerprint": "6f12ee71ea8ba54d",
+    "lastmod": "2026-12-23"
   },
   "/sustainability/": {
-    "fingerprint": "2b48e1f1d350e699",
-    "lastmod": "2026-11-28"
+    "fingerprint": "1f178bd1e61ceeda",
+    "lastmod": "2026-12-23"
   }
 }

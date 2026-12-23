@@ -81,3 +81,10 @@ Ngày: 30/08/2026. Phân vai theo intent và sản phẩm thực tế; chưa có
 - Guide giữ chủ đề giải thích, link trực tiếp tới ít nhất một trang thương mại/trust phù hợp.
 - Chỉ đánh giá cannibalization thực tế sau khi có dữ liệu query/page theo kỳ từ Search Console.
 - Sau khi đăng thật, đối chiếu URL/canonical/indexing và query trên GSC; bản đồ này không xác nhận website public đã thay đổi.
+
+## Cập nhật 2026-12-23 (thay thế các dòng tương ứng phía trên)
+
+- `/` = natural pet toys wholesale Vietnam; H1 không còn nhắm coffee wood.
+- `/collections/coffee-wood/` = coffee wood as a material (nguồn gốc, quy trình, giới hạn).
+- `/products/coffee-wood-dog-chew/` = private label coffee wood dog chews; trang duy nhất nhận intent mua coffee wood. Intent "manufacturer" và "wholesale specifications" để cho coffeewoodchew.com.
+- Đã gộp, chuyển hướng: teething-puppies, puzzle-toys -> /dog-toys/; cat balls, catnip-toys -> /cat-toys/; aggressive-chewers -> Gorilla; plastic-free -> guide plastic-free.

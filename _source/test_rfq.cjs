@@ -69,7 +69,7 @@ function setup(options = {}) {
   assert.equal(sent.target, "https://formspree.io/f/mvkpbvlb");
   assert.equal(sent.args.method, "POST");
   assert.equal(sent.args.headers.Accept, "application/json");
-  for (const key of ["name", "email", "country", "buyer_type", "est_quantity"]) assert.ok(sent.args.body.values.get(key));
+  for (const key of ["email"]) assert.ok(sent.args.body.values.get(key));
   assert.equal(sent.args.body.values.get("message"), "", "the free-text field is optional");
   assert.deepEqual(sent.args.body.values.get("products"), ["Coffee wood chew"]);
   assert.equal(sent.args.body.values.get("company"), "", "company is optional");
@@ -99,11 +99,8 @@ function setup(options = {}) {
   assert.equal(plain.kindField.value, "samples_and_pricing");
 
   const none = setup({ href: "https://vietpaw.com/request-a-quote/" });
-  await none.submit(); assert.equal(none.calls.length, 0, "at least one product must be ticked");
-  assert.match(none.boxes[0].validity, /Select at least one/);
-  none.boxes[2].checked = true; none.boxes[2].onchange();
+  await none.submit(); assert.equal(none.calls.length, 1, "product interest is optional");
   assert.equal(none.boxes[0].validity, "");
-  await none.submit(); assert.equal(none.calls.length, 1);
 
   const multi = setup({ href: "https://vietpaw.com/request-a-quote/?product=Hemp%20rope%20and%20coffee%20wood" });
   assert.deepEqual(multi.boxes.filter(b => b.checked).map(b => b.value), ["Coffee wood chew", "Hemp"]);
@@ -147,5 +144,5 @@ function setup(options = {}) {
   const safe = setup({ successUrl: "https://example.org/" }); const original = safe.window.location.href;
   await safe.submit(); assert.equal(safe.window.location.href, original);
   assert.ok(!/localStorage|sessionStorage|gtag\(/.test(source));
-  console.log("PASS: quantity + buyer type required, phone and company optional, utm capture, sample vs pricing enquiry, product checkboxes (prefill, at-least-one), no attachment, payloads, errors, timeouts, duplicate guards, redirects, lead event (business fields only, never on failure). No real submissions.");
+  console.log("PASS: only email required, utm capture, sample vs pricing enquiry, product checkboxes (prefill, optional), no attachment, payloads, errors, timeouts, duplicate guards, redirects, lead event (business fields only, never on failure). No real submissions.");
 })().catch(e => { console.error(e); process.exitCode = 1; });

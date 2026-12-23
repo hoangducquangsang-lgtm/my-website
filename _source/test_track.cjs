@@ -47,7 +47,7 @@ assert.equal(lead.sent.length, 1, "one lead must not fan out into several key ev
 assert.equal(lead.sent[0].kind, "event");
 assert.equal(lead.sent[0].name, "generate_lead");
 assert.deepEqual(Object.keys(lead.sent[0].params).sort(),
-  ["buyer_type", "country", "enquiry_type", "form_id", "lead_source", "products"]);
+  ["buyer_type", "country", "enquiry_type", "est_quantity", "form_id", "lead_source", "products"]);
 assert.equal(lead.sent[0].params.country, "Germany");
 assert.equal(lead.sent[0].params.lead_source, "website_form");
 for (const personal of ["name", "email", "phone", "company"])

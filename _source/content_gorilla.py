@@ -85,9 +85,9 @@ GORILLA_FAQ = [
     ("What is the Gorilla coffee wood chew?",
      "A thick-cut coffee wood chew for strong chewers — the same untreated coffee wood as our stick range, cut short and thick, in four sizes "
      "from GRLS (155–230 g) to GRLXL (550–1,100 g)."),
-    ("Which Gorilla size should I choose?",
-     "Choose a piece that stays much larger than the dog’s mouth throughout use. GRLXL (10–12 × 15 cm) is the most requested size; GRLL "
-     "(8–10 × 12 cm) is the lower-cost entry point."),
+    ("Which Gorilla size should I order first?",
+     "GRLXL (10–12 × 15 cm) is the most requested size and GRLL (8–10 × 12 cm) is the lower-cost entry point. Tell customers to choose a piece "
+     "that stays much larger than the dog’s mouth throughout use."),
     ("How is Gorilla different from an XXL stick?",
      "Gorilla is cut much thicker. For a strong chewer, diameter matters more than length, so a Gorilla piece gives far more wood to work "
      "through than a longer standard stick."),

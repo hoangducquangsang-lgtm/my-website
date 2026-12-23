@@ -369,3 +369,22 @@ figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:10px}
 .video-figure video{width:100%;height:auto;border-radius:10px;background:#1d1a16;display:block}
 .video-figure figcaption{font-size:.86rem;color:#5d5a53;margin-top:.5rem;line-height:1.45}
 @media (max-width:600px){.video-figure{max-width:100%}}
+
+/* Evidence strip under the hero (Dec 2026) */
+.proof-strip{background:var(--forest-dark);color:#fff;padding:14px 0}
+.proof-strip ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+.proof-strip li{font-size:.92rem;line-height:1.35}
+.proof-strip strong{font-weight:700;margin-right:4px}
+.proof-strip a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.proof-strip ul{flex-direction:column;gap:6px}}
+/* Call to action placed right after a specification table */
+.inline-cta{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin:18px 0 28px;padding:16px 20px;border:1px solid var(--line, #d9d4c7);border-radius:var(--radius);background:#fff}
+.inline-cta p{margin:0;font-weight:600}
+.footer-langs p{margin:0 0 10px;font-size:.88rem;opacity:.9}
+.footer-langs a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* WhatsApp beside every sample-request button (Dec 2026) */
+.cta-pair{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.rfq-bar .btn-whatsapp{color:#fff;border-color:#fff;background:transparent}
+.rfq-bar .btn-whatsapp:hover{background:#ffffff1a}
+.grid-3.video-row{align-items:start}
+.grid-3.video-row .video-figure{max-width:none}

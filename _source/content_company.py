@@ -2,7 +2,7 @@
 from common import page, write_page, breadcrumb_html, BRAND, BRAND_INTRO, BRAND_ENTITY_STATEMENT, CONTRACT_NOTICE, PHONE, PHONE_TEL, EMAIL, ADDRESS, social_html
 from content_helpers import answer, fit, steps, spec_table, figure, media  # noqa: F401
 IMG = "/assets/img/"
-from content_helpers import publish, hero, section, p, ul, table, cards, terms, trust_links, gallery, SAMPLES, SAMPLE_DISPATCH, LEAD, PRIVATE_LABEL, EXPORT_DOCS, RANGE_SCOPE, SOURCE_OEM, FTC, CPSC, ECHA
+from content_helpers import publish, hero, section, p, ul, table, cards, terms, trust_links, gallery, full_terms, SAMPLES, SAMPLE_DISPATCH, LEAD, PRIVATE_LABEL, EXPORT_DOCS, RANGE_SCOPE, SOURCE_OEM, FTC, CPSC, ECHA
 from content_materials import MATERIALS
 from forms import quote_form, catalogue_form
 
@@ -24,14 +24,14 @@ def build(root):
             "Product tags, size labels, paper/kraft boxes and pack artwork.",
             "Wood-and-rope combinations, rope geometry and loofah shapes, subject to feasibility.",
             "Product photography or video support by agreement; scope and cost depend on the project."])+
-            p(f'We run these services at our own two factories — see our <a href="{SOURCE_OEM}">manufacturing and order information</a>. Specific charges, minimums and deliverables are confirmed in your quotation.'),True),
+            p(f'We run these services at our two factories — see our <a href="{SOURCE_OEM}">manufacturing and order information</a>. Specific charges, minimums and deliverables are confirmed in your quotation.'),True),
          section("Before approving a sample",ul([
             "Agree materials, dimensions, tolerances and intended pet/use.",
             "List every component, including thread, cores, adhesive and packaging film.",
             "Confirm artwork, barcode file, warnings and market-specific testing needs.",
             "Record approval and the circumstances that require a new sample."],True)+trust_links()),
          section("Capability, photographed",
-            p("Coffee wood is produced at our two factories in Dak Lak and Gia Lai; goods are shipped from our warehouse in Ho Chi Minh City. The photographs below are from our own lines and warehouse.")+
+            p("Our coffee wood, coconut fiber, hemp and loofah toys are made at our two factories in Dak Lak and Gia Lai; goods are shipped from our warehouse in Ho Chi Minh City. The photographs below are from our own lines and warehouse.")+
             gallery([
               ("grading-chews-at-the-packing-bench.jpg","Grading before packing."),
               ("laser-engraving-a-coffee-wood-chew.jpg","Logo engraving on the chew itself."),
@@ -69,14 +69,14 @@ def build(root):
          section("From material to commercial brief",p("Choose the product, target pet, use, dimensions and first-order quantity. Then decide whether to use a standard wholesale design, add private-label packaging, or develop a new construction.")+
             p('<a href="/capabilities/">Compare manufacturing options</a> or <a href="/services/wholesale-pet-products/">plan a mixed-material wholesale order</a>.'))],
         active="Materials",
-        faqs=[("Which natural material is best for dog chew toys?","Coffee wood. For strong chewers, choose the thick-cut Gorilla line rather than a larger standard stick."),
-              ("Which materials suit cats?","Loofah shapes and small coconut fiber balls, specified for cats rather than scaled down from dog toys."),
-              ("Can I order several materials in one shipment?","Yes. Minimums are confirmed per product and size, and samples can cover several materials."),
+        faqs=[("Which material should I choose for a dog chew range?","Coffee wood. For strong chewers, choose the thick-cut Gorilla line rather than a larger standard stick."),
+              ("Which materials should I choose for a cat range?","Loofah shapes and small coconut fiber balls, specified for cats rather than scaled down from dog toys."),
+              ("Can I order several materials in one shipment?","Yes. Each product has its own minimum, with sizes mixed inside it, and samples can cover several materials."),
               ("Are these materials biodegradable?","They are plant materials, but a biodegradable claim must cover the finished toy and pack with evidence. VietPaw does not publish such a claim.")])
     publish(root,"/certifications/","Pet Toy Testing & Export Documentation | VietPaw",
         "Understand product testing, inspection and shipment documents for VietPaw pet toys. Confirm report scope and destination requirements before ordering.",
         "Pet Toy Testing, Quality Records & Export Documents",
-        "A test report, a factory inspection and a shipment certificate answer different questions. Agree the evidence your buyer, importer and destination require before production.",
+        "A test report, a lot inspection and a shipment certificate answer different questions. Agree the evidence your buyer, importer and destination require before production.",
         [section("Three different types of evidence",table(["Evidence","What it addresses","What it does not establish"],[
             ("Product/material test report","Named samples, methods, tested substances or physical properties","Blanket certification of every product and future batch"),
             ("QC / inspection record","Checks against an agreed specification for a sample or lot","Automatic legal approval in every country"),
@@ -124,10 +124,11 @@ def build(root):
             p("The documents for your own shipment are issued in your names and numbers. Ask for a redacted specimen set with your quotation.")),
          section("The company behind the documents",
             spec_table(["Field","Detail"],[
-              ("Exporter of record","The company named in the footer legal line of every page, on the documents above and in your contract"),
+              ("Exporter of record","WINVN INT CO., LTD — VietPaw is its B2B brand"),
+              ("Factories","Two, operated by WINVN INT CO., LTD, in Dak Lak and Gia Lai"),
               ("Business registration number","0316014351"),
               ("Registered","12 November 2019, Ho Chi Minh City, Vietnam"),
-              ("Registered office and warehouse",ADDRESS),
+              ("Registered office and export warehouse",ADDRESS),
               ("Port of loading","Cat Lai, Ho Chi Minh City"),
             ], caption="The registration number is public: check it on Vietnam\u2019s national business registration portal before you order \u2014 from us or from anyone else.")+
             p(CONTRACT_NOTICE),True),
@@ -149,7 +150,7 @@ def build(root):
             "Written claim-handling, inspection and acceptance terms rather than an assumed blanket replacement promise."])+trust_links(),True)],
         active="Manufacturing",image=IMG+"container-seal-applied.jpg",
         faqs=[("Does every order automatically include every certificate?", "No. Document applicability, availability, cost and timing are confirmed for the shipment."),
-              ("Can I arrange an independent factory or shipment inspection?", "Discuss the proposed scope, inspector, access and schedule with us before production or dispatch."),
+              ("Can I arrange an independent pre-shipment inspection?", "Yes. It is carried out at our Ho Chi Minh City export warehouse before the container is sealed. Agree the inspector, scope and date with us before dispatch."),
               ("Are historical sample documents proof for my order?", "No. Verify the entity, product scope, dates and shipment linkage; examples and templates are not current certificates.")])
     publish(root,"/sustainability/","Natural Materials & Responsible Product Claims | VietPaw",
         "Review VietPaw material sourcing and packaging options without blanket green claims. Separate reuse, plant origin and disposal evidence for each product.",
@@ -195,10 +196,10 @@ def build(root):
             "<strong>Confirm the order.</strong> Agree payment, lead time, Incoterm with named place, document scope and inspection terms.",
             "<strong>Produce and inspect.</strong> Use the approved reference and agreed checkpoints; resolve deviations before dispatch.",
             "<strong>Ship and receive.</strong> Review the packing list and shipment documents, then follow the agreed receiving and claim process."],True)),
-         section("MOQ, samples and production timing",terms()+p("Sample preparation, custom prototyping, artwork revisions, outside testing and transport are separate stages. The production estimate starts only after the required approvals and commercial conditions are met."),True),
+         section("MOQ, samples and production timing",'<div id="order-terms">'+full_terms()+"</div>"+p("Sample preparation, custom prototyping, artwork revisions, outside testing and transport are separate stages. The production estimate starts only after the required approvals and commercial conditions are met."),True),
          section("Shipping and payment are order-specific",
             p(CONTRACT_NOTICE)+p("Ask for transport mode, named origin/destination, packed dimensions and weight before comparing shipping quotes. Air, courier and sea services are not interchangeable; there is no single worldwide freight timeline.")+
-            p("EXW, FOB or CIF can be discussed with your forwarder, but the named place/port and the applicable version of the terms must be stated. Destination duties, taxes, clearance and local delivery should be itemized rather than assumed to be included.")+
+            p("We quote six Incoterms: EXW, FCA, FOB, CIF, DAP and DDP. The named place or port and the Incoterms version must be stated in the quotation. Destination duties, taxes, clearance and local delivery should be itemized rather than assumed to be included.")+
             p("Payment schedule, inspection acceptance and handling of defective goods belong in the written order agreement. This page does not set an automatic credit, refund or replacement entitlement.")),
          section("What happens to your order in our warehouse",
             p("Stock sizes are picked, checked and loaded in Ho Chi Minh City; made-to-order sizes come down from the factories first.")+
@@ -227,7 +228,7 @@ def build(root):
             ('WhatsApp','<a href="https://wa.me/'+PHONE_TEL[1:]+'">+84 906 111 016</a>','Quick questions, sample follow-ups and production updates'),
             ('Phone','<a href="tel:'+PHONE_TEL+'">'+PHONE+'</a>','Scheduled calls \u2014 Vietnam is UTC+7, so morning in Europe is late afternoon here'),
             ('Structured enquiry','<a href="/request-a-quote/">Request a quote or sample</a>','A first enquiry, if you would rather answer prompts than write an email'),
-            ('Office',ADDRESS,'Registered head office. Arrange any visit in advance'),
+            ('Office',ADDRESS,'Registered office and export warehouse'),
           ], caption="Vietnam runs UTC+7. A message sent at the end of a European working day is usually answered the following Vietnamese morning.")
         + '</div><div class="contact-social">'+social_html("Follow VietPaw","h3")
         + p('<span class="small">Product photos, factory footage and new formats go out on these channels first.</span>')
@@ -260,7 +261,7 @@ def build(root):
         ])
         + p('For production locations and inspection arrangements, see <a href="/factory/">factory and '
             'production</a>. Pre-shipment inspection can be arranged at our Ho Chi Minh City warehouse, and dated '
-            'photos or a video walkthrough of your production line are available on request.')
+            'photos or a production video of your production line are available on request.')
         + p(CONTRACT_NOTICE)),
     ]
     publish(root,"/contact/","Contact VietPaw | Samples, Quotes & Wholesale Enquiries",
@@ -284,11 +285,11 @@ def build(root):
            "Yes. Selected standard SKUs start at 50 pcs, and laser engraving also starts at 50 pcs, so a small branded trial "
            "is possible before committing to a printed-packaging run."),
           ("How can I check production before I pay the balance?",
-           "Ask for dated photos of your line, a video walkthrough and the batch moisture record filed against your lot. "
+           "Ask for dated photos of your line, a production video and the batch moisture record filed against your lot. "
            "Pre-shipment inspection at our Ho Chi Minh City warehouse can be arranged before the container is sealed, and we "
            "would encourage it for a first container."),
           ("What languages do you work in?",
-           "English and Vietnamese."),
+           "English and Vietnamese. Coffee wood overviews are also available in <a href=\"/de/\">German</a>, <a href=\"/fr/\">French</a>, <a href=\"/es/\">Spanish</a> and <a href=\"/ja/\">Japanese</a>; correspondence is in English."),
         ])
 
 def build_rfq(root):

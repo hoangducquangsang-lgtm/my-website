@@ -6,7 +6,7 @@ import importlib
 import json
 import shutil
 from xml.sax.saxutils import escape
-from common import PAGES, BASE_URL
+from common import PAGES, BASE_URL, RETIRED_GUIDES
 from lastmod import resolve as resolve_lastmods
 from responsive_images import save_manifest
 
@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MODULES = [
     "content_home_about", "content_company", "content_materials", "content_categories",
     "content_products", "content_solutions", "content_manufacturing", "content_guides",
+    "content_international",
 ]
 
 # Retrieval/citation crawlers are allowed so the site can be quoted in AI answers;
@@ -22,29 +23,32 @@ MODULES = [
 AI_SEARCH_AGENTS = [
     "OAI-SearchBot", "ChatGPT-User", "Claude-SearchBot", "Claude-User",
     "PerplexityBot", "Perplexity-User", "GoogleOther", "Bingbot",
+    # Owner decision 2026-12-23: let Gemini ground its answers on this site. The same token also
+    # permits Gemini training; Google offers no way to allow one without the other.
+    "Google-Extended",
 ]
 AI_TRAINING_AGENTS = [
-    "GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended",
+    "GPTBot", "ClaudeBot", "Applebot-Extended",
     "Meta-ExternalAgent", "Bytespider", "CCBot",
 ]
 
 
 def build_robots():
     lines = ["# vietpaw.com crawler policy",
-             "# AI search and user-triggered retrieval: allowed. Model training: blocked.",
+             "# AI search, user-triggered retrieval and Gemini (Google-Extended): allowed. Other model training: blocked.",
              "",
              "User-agent: *", "Allow: /", "Disallow: /_source/", ""]
     lines.append("# AI search / retrieval crawlers - allowed")
     for agent in AI_SEARCH_AGENTS:
         lines += [f"User-agent: {agent}", "Allow: /", "Disallow: /_source/", ""]
-    lines.append("# Model-training crawlers - blocked")
+    lines.append("# Other model-training crawlers - blocked")
     for agent in AI_TRAINING_AGENTS:
         lines += [f"User-agent: {agent}", "Disallow: /", ""]
     lines += ["Sitemap: " + BASE_URL + "/sitemap.xml", ""]
     return "\n".join(lines)
 
 
-RETIRED_REDIRECTS = {"wholesale-catalogue": "/request-a-quote/"}
+RETIRED_REDIRECTS = {"wholesale-catalogue": "/request-a-quote/", **RETIRED_GUIDES}
 
 
 def write_retired_redirects():
@@ -58,12 +62,12 @@ def write_retired_redirects():
         url = BASE_URL + target
         html = (
             '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-            '<title>Moved - Request a Quote | VietPaw</title>\n'
+            '<title>Moved | VietPaw</title>\n'
             '<meta name="robots" content="noindex, follow">\n'
             f'<link rel="canonical" href="{url}">\n'
             f'<meta http-equiv="refresh" content="0; url={target}">\n'
             '</head>\n<body>\n'
-            f'<p>This page has moved. Continue to <a href="{target}">request a quote</a>.</p>\n'
+            f'<p>This page has moved. <a href="{target}">Continue to the new page</a>.</p>\n'
             f'<script>window.location.replace("{target}");</script>\n'
             '</body>\n</html>\n'
         )

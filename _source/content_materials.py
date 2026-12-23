@@ -6,8 +6,8 @@ from content_products import product_cards, coffee_packing_table
 
 MATERIALS = {
 "coffee-wood":dict(
- title="Coffee Wood Dog Chew Manufacturer | Wholesale | VietPaw",
- h1="Coffee Wood Dog Chews — Wholesale from Vietnam",
+ title="Coffee Wood as a Pet Toy Material: Origin & Process | VietPaw",
+ h1="Coffee Wood as a Pet Toy Material",
  lede="Build a coffee wood range with our two factories in Vietnam: standard chew sticks, custom wood-and-rope constructions and private-label packaging for international buyers.",
  image="coffee-wood-chew-grain-detail.jpg",products=["coffee-wood-dog-chew","gorilla-coffee-wood-dog-chew"],
  what="Coffee wood chews are shaped pieces of coffee-tree timber, not coffee beans or edible treats. VietPaw's product information identifies mature coffee wood from Dak Lak and Gia Lai and describes cutting, bark removal, surface finishing and drying.",
@@ -71,17 +71,17 @@ IMG = "/assets/img/"
 DEEP = {}
 
 DEEP["coffee-wood"] = dict(
- title="Coffee Wood Dog Chews — Material, Process & Wholesale | VietPaw",
- h1="Coffee Wood for Dog Chews",
+ title="Coffee Wood as a Pet Toy Material: Origin & Process | VietPaw",
+ h1="Coffee Wood as a Pet Toy Material: Origin, Process and Limits",
  lede="Seasoned Robusta coffee stem from Vietnam's Central Highlands, graded into six sizes and packed below 14% moisture. What the material is, how it is processed, and what it cannot be claimed to do.",
  image=IMG+"vietpaw-coffee-wood-sizes.png",
  blocks=lambda: [
   section("What coffee wood is",
-    answer("Coffee wood is the woody stem of the coffee plant — in our case mature Robusta grown in Vietnam's Central Highlands, principally Dak Lak, Gia Lai and Dak Nong. Growers take out the trees that have stopped paying their way and leave the rest alone, so the stems reaching us are material that already existed and previously went to firewood or was burned off in the field. Nobody fells a coffee tree that is still yielding cherries, and no forest is cleared for this product.")
+    answer("Coffee wood is the woody stem of the coffee plant — in our case mature Robusta grown in Vietnam's Central Highlands, in Dak Lak and Gia Lai. Growers take out the trees that have stopped paying their way and leave the rest alone, so the stems reaching us are material that already existed and previously went to firewood or was burned off in the field. Nobody fells a coffee tree that is still yielding cherries, and no forest is cleared for this product.")
     +p("One consequence matters for anyone writing product copy: coffee is a crop, not a commercial timber species, so it has no entry in the timber databases that publish density and Janka hardness. Olive wood, by contrast, has both (roughly 980 kg/m³ dried and around 2,710 lbf). If you see a hardness figure quoted for coffee wood, it is an estimate rather than a measurement.")
     +media(p("What we can describe is what the material does on the line. Green stems are heavy, dark and flexible; after their holding period — roughly a year — the same stems are pale, light and hard. Density still varies stem to stem, which is why sizes are graded into bands rather than machined to a number, and why two sticks of the same size will not weigh the same.")
            +ul(["Single untreated plant material in the standard stick: no glue, coating, preservative or colouring.",
-                "Sourced from Dak Lak, Gia Lai and Dak Nong in the Central Highlands.",
+                "Sourced from Dak Lak and Gia Lai in the Central Highlands.",
                 "Graded into six diameter bands, XS to XXL.",
                 "Packed below 14% moisture, with the reading recorded per batch."]),
            IMG+"coffee-stem-diameter-caliper-check.jpg",
@@ -89,7 +89,7 @@ DEEP["coffee-wood"] = dict(
            "Stem diameter is checked at source. It sets which size band a piece can become — the stem decides, not the machine.")),
 
   section("From plantation to sealed carton",
-    p("Five checkpoints sit between a raw stem and a sealed carton. We publish the sequence but treats drying temperatures, cycle times and the order of the drying stages as proprietary, so those are not stated here or anywhere else.")
+    p("Five checkpoints sit between a raw stem and a sealed carton. We publish the main steps below. Drying temperatures, drying times and the order of the drying stages are proprietary and are not published.")
     +steps([
       ("Collection and holding",
        "Stems are lifted by hand onto trailers at the plantation edge and arrive from many scattered plots across a collection season.",
@@ -123,7 +123,7 @@ DEEP["coffee-wood"] = dict(
     +p("Step two, filmed on our line: a cross-cut piece held against the drum sander until the surface is even. "
        "Bark is already off at this point, and what the operator is judging is the surface rather than the diameter "
        "\u2014 diameter follows the stem and is settled later, at grading.")
-    +p("Machine settings, drying temperatures and cycle times stay proprietary, so the clip shows the step without "
+    +p("Machine settings, drying temperatures and drying times stay proprietary, so the clip shows the step without "
        "the parameters. Seven seconds, no sound; it loads only when you press play.")
     +"</div></div>",True),
 
@@ -158,7 +158,7 @@ DEEP["coffee-wood"] = dict(
     +p("<strong>EUDR:</strong> coffee wood is a by-product of a coffee crop, and we do not publish a deforestation-free determination on your behalf. We can supply the province of collection, the documents listed above and a statement of what we do and do not hold; your own compliance team decides what satisfies the regulation.")+p('The HS code commonly used is 4421.99 — confirm the classification with your own broker. A Certificate of Origin and fumigation and phytosanitary certificates are arranged per shipment where required; they are issued against the shipment, so list them at booking. See <a href="/certifications/">testing and export documents</a>.')),
 
   section("Buyer guides on coffee wood",
-    p("Six guides answer the questions buyers ask about this material before they order. Each one is written from the supply side, including the parts that do not help us sell.")
+    p("These guides answer the questions buyers ask about this material before they order. Each one is written from the supply side, including the parts that do not help us sell.")
     +ul(['<a href="/guides/where-does-coffee-wood-come-from/">Where does coffee wood come from?</a> — species, region, the replanting cycle behind the supply and what you can verify.',
          '<a href="/guides/olive-wood-vs-coffee-wood-dog-chews/">Olive wood vs coffee wood</a> — why no hardness comparison exists, and the sourcing and logistics differences that actually decide it.',
          '<a href="/guides/coffee-wood-vs-antler-nylon-rawhide/">Coffee wood vs antler, nylon and rawhide</a> — four different product categories compared on origin, use and paperwork.',
@@ -167,10 +167,10 @@ DEEP["coffee-wood"] = dict(
          '<a href="/guides/how-long-do-coffee-wood-chews-last/">How long do coffee wood chews last?</a> — what sets wear rate, and what to tell a retail customer.']),True),
  ],
  faqs=[
-  ("Is coffee wood a sustainable material?",
-   "It is a by-product of replanting: growers take out the coffee trees that have stopped paying their way, and those stems — which previously went to firewood or were burned off — become our raw material. Nobody fells a tree that is still yielding cherries and no forest is cleared, so the material-reuse story is a real one and it is the one we tell. It is not the same as a certified biodegradability claim or a carbon claim, and we publish neither: the finished toy, the bag, the box and any ink would all have to be assessed together for that."),
+  ("Can I describe coffee wood as sustainable?",
+   "Describe it as a by-product of replanting, which is the claim we can support: growers take out the coffee trees that have stopped paying their way, and those stems — which previously went to firewood or were burned off — become our raw material. Nobody fells a tree that is still yielding cherries and no forest is cleared, so the material-reuse story is a real one and it is the one we tell. It is not the same as a certified biodegradability claim or a carbon claim, and we publish neither: the finished toy, the bag, the box and any ink would all have to be assessed together for that."),
   ("Where does the wood come from?",
-   "Mature Robusta coffee stems from Vietnam's Central Highlands — principally Dak Lak, Gia Lai and Dak Nong. Stems are cut to billets of roughly 50 to 70 cm in the field, then held for about a year in ventilated shade before machining. That open-air seasoning is published; the controlled drying stages after machining are not — we publish the finished-batch result, moisture below 14% measured at the factory, rather than the temperatures, timings and stage order that get there. They arrive by trailer from many scattered smallholder plots across a collection season rather than in container loads, which is why availability follows the agricultural calendar."),
+   "Mature Robusta coffee stems from Vietnam's Central Highlands — in Dak Lak and Gia Lai. Stems are cut to billets of roughly 50 to 70 cm in the field, then air-seasoned for about a year before machining. Drying temperatures, drying times and the order of the drying stages are proprietary and are not published. The published result is finished-batch moisture below 14%, measured at the factory. They arrive by trailer from many scattered smallholder plots across a collection season rather than in container loads, which is why availability follows the agricultural calendar."),
   ("What moisture content is the wood at?",
    "Below 14% before packing, measured with a pin-type meter and photographed per batch, then read again before the container is sealed. Below roughly 20% is the general threshold under which common mould and decay organisms cannot establish in timber, so the packing figure carries real margin — provided the goods stay dry in transit."),
   ("Why is diameter given as a range rather than a number?",
@@ -240,16 +240,16 @@ DEEP["coconut-fiber"] = dict(
     +p('See the <a href="/collections/loofah/">loofah collection</a> for the lighter cat-play material and the <a href="/collections/hemp-fiber/">hemp collection</a> for rope constructions.'),True),
  ],
  faqs=[
-  ("Is coconut fiber safe if my dog swallows some?",
-   "Small amounts of shed fiber are not the same as a swallowed piece of toy, but coir is not food and is not digestible, and we make no claim that any amount is safe to ingest. Sell it as a supervised-play toy, tell customers to remove loose fiber and replace damaged balls, and do not position it as a fiber supplement or a hairball treatment."),
-  ("Does the ball shed a lot?",
-   "It sheds. How much depends on winding density and how hard the animal works it, and a new ball sheds more than a settled one. Agree what an acceptable level looks like on your approved sample and keep that piece — it is the only practical way to settle the question on a later delivery."),
-  ("Is a coir ball biodegradable?",
-   "The fiber is plant material. The finished toy may also contain a core, a binding thread, an adhesive and a tag, and the bag and box around it are separate again. We do not publish a biodegradability claim for the finished product, because that claim would need evidence for the whole assembly under stated disposal conditions."),
-  ("Can I use the same ball for cats and dogs?",
+  ("What should the pack say about swallowed fiber?",
+   "That the ball is not food, and that loose fiber should be removed. Small amounts of shed fiber are not the same as a swallowed piece of toy, but coir is not food and is not digestible, and we make no claim that any amount is safe to ingest. Sell it as a supervised-play toy, tell customers to remove loose fiber and replace damaged balls, and do not position it as a fiber supplement or a hairball treatment."),
+  ("How much shedding should I accept on delivery?",
+   "The level you agreed on the approved sample. Every coir ball sheds: how much depends on winding density and how hard the animal works it, and a new ball sheds more than a settled one. Agree what an acceptable level looks like on your approved sample and keep that piece — it is the only practical way to settle the question on a later delivery."),
+  ("Can I sell a coir ball as biodegradable?",
+   "Not without evidence for the finished toy. The fiber is plant material, but the toy may also contain a core, a binding thread, an adhesive and a tag, and the bag and box around it are separate again. We do not publish a biodegradability claim for the finished product, because that claim would need evidence for the whole assembly under stated disposal conditions."),
+  ("Can I list one ball for both cats and dogs?",
    "We would not recommend listing it that way. Diameter, winding density and attachment tolerance differ between the two, and a size that is a batting toy for a cat can be a swallowing hazard for a dog, or too light to interest one. Specify each separately."),
   ("What MOQ applies?",
-   "Selected standard lines start from 50 pcs per product. Each size and construction needs its own confirmed minimum — a mixed carton does not automatically satisfy the minimum for every SKU inside it. Print quantities for private-label packaging are quoted separately."),
+   "Selected standard lines start from 50 pcs per product. Sizes can be mixed inside the 50. A different product or construction has its own minimum. Print quantities for private-label packaging are quoted separately."),
  ])
 
 DEEP["hemp-fiber"] = dict(
@@ -315,7 +315,7 @@ DEEP["hemp-fiber"] = dict(
    "Hemp cord is generally coarser and stiffer, and it frays into longer strands. Whether the finished toy is stronger depends on cord diameter, knot construction and how components are joined — not on the fiber name. Neither we nor anyone else in this category publishes a tensile rating for these toys, so we specify an attachment check instead of quoting a number."),
   ("Does hemp contain CBD or THC?",
    "No. This is industrial hemp bast fiber used as a textile, in the same way linen is made from flax. It carries no cannabinoid content into the product and must not be marketed as though it did."),
-  ("Is hemp naturally antibacterial or good for teeth?",
+  ("Can I claim hemp is antibacterial or good for teeth?",
    "There is no product-specific evidence for either claim, so we do not make them and we would advise against printing them. A fiber toy is a play item; breath, plaque and dental health claims need clinical evidence tied to the specific product."),
   ("How do I know the rope is actually hemp?",
    "Put the fiber in the written specification, approve a physical sample, and keep a retained piece. Hemp, cotton, jute and blends are hard to tell apart in a photograph once spun and knotted, which is why the specification rather than the image has to carry it."),
@@ -345,9 +345,9 @@ GALLERY = {
 
 # Owner instruction 2026-11-20: show the production run behind each collection.
 PROCESS_GALLERY = {
- "coffee-wood": ("Coffee wood is produced at our two factories in Dak Lak and Gia Lai; goods are shipped from our warehouse in Ho Chi Minh City.",
+ "coffee-wood": ("Our coffee wood, coconut fiber, hemp and loofah toys are made at our two factories in Dak Lak and Gia Lai; goods are shipped from our warehouse in Ho Chi Minh City.",
    [("collecting-coffee-stems-at-the-plantation.jpg","Stems cut during the grower\u2019s replanting cycle."),
-    ("coffee-wood-stacked-for-air-seasoning.jpg","About a year of open-air seasoning."),
+    ("coffee-wood-stacked-for-air-seasoning.jpg","About a year of air seasoning."),
     ("coffee-wood-billets-after-cross-cutting.jpg","Billets cross-cut for the line."),
     ("coffee-wood-chews-on-drying-racks.jpg","Shaped chews on the drying racks."),
     ("moisture-meter-probes-in-chew-stick.jpg","Batch moisture read below 14%."),
@@ -397,6 +397,6 @@ def build(root):
         publish(root,"/collections/"+slug+"/",d["title"],
             d["lede"],d["h1"],d["lede"],sections,active="Materials",image="/assets/img/"+d["image"],
             trail=[("Home","/"),("Materials","/materials/"),(d["h1"],None)],
-            faqs=[("Can I order a mixed-material collection?", "Yes, discuss an assortment. Each SKU, size and packaging format needs a confirmed minimum, price and specification."),
+            faqs=[("Can I order a mixed-material collection?", "Yes, discuss an assortment. Each product has its own minimum, price and specification, and sizes can be mixed inside a product minimum."),
                   ("Does natural material mean a certified finished product?", "No. Confirm every component and review the scope of any inspection or test report for the selected product."),
                   ("What should I send for a quote?", "Send product references, sizes, quantity per SKU, destination country and branding needs. Include your packaging and test requirements if known.")])

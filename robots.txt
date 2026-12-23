@@ -1,5 +1,5 @@
 # vietpaw.com crawler policy
-# AI search and user-triggered retrieval: allowed. Model training: blocked.
+# AI search, user-triggered retrieval and Gemini (Google-Extended): allowed. Other model training: blocked.
 
 User-agent: *
 Allow: /
@@ -38,14 +38,15 @@ User-agent: Bingbot
 Allow: /
 Disallow: /_source/
 
-# Model-training crawlers - blocked
+User-agent: Google-Extended
+Allow: /
+Disallow: /_source/
+
+# Other model-training crawlers - blocked
 User-agent: GPTBot
 Disallow: /
 
 User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Google-Extended
 Disallow: /
 
 User-agent: Applebot-Extended

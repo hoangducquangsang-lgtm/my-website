@@ -13,11 +13,12 @@ import zipfile
 import xml.etree.ElementTree as ET
 from urllib.request import urlopen
 from datetime import date
-from guide_dates import GUIDE_UPDATED_DATES, updated_time
+from guide_dates import GUIDE_UPDATED_DATES, RETIRED_GUIDE_DATES, updated_time
 from retired_content import assert_retired_files_absent, is_retired_path
 
 # Files that exist only to forward a retired route; they are not site pages.
-RETIRED_REDIRECT_STUBS = {"wholesale-catalogue/index.html"}
+from common import RETIRED_GUIDES
+RETIRED_REDIRECT_STUBS = {"wholesale-catalogue/index.html", *(route + "/index.html" for route in RETIRED_GUIDES)}
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://vietpaw.com"
@@ -129,10 +130,15 @@ def run():
         check(bool(header) and re.search(r'<a class="brand" href="[^"]+">(?:<span class="brand-logo" aria-hidden="true"></span>)?VietPaw</a>',header.group()),f"{route}: header brand mismatch")
         check(bool(header) and not re.search(r'<a\b[^>]*>Proof</a>',header.group()),f"{route}: Proof must stay out of main navigation")
         check('brand-sub' not in html,f"{route}: retired manufacturer byline still present")
-        # WINVN belongs to the footer legal line and structured data only: never in
-        # visible body copy, the SEO title, the meta description or image alt text.
+        # WINVN may appear in body copy, the footer and structured data, but never in the
+        # SEO title, the meta description or image alt text.
         main_text = re.sub(r"<[^>]+>"," ",html.split("<main",1)[-1].split("</main>")[0])
-        check('WINVN' not in main_text,f"{route}: WINVN named in page copy")
+        # Owner instruction 2026-12-23: the operating company is named in page copy and schema.
+        # The pages a buyer uses to check who they are dealing with must carry it.
+        if route in ("/","/about/","/factory/","/certifications/","/pet-toys-manufacturer-vietnam/"):
+            check('WINVN INT CO., LTD' in main_text,f"{route}: operating company missing from page copy")
+        check(not re.search(r'VietPaw (?:owns|INT)|not a trading company|(?:two|Two) factories of (?:our|its) own',main_text),f"{route}: ownership wording retired 2026-12-23")
+        check(not re.search(r'30.35 (?:days|day )|28.45 days for|Arrange any visit|chew lifespan sets out|ventilated shade|not a kiln|Dak Nong|per-size minimum|MOQ by size|expected to last weeks',main_text),f"{route}: wording retired 2026-12-23")
         check('winvnint.com' not in html.split("<main",1)[-1].split("</main>")[0],f"{route}: manufacturer site linked from page copy")
         seo_fields = re.findall(r'<title>([^<]*)</title>',html)
         seo_fields += re.findall(r'<meta name="description" content="([^"]*)"',html)
@@ -141,7 +147,6 @@ def run():
         check(not any('WINVN' in f.upper() for f in seo_fields),f"{route}: WINVN in SEO title, description or image alt")
         from common import FOOTER_LEGAL
         check(html.count(FOOTER_LEGAL)==1,f"{route}: footer legal line missing")
-        check('WINVN' not in html.replace(FOOTER_LEGAL,"").upper(),f"{route}: WINVN allowed only in the footer legal line")
         check("sarah.winvn@gmail.com" not in html,f"{route}: superseded email")
         check("Exporting to 30+" not in html,f"{route}: superseded export reach")
         footer=re.search(r'<footer class="site-footer">(.*?)</footer>',html,re.S)
@@ -153,7 +158,9 @@ def run():
                 check(item in plain,f"{route}: footer field missing {item}")
             check("biodegrad" not in plain.lower(),f"{route}: environmental claim in shared footer")
             check(not re.search(r'<a\b[^>]*>Proof</a>',footer.group()),f"{route}: Proof must not appear in footer navigation")
-        check(d.language=="en",f"{route}: wrong language")
+        # Localised landing pages (Dec 2026) declare their own language; everything else is English.
+        expected_lang = route.strip("/") if route in ("/de/","/fr/","/es/","/ja/") else "en"
+        check(d.language==expected_lang,f"{route}: wrong language")
         check(len(d.h1)==1,f"{route}: expected one H1, got {len(d.h1)}")
         check(bool(d.title.strip()),f"{route}: missing title")
         check(bool(d.meta.get("description")),f"{route}: missing description")
@@ -199,7 +206,7 @@ def run():
                 check(schema.get("dateModified")==GUIDE_UPDATED_DATES.get(route.strip("/").split("/")[-1]),f"{route}: article update date mismatch")
             if schema.get("@type")=="Organization":
                 check(schema.get("name")=="VietPaw",f"{route}: organization name must be VietPaw")
-                check("legalName" not in schema,f"{route}: schema must not carry a separate legal name")
+                check(schema.get("legalName")=="WINVN INT CO., LTD",f"{route}: schema legal name missing")
                 check(schema.get("brand",{}).get("name")=="VietPaw",f"{route}: organization brand mismatch")
                 check(schema.get("email")=="sarah@vietpaw.com",f"{route}: organization email mismatch")
                 check(schema.get("address",{}).get("streetAddress")==EXPECTED_ADDRESS,f"{route}: legal address schema mismatch")
@@ -217,7 +224,8 @@ def run():
     titles=Counter(d.title for _,d in docs.values())
     guide_dates=sorted(date.fromisoformat(v) for v in GUIDE_UPDATED_DATES.values())
     check(len(guide_dates)==len(GUIDE_UPDATED_DATES) and len(set(guide_dates))==len(GUIDE_UPDATED_DATES),"Guides must have one distinct displayed date each")
-    check(all((b-a).days in (3,4) for a,b in zip(guide_dates,guide_dates[1:])),"Guide dates must be spaced 3–4 days apart")
+    schedule=sorted(date.fromisoformat(v) for v in {**GUIDE_UPDATED_DATES,**RETIRED_GUIDE_DATES}.values())
+    check(all((b-a).days in (3,4) for a,b in zip(schedule,schedule[1:])),"Guide dates must be spaced 3–4 days apart (retired guides keep their slot)")
     hub_html=docs["/guides/"][0].read_text(encoding="utf-8")
     check(all(updated_time(slug) in hub_html for slug in GUIDE_UPDATED_DATES),"Guide list dates differ from article dates")
     hub_dates=[date.fromisoformat(value) for value in re.findall(r'<time datetime="([0-9-]+)">',hub_html)]
@@ -291,6 +299,7 @@ def run():
     from content_guides import ARTICLES
     for article in ARTICLES:
         route="/guides/"+article["slug"]+"/"
+        if route.strip("/") in RETIRED_GUIDES: continue
         source_file,d=docs[route]
         target=(ROOT/article["commercial"][1].strip("/")/"index.html").resolve()
         targets={html_target(source_file,link) for link in d.main_links
@@ -300,16 +309,15 @@ def run():
         if field.get("type")=="hidden": continue
         check(field.get("id") in rfq.labels,"RFQ field has no label: "+str(field))
     names={f.get("name") for f in rfq.fields}
-    check(names=={"name","email","phone","company","country","buyer_type","est_quantity","message","products",
+    check(names=={"email","buyer_type","message","products",
                   "enquiry_type","_subject","_gotcha","utm_source","utm_medium","utm_campaign","utm_term","utm_content"},
           "RFQ fields differ from the current B2B brief: "+str(names))
-    # Quantity is the field that lets the first reply carry a price; phone and company stay
-    # optional because they are the two fields a first-time buyer is least willing to give.
-    check({f.get("name") for f in rfq.fields if "required" in f}=={"name","email","country","buyer_type","est_quantity"},
-          "RFQ required fields differ (phone and company must stay optional)")
+    # Dec 2026 brief: only email is required (name, phone, company, country and quantity removed), so a first-time buyer can send an
+    # enquiry with the least friction; country, quantity, buyer type and products are optional.
+    check({f.get("name") for f in rfq.fields if "required" in f}=={"email"},
+          "RFQ required fields differ (only email may be required)")
     check(sum(1 for f in rfq.fields if f.get("name")=="products" and f.get("type")=="checkbox")==5,"RFQ product interest must be 5 checkboxes")
     check(sum(1 for f in rfq.fields if f.get("name")=="message")==1,"RFQ must keep a free-text field for buyer context")
-    check(sum(1 for f in rfq.fields if f.get("name")=="country" and f.get("type") is None)==1,"Destination country must be a select, not free text")
     check("/wholesale-catalogue/" not in docs,"Retired catalogue route must not be published again")
     stub = ROOT/"wholesale-catalogue"/"index.html"
     check(stub.is_file(),"Retired catalogue route must keep a redirect stub to /request-a-quote/")

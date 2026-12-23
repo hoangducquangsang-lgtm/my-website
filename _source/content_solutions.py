@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 from content_helpers import publish, section, p, ul, table, cards, terms, trust_links, SOURCE_OEM, AMAZON, answer
-from content_products import product_cards
+from content_products import product_cards, CARTON_FAQ
 
 SOLUTIONS = [
 ("amazon-sellers","Amazon Sellers","Amazon FBA Pet Product Supplier | Private Label | VietPaw",
@@ -91,6 +91,22 @@ SOLUTIONS = [
 
 IMG = "/assets/img/"
 
+# One set per buyer type; the shared sample and quote answers live on /how-to-order/ and /contact/.
+SOLUTION_FAQS = {
+ "amazon-sellers": [("Which Gorilla cartons fit the Amazon inbound weight limit?","GRLS and GRLM cartons stay within 50 lb (22.7 kg) at the listed counts. GRLL needs a lower count, and GRLXL cartons are built to a target weight."),
+    ("Who supplies the barcode artwork?","You do. Send the barcode files and carton label rules with the brief, and we place them on the pack and carton artwork for approval.")],
+ "wholesalers": [("How many coffee wood sticks fit in a carton?",CARTON_FAQ),
+    ("What monthly volume can you supply?","Capacity is 100,000 pieces a month across all product lines. The slot for your SKU mix is confirmed in the quotation.")],
+ "startup-brands": [("What is the smallest branded order?","50 pcs per product, with your own label or laser engraving on suitable coffee wood. The print quantity for tags and boxes is quoted separately."),
+    ("How much do I pay upfront?","A 30% deposit on a stock order, or 50% when the order carries your own label or printed box. The balance is due against shipping documents.")],
+ "eco-pet-shops": [("Which materials have a by-product story?","Coffee wood and coconut husk, which come from existing agriculture. Hemp and loofah are grown crops, so do not describe them as waste-derived."),
+    ("Can I call the range plastic-free?","Only when every component and the pack support it. Vacuum film is plastic, so confirm a paper-based pack if you need the claim.")],
+ "pet-brands": [("Who owns a design developed for my brand?","Agree it in writing before development starts. Ownership and exclusivity are negotiated terms, not automatic."),
+    ("How do you keep reorders identical?","We work to the approved sample, the locked specification and the artwork version, and any change needs your approval first.")],
+ "retail-chains": [("Can we run a pilot before a full rollout?","Yes. Standard products start from 50 pcs per product, so a pilot-store order can be quoted separately from the rollout volume."),
+    ("What do you need from our vendor manual?","The carton, labelling, document and delivery-window requirements. Send them with the brief so they are checked before the quotation.")],
+}
+
 def build(root):
     publish(root,"/solutions/","Sourcing Solutions for Pet Product Buyers | VietPaw",
         "VietPaw sourcing plans for Amazon sellers, distributors, startup brands, pet brands, eco shops and retail chains.",
@@ -115,8 +131,7 @@ def build(root):
             section("What your sourcing plan needs to address",cards([(name,desc,"/services/"+service+"/") for name,desc in features],2)),
             section("Build a complete buyer brief",table(["Area","What to provide or confirm"],brief),True),
             section("Make the decision on the right evidence",p(extra)),
-            section("From sample to production",terms()+p('<a href="/services/'+service+'/">Review the relevant service</a> and <a href="/how-to-order/">follow the order approval sequence</a>.'),True),
-            section("Manufacturer and quality checks",trust_links()+p("Confirm report scope, required inspections and the written handling of non-conforming goods. A process description does not guarantee every future order or market approval."))]
+            section("From sample to production",terms()+p('<a href="/services/'+service+'/">Review the relevant service</a>.')+trust_links(),True)]
         if slug=="amazon-sellers":
             sections.insert(3,section("Compare pack economics using your own data",
                 p(f'Referral, FBA, storage and advertising costs vary by marketplace, category, packaged dimensions and fulfillment program. Use the current <a href="{AMAZON}">Amazon pricing information</a> and the tools for your selling account; this page does not apply one global fee percentage.')+
@@ -124,12 +139,11 @@ def build(root):
                 p("For FBA preparation, you provide the current shipment plan and labeling instructions. We discuss packing and forwarding support against that brief; this does not imply Amazon endorsement, guaranteed acceptance or a guaranteed direct-delivery route."),True))
         if slug=="eco-pet-shops":
             sections.insert(3,section("Review the claim before it goes on a shelf",
-                p('<a href="/sustainability/">See our sustainability and packaging boundaries</a>. Use the <a href="/collections/plastic-free/">plastic-free sourcing checklist</a> to turn a broad requirement into a component-level brief.')))
+                p('<a href="/sustainability/">See our sustainability and packaging boundaries</a>. Use the <a href="/guides/plastic-free-biodegradable-pet-toys-guide/">plastic-free sourcing guide</a> to turn a broad requirement into a component-level brief.')))
         publish(root,"/solutions/"+slug+"/",title,lede,h1,lede,sections,
             active="Solutions",image="/assets/img/"+img,
             trail=[("Home","/"),("Solutions","/solutions/"),(label,None)],
-            faqs=[("Can I request a sample before deciding the range?", "Yes. Tell us which product, size and pack you want to evaluate. Up to 3 samples are free; you cover the courier. Availability and the courier cost are confirmed first."),
-                  ("What should I send for a useful quote?", "Send quantities per SKU, destination, required timing and the packaging or development brief. Attach the applicable retailer or marketplace requirements if available.")])
+            faqs=SOLUTION_FAQS[slug])
     # A review-ready hub, deliberately excluded from indexing until a real case is authorized.
     publish(root,"/case-studies/","Case Study Evidence: Publication Checklist | VietPaw",
         "Pre-publication case study framework. No verified customer result or performance metric is asserted on this draft page.",

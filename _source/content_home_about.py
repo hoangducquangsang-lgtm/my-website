@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-from common import (BRAND, BRAND_INTRO, CONTRACT_NOTICE, ADDRESS, PHONE, EMAIL, BASE_URL,
+from common import (BRAND, BRAND_COMPANY, LEGAL_NAME, BRAND_INTRO, CONTRACT_NOTICE, ADDRESS, PHONE, EMAIL, BASE_URL,
                    REGISTRATION_DATE, COUNTRIES, SITES, page, write_page, organization_schema, social_html)
-from content_helpers import (hero, section, cards, p, ul, table, faq, rfq_bar, trust_links, publish, gallery,
+from content_helpers import (hero, proof_strip, inline_cta, finishing_video, FINISHING_VIDEOS, section, cards, p, ul, table, faq, rfq_bar, trust_links, publish, gallery,
                              INCOTERMS, PAYMENT, CAFFEINE, SIZE_ADVICE, ORDER_TIERS,
                              answer, fit, steps, spec_table, figure, media,
                              SAMPLES, SAMPLE_DISPATCH, PRIVATE_LABEL, QC_PROTOCOL, RANGE_SCOPE, LEAD,
@@ -10,19 +10,19 @@ from content_products import product_cards
 
 IMG = "/assets/img/"
 
-HOME_LEDE = ("Coffee wood, coconut fiber, hemp and loofah for brands, wholesalers and retailers. Coffee wood is "
-             "produced at our two factories in Dak Lak and Gia Lai and ships from our Ho Chi Minh City warehouse. "
+HOME_LEDE = ("Coffee wood, coconut fiber, hemp and loofah toys for pet brands, wholesalers and retailers. Made and packed "
+             "at two factories in Dak Lak and Gia Lai, shipped from our Ho Chi Minh City export warehouse. "
              "Published specifications, five QC checkpoints, and standard products from 50 pcs per product.")
 
 def home(root):
-    content = hero("Wholesale Natural Pet Toys, Specified Before You Buy", HOME_LEDE,
+    content = hero("Natural Pet Toys from Vietnam \u2013 Wholesale & Private Label from 50 pcs", HOME_LEDE,
         eyebrow="VietPaw \u00b7 Natural pet toys from Vietnam",
         image=IMG+"golden-retriever-chewing-coffee-wood-chew-floor.jpg")
+    content += proof_strip()
 
     content += section("What VietPaw supplies",
-        answer("VietPaw manufactures and exports natural-material pet toys from Vietnam: coffee wood chews, "
-               "coconut fiber balls, hemp rope toys and loofah cat shapes. Coffee wood is produced at our two factories in "
-               "Dak Lak and Gia Lai; we hold standard sizes in our Ho Chi Minh City warehouse, ship goods "
+        answer(BRAND_COMPANY + ". The range is coffee wood chews, coconut fiber balls, hemp rope toys and loofah cat shapes, "
+               "made and packed at the factories. We hold standard sizes in our Ho Chi Minh City export warehouse, ship goods "
                "from there and issue our own export documents. Sell wholesale from stock, add your branding under private label, or develop a "
                "new construction under OEM/ODM. Standard products start at 50 pcs per product; private-label "
                "packaging is quoted with its print quantity.")
@@ -52,16 +52,17 @@ def home(root):
         p("Coffee wood is our most-specified line, so here is the short version. The full table \u2014 with "
           "diameters, weights and carton counts \u2014 sits on the "
           '<a href="/products/coffee-wood-dog-chew/">product page</a>.')
-        + spec_table(["Size", "Length", "Weight", "Reference dog weight", "Pcs per export carton"], [
-            ("XS", "10\u201311 cm", "23\u201330 g", "Up to 3 kg", "On request"),
-            ("S", "13\u201314 cm", "35\u201345 g", "3\u20135 kg", "512"),
-            ("M", "17\u201318 cm", "90\u2013110 g", "5\u20138 kg", "224"),
-            ("L", "18\u201319 cm", "120\u2013180 g", "8\u201312 kg", "126"),
-            ("XL", "20\u201321 cm", "230\u2013400 g", "12\u201320 kg", "85"),
-            ("XXL", "22\u201323 cm", "325\u2013600 g", "20 kg and over", "On request"),
-          ], caption="Reference figures for bulk-packed sticks. Coffee wood is a natural material and mass varies "
-                     "within each band; dog weight is a starting point for choosing a size, not a veterinary "
-                     "assessment. Retail-packed sets fit fewer units per carton.")
+        + spec_table(["Size", "Length", "Weight", "Reference dog weight", "Pcs per carton, bulk packing", "Pcs per carton, retail single pack"], [
+            ("XS", "10\u201311 cm", "23\u201330 g", "Up to 3 kg", "On request", "On request"),
+            ("S", "13\u201314 cm", "35\u201345 g", "3\u20135 kg", "512", "On request"),
+            ("M", "17\u201318 cm", "90\u2013110 g", "5\u20138 kg", "224", "120"),
+            ("L", "18\u201319 cm", "120\u2013180 g", "8\u201312 kg", "126", "100"),
+            ("XL", "20\u201321 cm", "230\u2013400 g", "12\u201320 kg", "85", "50"),
+            ("XXL", "22\u201323 cm", "325\u2013600 g", "20 kg and over", "On request", "On request"),
+          ], caption="Both counts are for a 51 \u00d7 31 \u00d7 39 cm master carton: bulk packing holds loose sticks, retail single pack holds one stick per retail pack. Pack-of-2 and pack-of-3 sets are on the product page. Coffee wood is a natural material and mass "
+                     "varies within each band; dog weight is a starting point for choosing a size, not a veterinary "
+                     "assessment.")
+        + inline_cta("Choose up to three sizes to test against your customers\u2019 dogs.", "Request Free Samples")
         + p(SIZE_ADVICE)
         + p(CARTON))
 
@@ -76,14 +77,14 @@ def home(root):
           IMG+"moisture-reading-before-packing.jpg",
           "Pin-type moisture meter held against a coffee wood chew stick above a packing carton",
           "The moisture reading is filed against the lot. Ask for the one attached to your order.")
-        + p('Drying temperatures, cycle times and the stage sequence are treated as proprietary and are not '
-            'published \u2014 by us or by our factory. What you can verify instead is the output: '
+        + p('Drying temperatures, drying times and the order of the drying stages are proprietary and are not published. '
+            'What you can verify instead is the output: '
             '<a href="/quality-control/">the QC protocol</a>, '
             '<a href="/certifications/">the document scope</a>, and a third-party inspection that witnesses the '
             'moisture reading and the container stuffing before the doors close.'), True)
 
     content += section("Our factories and warehouse, photographed",
-        p("Coffee wood is produced at our two factories in Dak Lak and Gia Lai, and goods are shipped from our "
+        p("Our coffee wood, coconut fiber, hemp and loofah toys are made at our two factories in Dak Lak and Gia Lai, and goods are shipped from our "
           "warehouse in Ho Chi Minh City. Every photograph below is from our own line, warehouse and loading bay.")
         + gallery([
             ("coffee-stems-on-trailer-central-highlands.jpg","Coffee stems collected in the Central Highlands."),
@@ -93,7 +94,10 @@ def home(root):
             ("ho-chi-minh-city-warehouse-aisle.jpg","Stock held in our Ho Chi Minh City warehouse."),
             ("sealed-container-leaving-the-warehouse.jpg","Sealed container leaving for Cat Lai port."),
           ])
-        + p('<a href="/factory/">See the full factory and process walkthrough</a>.'))
+        + '<div class="grid grid-2 video-row">' + finishing_video(*FINISHING_VIDEOS[2])
+        + '<div>' + p("Drum sanding on our line: the operator works each stick until the surface matches the approved sample. "
+                      "Two more finishing clips are on the factory page.")
+        + p('<a href="/factory/">See the factories and the full process</a>.') + '</div></div>')
 
     content += section("How you buy from here", cards([
         ("Wholesale", "Order an approved standard specification. Fastest route to a first shipment.",
@@ -151,13 +155,13 @@ def home(root):
         ("How long does production take?",
          "For plain goods: 8\u201310 days for 50\u2013200 pcs, 10\u201315 days for 200\u20131,000 pcs, 25\u201327 days for 1,000\u20135,000 pcs and "
          "30\u201345 days for a full 20 ft container. Own-label, printed-box and engraved orders are confirmed per order \u2014 most of "
-         "that window is artwork approval and tooling, not production. Production time is not an arrival date: add roughly 30\u201335 days port to "
+         "that window is artwork approval and tooling, not production. Production time is not an arrival date: add roughly 28\u201345 days port to "
          "port for the EU or the US, plus clearance and inland legs."),
         ("Can I get samples before ordering?",
          "Three free samples, with the courier at your cost. Standard samples dispatch within one working day once the "
          "selection and courier arrangements are confirmed; custom prototypes are quoted separately on timing."),
         ("How do I verify our factory and the product?",
-         "Ask for current location information, a production walkthrough, and the reports that cover your SKU and destination. "
+         "Ask for current location information, a dated production video, and the reports that cover your SKU and destination. "
          "For a shipment that matters, appoint a third party to witness the moisture reading, measure a sample, photograph the "
          "carton marks against the packing list and witness stuffing before the container is sealed. A supplier\u2019s general "
          "description is not order-specific evidence."),
@@ -184,27 +188,25 @@ def home(root):
 def about(root):
     sections = [
       section("Who VietPaw is",
-        answer("VietPaw is a Vietnamese manufacturer and exporter of natural-material pet toys. Coffee wood "
-               "chews, coconut fiber balls, hemp rope toys and loofah cat shapes are made at our two "
-               "factories in Dak Lak and Gia Lai \u2014 to our specification, under our production plan and our "
-               "quality release. We hold standard sizes in our warehouse in Ho Chi Minh City, ship goods from "
-               "there and issue our own export documents. We are not a trading company reselling someone "
-               "else\u2019s catalogue: we specify the product, control how it is made and checked, and will "
-               "name the site that makes your order.")
+        answer(BRAND_COMPANY + ". Coffee wood chews, coconut fiber balls, hemp rope toys and loofah cat shapes are made and "
+               "packed there, to our specification and quality release. We hold standard sizes in the export "
+               "warehouse in Ho Chi Minh City, ship goods from there and issue the export documents. "
+               "Your quotation, contract and invoice are issued by " + LEGAL_NAME + ", and we will name the "
+               "site that makes your order.")
         + p("That matters for three practical reasons. A plain order of 50\u2013200 pcs is produced in 8\u201310 days, and a "
-            "size already packed in our own warehouse is simply picked. Quality decisions \u2014 what counts as a rejectable crack, what "
+            "size already held as packed stock in our export warehouse is simply picked. Quality decisions \u2014 what counts as a rejectable crack, what "
             "moisture we pack at \u2014 are set by us and written into the specification both factories work to. And "
             "when you want to verify something, we will tell you which site makes your order and give you "
-            "dated photos, a video walkthrough and the batch records for it.")
+            "dated photos, a production video and the batch records for it.")
         + p("What we will not do is overclaim. Most of what gets printed in this category \u2014 splinter-free, dental "
             "benefits, certified biodegradable \u2014 has no evidence behind it, and a buyer who prints it inherits "
             "the risk. We would rather lose a sale than hand you a claim that fails.")),
 
       section("Our two factories",
-        p("Coffee wood is produced at our two factories in Vietnam, both in the Central Highlands close to "
-          "where the wood is collected: one in Dak Lak and one in Gia Lai. The specification, the production "
-          "plan and the quality release are ours. Goods are shipped from our Ho Chi Minh City warehouse, "
-          "where packing, quality release and export documentation are prepared.")
+        p("Our coffee wood, coconut fiber, hemp and loofah toys are made at our two factories in Vietnam, both in the Central Highlands close to "
+          "where the coffee wood is collected: one in Dak Lak and one in Gia Lai. The specification, the production "
+          "plan and the quality release are ours. Goods are packed at the factory. Ho Chi Minh City is our office "
+          "and export warehouse, where stock is held and export documents are prepared.")
         + spec_table(["Site", "Location"], SITES,
             caption="Pre-shipment inspection can be arranged at our Ho Chi Minh City warehouse before the container "
                     "is sealed. Loading port is Cat Lai, Ho Chi Minh City.")
@@ -232,15 +234,11 @@ def about(root):
         True),
 
       section("The materials, and where they come from",
-        media(p("Coffee wood comes from mature Robusta stems in Vietnam\u2019s Central Highlands \u2014 Dak Lak, Gia Lai "
-                "and Dak Nong. Growers take out the trees that have stopped paying their way and leave the rest "
+        media(p("Coffee wood comes from mature Robusta stems in Vietnam\u2019s Central Highlands \u2014 Dak Lak and Gia Lai. Growers take out the trees that have stopped paying their way and leave the rest "
                 "alone, so these stems already existed and previously went to firewood or were burned off in the "
                 "field; nobody fells a coffee tree "
                 "that is still yielding cherries. Stems are cut to billets of roughly 50 to 70 cm in the field, then "
-                "held about a year in ventilated shade before anything is machined. The open-air seasoning is the part "
-                "we publish; the controlled drying that follows machining runs to a protocol we keep to ourselves, and "
-                "what we publish from it is the result rather than the schedule \u2014 moisture below 14% on the finished "
-                "batch, measured at the factory.")
+                "air-seasoned for about a year before anything is machined. Drying temperatures, drying times and the order of the drying stages are proprietary and are not published. The published result is finished-batch moisture below 14%, measured at the factory.")
               + p("Coconut fiber is coir from the husk, itself a by-product of the coconut food and oil trade. "
                   "Loofah is the dried fibrous interior of a gourd, grown on vines and peeled by hand. Hemp is a "
                   "bast fiber spun into cord.")
@@ -256,13 +254,14 @@ def about(root):
         table(["Role", "Information"], [
           ("Website / site name", BRAND),
           ("Business", "Manufacturer (OEM) and exporter, natural-material pet toys"),
-          ("Factories", "Two factories of our own, in Dak Lak and Gia Lai"),
+          ("Company", LEGAL_NAME),
+          ("Factories", "Two factories operated by " + LEGAL_NAME + ", in Dak Lak and Gia Lai"),
           ("Company registered", REGISTRATION_DATE),
           ("Export markets", COUNTRIES+" countries"),
           ("Port of loading", "Cat Lai, Ho Chi Minh City"),
           ("VietPaw sales email", EMAIL),
           ("VietPaw sales phone", PHONE),
-          ("Head office and warehouse", ADDRESS)])
+          ("Office and export warehouse", ADDRESS)])
         + p(CONTRACT_NOTICE)
         + p("Ask us for the registration details, company records and shipment documents that apply to your "
             "order before you contract. If a supplier \u2014 us included \u2014 will not put that in front of you, that "
@@ -299,17 +298,17 @@ def about(root):
         "Who VietPaw is, what we specify, where the materials come from and which claims we will not make. "
         "Natural pet toys from Vietnam for wholesale, private label and OEM/ODM.",
         "About VietPaw",
-        "A Vietnamese manufacturer and exporter of natural-material pet toys \u2014 how our products are made, "
+        "The B2B pet toy brand of WINVN INT CO., LTD, Vietnam \u2014 how our products are made, "
         "what we will not claim, and how you can verify it without leaving your desk.",
         sections, active="Company", image=IMG+"coffee-wood-chews-drying-trays.jpg",
         faqs=[
           ("Where are VietPaw products made?",
-           "Coffee wood is produced at our two factories, in Dak Lak and Gia Lai. The specification they build to, "
+           "Our coffee wood, coconut fiber, hemp and loofah toys are made at our two factories, in Dak Lak and Gia Lai. The specification they build to, "
            "the production plan, the five QC checkpoints and the quality release are ours, goods are shipped from "
            "our Ho Chi Minh City warehouse and we issue our own export documents. We will name the site that makes "
-           "your order, and we provide dated photos, a video walkthrough and the batch records for it."),
+           "your order, and we provide dated photos, a production video and the batch records for it."),
           ("How long have you been exporting?",
-           "The company has been registered in Vietnam since "+REGISTRATION_DATE+" and now ships to "+COUNTRIES+" countries. "
+           LEGAL_NAME+", the company behind VietPaw, has been registered in Vietnam since "+REGISTRATION_DATE+" and now ships to "+COUNTRIES+" countries. "
            "Country count is our own record rather than an audited figure, and we present it as such."),
           ("Can I have the goods inspected before they ship?",
            "Yes, and for a shipment that matters we would encourage it. Pre-shipment inspection is arranged at our Ho Chi Minh "

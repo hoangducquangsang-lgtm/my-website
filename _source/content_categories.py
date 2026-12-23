@@ -9,8 +9,7 @@ CATEGORIES = [
  ["coffee-wood-dog-chew","coconut-fiber-dog-ball","hemp-rope-dog-toy"],
  [("Chew toys","Wood stick specifications and responsible chew-range planning.","/dog-toys/chew-toys/"),
  ("Rope & tug toys","Define length, knots and attachment checks.","/dog-toys/rope-toys/"),
- ("Fetch & balls","Compare diameter, construction and pack format.","/dog-toys/fetch-toys/"),
- ("Enrichment","Texture-led formats and development briefs.","/dog-toys/puzzle-toys/")],
+ ("Fetch & balls","Compare diameter, construction and pack format.","/dog-toys/fetch-toys/")],
  [("Coffee wood","Hard chew format","Size, surface, cracks and a conservative use label"),
  ("Coconut fiber","Supervised fetch and carry","Diameter, winding, loose fiber and internal components"),
  ("Hemp fiber","Supervised interactive play","Knot security, fraying and any rope connections")],
@@ -36,57 +35,14 @@ CATEGORIES = [
  ("Hemp ball","Wound-fiber construction","Confirm the three catalogue size references"),
  ("Multi-pack","Assortment and carton","Check every component and sold-as-set label")],
  "A natural-fiber ball is not a rubber ball with a different appearance. Do not assume bounce, flotation, weather resistance or a fixed lifespan. The ball must be too large to swallow whole, and the chosen sample should be assessed for the intended style of supervised play."),
-("/dog-toys/puzzle-toys/","Natural Enrichment Dog Toys Wholesale","Dog Toys","vietpaw-hemp-wood-assortment.jpg",
- "Explore texture-led natural toys and discuss enrichment designs for your range. Current products emphasize material and shape; treat new treat-dispensing mechanisms as custom development.",
- ["hemp-rope-dog-toy","hemp-fiber-ball"],[],
- [("Knotted forms","Handling and supervised interaction","Define geometry and intended use"),
- ("Mixed textures","Range variety","Declare every component"),
- ("New mechanisms","OEM/ODM feasibility","Prototype, test and approve before claiming availability")],
- "This is an enrichment sourcing category, not a claim that the displayed products are tested food puzzles. If you need a treat dispenser or measured difficulty levels, submit a specific brief. Agree cleaning, moving-part and food-contact requirements with the appropriate specialists for that construction."),
 ("/cat-toys/","Wholesale Natural Cat Toys","Cat Toys","cat-hugging-loofah-toy.jpg",
  "Build a cat-toy range from coconut-fiber balls and loofah shapes. Compare construction, shape-specific dimensions and private-label packaging for international retail.",
  ["coconut-fiber-cat-ball","loofah-cat-toy"],
- [("Balls & chasers","Choose a cat-specific size and construction.","/cat-toys/balls/"),
- ("Catnip & play shapes","Optional filling and attachment requirements.","/cat-toys/catnip-toys/")],
+ [],
  [("Coconut-fiber balls","Batting and chasing","Check size and loose fiber"),
  ("Loofah shapes","Lightweight play","Check stitching and detachable parts"),
  ("Optional catnip","Development request","Confirm inclusion, source and labeling")],
  "A cat assortment needs its own specifications rather than scaled-down dog-toy descriptions. Ask for each shape's measurements and every internal or attached component. Plan pack information around supervised play, inspection and replacement, without promising dental or therapeutic benefits."),
-("/cat-toys/balls/","Natural Cat Balls & Chasers Wholesale","Cat Toys","coconut-fiber-ball-top-view.jpg",
- "Request coconut-fiber cat-ball samples and build a measured, consistent batting-and-chasing range with your own tags or packaging.",
- ["coconut-fiber-cat-ball"],[],
- [("Single ball","Diameter and mass","Approve a cat-specific sample"),
- ("Ball set","Quantity and size mix","Check individual and outer labeling"),
- ("Retail carton","Units and dimensions","Confirm master-carton packing")],
- "Specify the diameter, mass and finished texture rather than selecting from S/M/L alone. Check winding and any core or binding thread. A mixed-size photo is a range reference, not evidence that all sizes suit cats."),
-("/cat-toys/catnip-toys/","Loofah Shapes & Catnip Options Wholesale","Cat Toys","vietpaw-loofah-play-shapes.png",
- "Source loofah play shapes and discuss optional catnip-filled designs. Confirm filling, seams and labeling for each selected SKU.",
- ["loofah-cat-toy"],[],
- [("Unfilled shape","Loofah and attachments","Confirm dimensions and seams"),
- ("Catnip option","Optional inclusion","Approve filling specification and source"),
- ("Custom silhouette","OEM/ODM development","Review detachable parts and feasibility")],
- "Catnip is not included in every toy. State clearly whether a quoted SKU is unfilled or contains catnip, and confirm the amount and source when relevant. A custom shape requires its own sample and component list."),
-("/collections/aggressive-chewers/","Sourcing Toys for Strong Chewers: Limits & Options","Materials","golden-retriever-gnawing-coffee-wood.jpg",
- "For strong chewers, choose the Gorilla line: thick-cut coffee wood chews in four sizes. No chew is indestructible, so supervise and replace when worn.",
- ["gorilla-coffee-wood-dog-chew","coffee-wood-dog-chew","hemp-rope-dog-toy"],[],
- [("Gorilla coffee wood chew","GRLS–GRLXL, 155 g to 1.1 kg","Choose the size against the dog; supervise and replace when worn"),
- ("Rope play","Fraying and ingestion risks","Use only for supervised interaction"),
- ("Claims","No indestructible promise","Describe tested construction, not guaranteed outcomes")],
- "For a strong chewer, the Gorilla line is the better answer than stretching the standard CC01 stick to XL or XXL: it is cut much thicker, so there is more wood per piece. Size it against the dog’s mouth, supervise, and replace it when it cracks or wears small. Retail copy should not promise an indestructible chew or swallowable fibers."),
-("/collections/teething-puppies/","Puppy Toy Sourcing: Size & Material Considerations","Materials","dog-lifestyle-chew-1.jpg",
- "Plan puppy-focused ranges with particular care around developing teeth, detachable parts and size. Small dimensions alone do not make a hard chew puppy-safe.",
- [],[],
- [("Age and dental stage","Individual suitability","Obtain veterinary advice"),
- ("Toy construction","Attachments and loose fibers","Approve a species-appropriate design"),
- ("Labeling","Supervision and replacement","Avoid universal puppy-safe claims")],
- "Do not automatically recommend coffee wood XS/S for teething puppies. Discuss a puppy-specific design, intended age range and professional suitability assessment. A loofah material reference can inform development, but an existing cat SKU is not a validated puppy product."),
-("/collections/plastic-free/","Pet Toys for a Plastic-Free Sourcing Brief","Materials","vietpaw-natural-toy-assortment.png",
- "Explore coffee wood, coconut fiber, hemp and loofah options, then verify the complete product and packaging composition before using a plastic-free claim.",
- ["coffee-wood-dog-chew","coconut-fiber-dog-ball","hemp-fiber-ball","loofah-cat-toy"],[],
- [("Product body","Headline natural material","Check cores, thread, glue and coatings"),
- ("Retail packaging","Paper or kraft options","Check laminates, inks and windows"),
- ("Shipping protection","Bags and desiccants","Do not describe vacuum film as plastic-free")],
- "Natural, renewable, upcycled and biodegradable describe different properties. Coffee wood and coconut husks can support specific reuse stories; hemp and loofah should not automatically be called waste-derived. Whole-product disposal claims need evidence for the selected construction and conditions."),
 ]
 
 
@@ -107,7 +63,7 @@ def dog_toys_sections():
           "actually serves. A range that puts a hard wood chew in front of a power chewer and a fraying rope in "
           "front of a strand-swallower will generate returns whatever the material story says.")
       + spec_table(["Material", "Chewing style it suits", "How lifespan behaves", "Main thing to check"], [
-          ("Coffee wood", "Persistent gnawing and shredding", "Long \u2014 weeks to months for a moderate chewer; days for a determined one", "Size against the dog; strong chewers go to the thicker Gorilla line"),
+          ("Coffee wood", "Persistent gnawing and shredding", "Longest of the range; the dog sets it, so no figure is published", "Size against the dog; strong chewers go to the thicker Gorilla line"),
           ("Coconut fiber (coir)", "Fetch, carry and light mouthing", "Moderate; set by winding density more than diameter", "Shedding fiber, and what sits under the winding \u2014 core, thread, adhesive"),
           ("Hemp / cotton rope", "Tug and interactive play with a person", "Short to moderate; frays by design", "The join, not the cord \u2014 rope toys fail where components meet"),
           ("Wood and rope combined", "Mixed chew and tug", "Set by whichever component goes first", "Three approvals: the wood, the cord and the connection"),
@@ -117,8 +73,7 @@ def dog_toys_sections():
     section("Browse by play type", cards([
         ("Chew toys", "Coffee wood stick specifications and honest chew-range planning.", "/dog-toys/chew-toys/", IMG+"vietpaw-coffee-wood-sizes.png"),
         ("Rope & tug toys", "Cord geometry, knot construction and attachment checks.", "/dog-toys/rope-toys/", IMG+"hemp-rope-loop-ball-toy.jpg"),
-        ("Fetch & balls", "Diameter, winding density, pack format.", "/dog-toys/fetch-toys/", IMG+"coconut-fiber-ball-with-rope-toy.jpg"),
-        ("Enrichment", "Texture-led formats and development briefs.", "/dog-toys/puzzle-toys/", IMG+"hemp-rope-loop-coffee-wood-toy.jpg")], 4), True),
+        ("Fetch & balls", "Diameter, winding density, pack format.", "/dog-toys/fetch-toys/", IMG+"coconut-fiber-ball-with-rope-toy.jpg")], 3), True),
 
     section("Sizing the range to real dogs",
       media(p("Most first orders in this category buy too many sizes. Six coffee wood sizes look thorough on a "
@@ -147,9 +102,13 @@ def dog_toys_sections():
            "The listing needs certified biodegradability, dental benefit or \u201csplinter-free\u201d \u2014 none of those can be supported here."])
       + p(SAFETY_DOG_CHEW), True),
 
-    section("Product references for your brief", product_cards(["coffee-wood-dog-chew","coconut-fiber-dog-ball","hemp-rope-dog-toy"])
-      + p('Planning a young-dog range? Review <a href="/collections/teething-puppies/">puppy-toy sourcing and '
-          'suitability considerations</a> \u2014 a hard wood stick is not a teething product.')),
+    section("Product references for your brief", product_cards(["coffee-wood-dog-chew","coconut-fiber-dog-ball","hemp-rope-dog-toy"])),
+
+    section("Enrichment and young-dog ranges",
+      p("<strong>Enrichment.</strong> Coir balls, hemp knots and wood-and-rope combinations give a dog something to carry, nose and work at. "
+        "They are texture-led toys, not tested food puzzles. A treat-dispensing mechanism is an OEM/ODM project with its own prototype and approval.")
+      + p("<strong>Puppies.</strong> We do not offer a puppy-specific SKU. A small size does not make a hard chew puppy-safe, so do not list "
+          "coffee wood XS or S as a teething product. A dedicated puppy design can be developed with its own age range and suitability review.")),
 
     section("Building the first order",
       steps([
@@ -184,24 +143,20 @@ def dog_toys_sections():
     ]
 
 DOG_TOYS_FAQ = [
-  ("Which natural dog toy lasts longest?",
-   "Coffee wood, for most dogs \u2014 but lifespan is set by the dog rather than the material. A moderate gnawer may "
-   "keep a size M stick for months while a determined chewer reduces the same piece in days. We do not publish a "
-   "figure in days or weeks, because any number we gave you would be wrong for half your customers."),
-  ("Are natural dog toys safe for aggressive chewers?",
-   "Yes, with the right product. For strong chewers we make the Gorilla line \u2014 thick-cut coffee wood chews "
-   "from GRLS (155\u2013230 g) to GRLXL (550\u20131,100 g). No chew is indestructible, so size it to the dog, supervise "
-   "and replace it when it cracks or wears small."),
-  ("Can dogs swallow pieces of these toys?",
-   "Pieces can break off any chew, and rope frays into strands. None of these materials is digestible. Every pack "
-   "should carry a supervised-use instruction and a replace-when-damaged instruction, and customers should be told to "
-   "remove loose fiber and strands rather than leave them with the animal."),
+  ("Which material should I stock as the long-lasting option?",
+   "Coffee wood, with the thick-cut Gorilla line for strong chewers. We do not publish a lifespan figure in days or weeks, "
+   "because the dog sets it rather than the material."),
+  ("What should I stock for aggressive chewers?",
+   "The Gorilla line \u2014 thick-cut coffee wood chews from GRLS (155\u2013230 g) to GRLXL (550\u20131,100 g). No chew is "
+   "indestructible, so the pack should say to size it to the dog, supervise and replace it when it cracks or wears small."),
+  ("What warnings should the pack carry?",
+   "Supervised use, replace when damaged, and remove loose fiber or strands. Pieces can break off any chew, rope frays "
+   "into strands, and none of these materials is digestible."),
   ("How many sizes should I stock?",
-   "Two or three. Six coffee wood sizes look comprehensive and usually tie up stock \u2014 the 5\u201320 kg band, sizes S and "
-   "M, carries most of the sell-through in general pet retail. Add the extremes once your own data supports it."),
+   "Two or three. Six coffee wood sizes look comprehensive and usually tie up stock \u2014 the 5\u201320 kg band, sizes M, "
+   "L and XL, carries most of the sell-through in general pet retail. Add the extremes once your own data supports it."),
   ("Can I mix materials in one order?",
-   "Yes, and it is a sensible way to build a first assortment. Each SKU, size and packaging format still needs its own "
-   "confirmed minimum and price \u2014 a mixed carton does not automatically satisfy the minimum for every line inside it."),
+   "Yes, and it is a sensible way to build a first assortment. Each product has its own minimum and price. Sizes can be mixed inside a product minimum, but different products cannot share one."),
   ("Do these toys carry a safety certification?",
    "There is no universal pet-toy safety certification to carry. Test reports have a defined scope covering specific "
    "substances or methods for a specific product, so ask for the report that matches your SKU and your destination "
@@ -223,19 +178,26 @@ def build(root):
                 "Natural Dog Toys, Wholesale from Vietnam", DOG_TOYS_LEDE, dog_toys_sections(),
                 active=active, image=IMG+"french-bulldog-chewing-coffee-wood.jpg", faqs=DOG_TOYS_FAQ)
             continue
-        dog=path.startswith("/dog-toys/") or path in ("/collections/aggressive-chewers/","/collections/teething-puppies/")
-        wood=any("coffee-wood" in s for s in products) or path=="/collections/teething-puppies/"
-        puppy_link=p('Planning a young-dog range? Review <a href="/collections/teething-puppies/">puppy-toy sourcing and suitability considerations</a>.') if path=="/dog-toys/" else ""
-        references=product_cards(products) if products else p('There is no dedicated puppy SKU in the current range. Use the <a href="/materials/">material overview</a> to discuss a design for young dogs; a cat toy or a hard wood stick should not be sold as puppy-safe simply because it is small.')
-        parts=[section("Plan the assortment",(answer(CATEGORY_ANSWERS[path]) if path in CATEGORY_ANSWERS else "")+p(notes)+(cards(subcategories,2) if subcategories else "")+puppy_link),
-               section("Product references for your brief",references,True),
-               section("Materials, formats and buying checks",table(["Option","What to specify","What to check"],comparison)),
-               section("Wholesale terms: MOQ, samples and lead time",terms(wood=wood),True),
-               section("Private label, quality and export preparation",
-                 p("Send quantities per SKU, destination country, intended sales channel and required launch date. Standard designs with your branding are quoted differently from new constructions. Separate product quantity from the minimum for printed boxes.")+
-                 p('Explore <a href="/services/private-label-pet-toys/">private-label options</a> or <a href="/services/oem-odm-pet-toy-manufacturing/">OEM/ODM development</a>. For recurring assortments, use our <a href="/services/wholesale-pet-products/">wholesale service</a>.')+trust_links()),
-               section("Clear use instructions belong on every pack",p(SAFETY_DOG_CHEW if dog else SAFETY)+p('Review <a href="/guides/pet-toy-safety-testing-requirements/">how to scope product testing</a> and <a href="/sustainability/">how material claims are qualified</a>.'),True)]
+        dog=path.startswith("/dog-toys/")
+        wood=any("coffee-wood" in s for s in products)
+        parts=[section("Plan the assortment",(answer(CATEGORY_ANSWERS[path]) if path in CATEGORY_ANSWERS else "")+p(notes)+(cards(subcategories,2) if subcategories else "")),
+               section("Product references for your brief",product_cards(products),True),
+               *(cat_toys_sections() if path=="/cat-toys/" else []),
+               section("Materials, formats and buying checks",table(["Option","What to specify","What to check"],comparison)
+                 +p(SAFETY_DOG_CHEW if dog and wood else SAFETY)),
+               section("Wholesale terms: MOQ, samples and lead time",terms(wood=wood)+trust_links(),True)]
         publish(root,path,h1+" | VietPaw",lede,h1,lede,parts,active=active,image="/assets/img/"+img,
-            faqs=[("Can I start with a small mixed order?", "Ask for a line-by-line quote. A minimum starting from 50 pcs applies only to selected standard products, not automatically to the whole assortment or every custom design."),
-                  ("Can the products carry my brand?", "Yes, discuss labels, tags, packaging and wood engraving where suitable. Approve artwork and the physical sample before production."),
-                  ("What does the quotation need to include?", "Product references, dimensions, quantities per SKU, branding, packaging, destination, timing and any buyer testing or document requirements.")] + CATEGORY_FAQS.get(path, []))
+            faqs=CATEGORY_FAQS.get(path, []))
+
+
+def cat_toys_sections():
+    """Holds what the retired /cat-toys/balls/ and /cat-toys/catnip-toys/ pages covered."""
+    return [
+      section("Coconut fiber balls and chasers",
+        p("Small, light coir balls for batting and chasing. Specify the diameter, finished weight and texture rather than selecting from S, M or L "
+          "alone, and check the winding and any core or binding thread. A bell, tail or other attachment is a separate component to declare and inspect.")
+        + p('See the <a href="/products/coconut-fiber-cat-ball/">coconut fiber cat ball specification</a>.')),
+      section("Loofah shapes and catnip options",
+        p("Fish, mouse, bone, duck, rabbit and bear shapes, each with its own dimensions. Catnip is never assumed: every quoted SKU states whether it "
+          "is plain or filled, with the amount and source confirmed. A custom silhouette needs its own sample and component list.")
+        + p('See the <a href="/products/loofah-cat-toy/">loofah cat toy specification</a>.'), True)]
