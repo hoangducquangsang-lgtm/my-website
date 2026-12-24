@@ -68,6 +68,7 @@ def quote_form():
 <h2>Tell us about your project</h2>
 <p class="small required-note">We usually reply within one business day with sample options, pricing and production timing. Only your email is required; everything else helps us quote faster.</p>
 <div class="form-grid">
+<div class="field field-full"><label for="rfq-name">Full name</label><input id="rfq-name" name="name" type="text" autocomplete="name" maxlength="100"></div>
 <div class="field field-full"><label for="rfq-email">Email *</label><input id="rfq-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
 <fieldset class="field field-full check-group" data-product-interest><legend>What are you sourcing? <span class="small">(optional, select any)</span></legend>
 <div class="check-options">{product_boxes}</div></fieldset>

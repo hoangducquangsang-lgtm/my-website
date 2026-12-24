@@ -309,10 +309,10 @@ def run():
         if field.get("type")=="hidden": continue
         check(field.get("id") in rfq.labels,"RFQ field has no label: "+str(field))
     names={f.get("name") for f in rfq.fields}
-    check(names=={"email","buyer_type","message","products",
+    check(names=={"name","email","buyer_type","message","products",
                   "enquiry_type","_subject","_gotcha","utm_source","utm_medium","utm_campaign","utm_term","utm_content"},
           "RFQ fields differ from the current B2B brief: "+str(names))
-    # Dec 2026 brief: only email is required (name, phone, company, country and quantity removed), so a first-time buyer can send an
+    # Dec 2026 brief: only email is required (full name optional; phone, company, country and quantity removed), so a first-time buyer can send an
     # enquiry with the least friction; country, quantity, buyer type and products are optional.
     check({f.get("name") for f in rfq.fields if "required" in f}=={"email"},
           "RFQ required fields differ (only email may be required)")
